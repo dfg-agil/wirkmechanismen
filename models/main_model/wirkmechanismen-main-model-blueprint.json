@@ -5180,7 +5180,7 @@
         ],
         "measurability": 0.5,
         "influenceability": 0.5,
-        "description": "Häufigkeit tatsächlich initiierter, gezielter Bitten einer benannten Person an andere um eine Einschätzung abgegrenzter eigener oder gemeinsamer Arbeitsbeiträge, Vorgehensweisen oder Ergebnisse innerhalb eines festgelegten Arbeitszeitraums. Interne und externe Quellen werden getrennt ausgewiesen. Gezählt werden eigenständige Anfrageepisoden je tatsächlich beobachtetem Arbeitstag; bloße Erinnerungen und Nachfragen innerhalb derselben Episode zählen nicht erneut. Eine unbeantwortete Anfrage zählt als Einholungsaktivität. Absicht, beobachtendes Monitoring, reine Sachfragen, Statusmeldungen, formale Freigaben, erhaltene Rückmeldungen, deren Qualität und Nutzung sind getrennte Gegenstände. Selbst initiierte und vorgeschriebene, tatsächlich ausgeführte Anfragen werden getrennt berichtet. Grundlagen: Ashford und Cummings (1983), DOI: 10.1016/0030-5073(83)90156-3; Crans et al. (2023), DOI: 10.1111/ijtd.12310. Eigener Messvorschlag: ereignisnahes Anfrageregister mit Aufgabenbezug, Quelle, Zeitpunkt und belegter Anfrage; Beobachtungsabdeckung und ungeklärte Fälle zusätzlich ausweisen. Vergleichbare Aufgaben und Anfragegelegenheiten sind Voraussetzung für Vergleiche; mehr Anfragen bedeuten nicht automatisch angemessenere Einholung. Messbarkeit 0.5: Episodenabgrenzung, Nachweiskriterien und Vergleichbarkeit sind zu pilotieren; die Zählung übernimmt keine validierte Skala. Beeinflussbarkeit 0.5 für die anfragende Person im Rahmen ihrer Kommunikationsbefugnisse während eines vereinbarten Projektabschnitts: die Initiierung ist gestaltbar, verfügbare Zeitfenster, Quellenzugang und soziale Sanktionen nur teilweise kontrollierbar."
+        "description": "Wie oft eine Person von sich aus andere gezielt um eine Einschätzung ihrer eigenen oder der gemeinsamen Arbeit bittet, etwa zu einem Beitrag, einem Vorgehen oder einem Ergebnis. Auch eine Anfrage, auf die keine Antwort kommt, zählt. Reine Sachfragen, Statusmeldungen und formale Freigaben zählen nicht. Ob tatsächlich Feedback kommt, wie gut es ist und ob es genutzt wird, wird getrennt betrachtet. Mehr Anfragen sind nicht automatisch besser. Grundlagen: Ashford & Cummings (1983), DOI: 10.1016/0030-5073(83)90156-3; Crans et al. (2023), DOI: 10.1111/ijtd.12310."
       }
     }
   ],
@@ -14081,7 +14081,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Psychologische Sicherheit im Team kann direkte Feedbackanfragen begünstigen, indem sie erwartete interpersonale Risiken vermindert. Grundlage: Edmondson (1999), S. 351–355 und 371, DOI: 10.2307/2666999. Die Übertragung des untersuchten Lernverhaltens und qualitativer Teambefunde auf dokumentierte individuelle Anfragehäufigkeit bleibt eine bedingte Annahme; sichere Bedingungen erzeugen nicht automatisch Anfragen."
+        "description": "Wer keine Bloßstellung befürchtet, fragt eher nach einer Einschätzung der eigenen Arbeit. Quelle: Edmondson (1999), S. 351–355 und 371, DOI: 10.2307/2666999. Annahme: Sicherheit allein führt noch nicht zu Anfragen."
       }
     },
     {
@@ -14092,7 +14092,29 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Direkte Feedbackanfragen können die Zahl tatsächlich erhaltener aufgabenbezogener Rückmeldungen erhöhen, wenn erreichbare Quellen zusätzliche Antworten geben können und wollen. Theoretische Ableitung: Ashford und Cummings (1983), DOI: 10.1016/0030-5073(83)90156-3. Anfrage und Antwort sind getrennt zu zählen; unbeantwortete Anfragen, bloßer Ersatz ohnehin erfolgender Rückmeldungen und Überlastung begründen keine allgemeine Zunahme."
+        "description": "Wer aktiv nach Feedback fragt, bekommt mehr Rückmeldungen, sofern andere antworten können und wollen. Quelle: Ashford & Cummings (1983), DOI: 10.1016/0030-5073(83)90156-3. Annahme: theoretische Ableitung."
+      }
+    },
+    {
+      "_id": "conn-feedbackeinholung-006",
+      "from": "elem-r5uVEKtS",
+      "to": "elem-aktiveFeedbackeinholung",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Wer lernen und sich verbessern will, sucht häufiger aktiv nach Rückmeldung. Eine Metaanalyse über 30 Jahre Forschung zeigt, dass Lernorientierung einer der stärksten Treiber aktiver Feedbacksuche ist. Quelle: Anseel, Beatty, Shen, Lievens & Sackett (2015), How Are We Doing After 30 Years?, Journal of Management 41(1), 318–348, DOI: 10.1177/0149206313484521. Annahme: Die Metaanalyse misst die persönliche Lernorientierung, das Modell-Element beschreibt die Lernunterstützung im Unternehmen."
+      }
+    },
+    {
+      "_id": "conn-feedbackeinholung-007",
+      "from": "elem-aktiveFeedbackeinholung",
+      "to": "elem-U5tPKB1A",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Wer gezielt nach Rückmeldung fragt, erfährt, was er verbessern kann, und lernt dazu. Dieselbe Metaanalyse findet einen positiven, wenn auch eher kleinen Zusammenhang zwischen aktiver Feedbacksuche und Leistung. Quelle: Anseel et al. (2015), Journal of Management 41(1), 318–348, DOI: 10.1177/0149206313484521. Annahme: Die Studien messen Leistung, nicht direkt den Kompetenzzuwachs. Das Feedback muss auch umgesetzt werden."
       }
     }
   ]
