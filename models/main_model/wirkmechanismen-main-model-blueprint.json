@@ -5182,7 +5182,7 @@
         ],
         "measurability": 0.5,
         "influenceability": 0.5,
-        "description": "Ausmaß, in dem für benannte Nutzergruppen nachvollziehbar dargestellt ist, welche vorab abgegrenzten aufgabenrelevanten Wissensgebiete innerhalb eines Organisationsbereichs zu einem festgelegten Zeitpunkt durch dokumentierte oder personengebundene Bestände abgedeckt sind beziehungsweise wo Lücken oder ungeklärte Abdeckung ausgewiesen werden. Betrachtet werden die Zuordnungen zu Beständen, deren Beleggrundlage, Aktualitätsstand und kenntlich gemachter Prüfstatus. Eine nachvollziehbar ausgewiesene Lücke oder ungeklärte Abdeckung vermindert die Transparenz nicht allein aufgrund ihres Inhalts. Ungeklärte Abdeckung belegt kein fehlendes Wissen. Transparenz, fachliche Quelleneignung, tatsächliche Wissensabdeckung und Nutzung werden getrennt bewertet. Grundlagen: Eppler (2001), DOI: 10.1109/HICSS.2001.926495; Perez-Soltero et al. (2009), DOI: 10.1002/kpm.329. Eigener Messvorschlag: Anteil nachvollziehbar dargestellter Zuordnungs- und Statusfälle einer vorab festgelegten Wissensfragenmenge; Prüfdeckung und ungeklärte Fälle zusätzlich ausweisen, keine Gesamtnote mit Quelleneignung oder Wissensabdeckung. Messbarkeit 0.5: Abgrenzung, Nachvollziehbarkeitskriterien und Vergleichbarkeit sind zu pilotieren. Beeinflussbarkeit 0.5 für zuständige Wissensverantwortliche und beteiligte Fachpersonen innerhalb eines vereinbarten Projektabschnitts: Darstellung und Pflege sind gestaltbar, Zugang zu Nachweisen und Mitwirkung anderer Stellen nur teilweise kontrollierbar."
+        "description": "Wie gut man in einem Organisationsbereich nachvollziehen kann, welches aufgabenrelevante Wissen wo vorhanden ist, in Dokumenten oder bei bestimmten Personen, und wo Lücken bestehen. Dazu gehört, dass erkennbar ist, worauf die Angaben beruhen, wie aktuell sie sind und ob sie geprüft wurden. Eine offen ausgewiesene Lücke macht die Übersicht nicht weniger transparent. Ob das Wissen selbst gut ist und ob es genutzt wird, wird getrennt betrachtet. Grundlagen: Eppler (2001), DOI: 10.1109/HICSS.2001.926495; Perez-Soltero et al. (2009), DOI: 10.1002/kpm.329."
       }
     }
   ],
@@ -14083,7 +14083,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Kriteriengeleitete Reviews einer Wissensübersicht können deren Transparenz erhöhen, wenn erkannte Zuordnungs-, Beleg- und Statuslücken tatsächlich nachvollziehbar berichtigt werden. Grundlage: Kim et al. (2003), S. 40–42, DOI: 10.1108/13673270310477270. Die Übertragung des beschriebenen Experten-Walkthroughs auf allgemeine Reviewqualität und höhere Transparenz bleibt eine bedingte Annahme; Diagnose allein genügt nicht."
+        "description": "Prüfen Fachleute eine Wissensübersicht gezielt und werden falsche Zuordnungen oder veraltete Angaben korrigiert, wird sie verlässlicher und nachvollziehbarer. Quelle: Kim et al. (2003), S. 40–42, DOI: 10.1108/13673270310477270. Annahme: Fehler nur festzustellen reicht nicht."
       }
     },
     {
@@ -14094,7 +14094,40 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Eine nachvollziehbare Wissensübersicht kann aufgabenbezogenen Wissensaustausch im Team fördern, wenn Beteiligte sie tatsächlich zur Auswahl geeigneter Bestände nutzen und deren Inhalte miteinander teilen; Wissensträger müssen erreichbar und teilungsbereit sein. Grundlage: Eppler (2001), Abschn. 3.6–4.1, DOI: 10.1109/HICSS.2001.926495. Dies ist eine theoretische Übertragung auf tatsächlichen Austausch, kein nachgewiesener allgemeiner Transparenzeffekt; Lückendarstellung allein erhöht keinen Austausch."
+        "description": "Weiß man, wo welches Wissen liegt, kann man gezielt nachfragen und teilen, sofern die Wissensträger erreichbar und bereit sind. Quelle: Eppler (2001), Abschn. 3.6–4.1, DOI: 10.1109/HICSS.2001.926495. Annahme: theoretische Übertragung."
+      }
+    },
+    {
+      "_id": "conn-wissenstransparenz-005",
+      "from": "elem-kollabArtefaktInfra",
+      "to": "elem-transparenzWissensstandOrganisation",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Gemeinsame digitale Werkzeuge, z. B. ein Wiki oder ein Intranet mit „Wissenslandkarten“, machen sichtbar, welches Wissen wo liegt. Eppler beschreibt solche Wissenslandkarten im Intranet und zeigt an Fallbeispielen, wie sie Wissen und Experten auffindbar machen. Quelle: Eppler (2001), Making knowledge visible through intranet knowledge maps, Proc. 34th HICSS, DOI: 10.1109/HICSS.2001.926495. Annahme: Das Werkzeug allein reicht nicht, die Inhalte müssen gepflegt werden."
+      }
+    },
+    {
+      "_id": "conn-wissenstransparenz-006",
+      "from": "elem-transparenzWissensstandOrganisation",
+      "to": "elem-transpFahig01",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Eine Übersicht über das Wissen der Organisation zeigt auch, welche Personen welches Fachwissen haben. Wissenslandkarten enthalten laut Eppler oft ausdrücklich Verzeichnisse von Expertinnen und Experten. Quelle: Eppler (2001), DOI: 10.1109/HICSS.2001.926495. Annahme: Das gilt nur, wenn die Übersicht personengebundenes Wissen enthält."
+      }
+    },
+    {
+      "_id": "conn-wissenstransparenz-007",
+      "from": "elem-transparenzWissensstandOrganisation",
+      "to": "elem-hHvH3JMB",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Vorhandenes Erfahrungswissen wird nur genutzt, wenn man es findet. Alavi & Leidner beschreiben das Auffinden von gespeichertem Wissen als Voraussetzung dafür, dass es in der Organisation angewendet wird. Quelle: Alavi & Leidner (2001), Knowledge Management and Knowledge Management Systems, MIS Quarterly 25(1), 107–136, DOI: 10.2307/3250961. Annahme: Übersichtsarbeit; das Finden garantiert noch keine Nutzung."
       }
     }
   ]
