@@ -349,7 +349,7 @@
       "_id": "elem-6709ipyy",
       "attributes": {
         "label": "Anpassungsfähigkeit der Workflowdefinition",
-        "description": "Fähigkeit des Teams, die festgelegten Arbeitsschritte, Übergangsregeln und Arbeitsvereinbarungen seines Workflows bei veränderten Anforderungen oder neuen Erkenntnissen begründet anzupassen. Betrachtet werden die verfügbaren Befugnisse, Kompetenzen und technischen Möglichkeiten, erforderliche Änderungen innerhalb eines festgelegten Handlungsrahmens umzusetzen.\n\nQuellen: Scrum.org, Vacanti und Yeret (2021), Der Kanban Guide für Scrum Teams, Januar 2021, S. 5 und 7–9; wissenschaftliche Einordnung: Burke et al. (2006), DOI: 10.1037/0021-9010.91.6.1189. Die workflowbezogene Eingrenzung ist eine eigene Präzisierung.\n\nBeurteilung anhand konkreter Änderungsszenarien und getrennter Befugnis-, Kompetenz- und Technikprofile; Verfahren und Bewertungsanker sind zu pilotieren. Messbarkeit 0.5: Operationalisierung und Szenarienvergleich benötigen Prüfung. Beeinflussbarkeit 0.5: Team und zuständige Prozessverantwortliche können Voraussetzungen teilweise gestalten; übergreifende Vorgaben und Systemabhängigkeiten begrenzen dies. Änderungshäufigkeit und nachgewiesene Verbesserung werden gesondert betrachtet.",
+        "description": "Wie gut ein Team die festgelegten Arbeitsschritte, Übergangsregeln und Arbeitsvereinbarungen seines Workflows begründet ändern kann, wenn sich Anforderungen ändern oder es Neues lernt. Dazu braucht das Team die Befugnis, das Können und die technischen Möglichkeiten, solche Änderungen in einem festgelegten Rahmen umzusetzen. Wie oft tatsächlich geändert wird und ob sich dadurch etwas verbessert, ist nicht Teil dieses Elements. Quellen: Vacanti & Yeret (2021), Der Kanban Guide für Scrum Teams, S. 5 und 7–9; Burke et al. (2006), DOI: 10.1037/0021-9010.91.6.1189.",
         "element type": "Schlüsselfaktor",
         "cluster": "Rahmenbedingungen (Kontext/Moderatoren)",
         "tags": [
@@ -9929,7 +9929,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Strukturierte Retrospektiven können die Anpassungsfähigkeit stärken, wenn das Team aus erprobten Änderungen übertragbare Kenntnisse zur Änderung seines Workflows gewinnt. Grundlage: Rosen et al. (2011), S. 109 und 112–113. Die Übertragung des theoretischen Teamlernmodells auf Workflow-Anpassungskompetenz bleibt eine Annahme; bloße Reflexion ersetzt weder Befugnisse noch technische Änderungsmöglichkeiten."
+        "description": "In guten Retrospektiven lernt das Team aus ausprobierten Änderungen, wie es seinen Workflow anpassen kann. Quelle: Rosen et al. (2011), S. 109 und 112–113. Annahme: theoretisches Modell zum Teamlernen. Reflexion ersetzt weder Befugnisse noch technische Möglichkeiten."
       }
     },
     {
@@ -10839,7 +10839,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Veränderungsbereitschaft kann spätere Workflow-Anpassungsfähigkeit stärken, wenn sie ausdauerndes Erproben, Auswerten und Lernen unterstützt und dadurch übertragbare Änderungskompetenz entsteht. Grundlagen: Weiner (2009), Abschnitt zu Folgen der Veränderungsbereitschaft; Rosen et al. (2011), S. 112–113. Diese Verbindung ist eine theoretische Übertragung; bloße Nutzung vorhandener Möglichkeiten oder höhere Selbstwirksamkeit belegen keinen Kompetenzzuwachs."
+        "description": "Ist ein Team offen für Veränderungen, probiert es Neues aus, wertet es aus und lernt dabei, wie Workflow-Änderungen gelingen. Quellen: Weiner (2009), Abschnitt zu den Folgen von Veränderungsbereitschaft; Rosen et al. (2011), S. 112–113. Annahme: theoretische Übertragung."
       }
     },
     {
@@ -14046,7 +14046,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Aufgabenbezogene Trainings können Workflow-Anpassungskompetenz aufbauen, wenn ihre Gestaltung eigenständiges Erproben und Transfer auf veränderte Anforderungen unterstützt. Grundlage: Bell und Kozlowski (2008), S. 302–306. Die Übertragung individueller Simulationsleistungen auf gemeinsame Änderungen verbindlicher Workflowregeln bleibt eine Annahme; tatsächliche Nutzung und vorhandene Befugnisse sind Voraussetzungen."
+        "description": "Trainings, in denen man selbstständig ausprobiert und das Gelernte auf neue Situationen überträgt, bauen die Fähigkeit auf, Abläufe anzupassen. Quelle: Bell & Kozlowski (2008), S. 302–306. Annahme: Die Studie misst individuelle Leistungen in Simulationen. Befugnisse müssen zusätzlich vorhanden sein."
       }
     },
     {
@@ -14057,7 +14057,29 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Anpassungsfähigkeit kann kontinuierliche Prozessverbesserung unterstützen, wenn erkannter Änderungsbedarf in begründete Workflowänderungen überführt und deren Folgen überprüft werden. Grundlage: Feldman (2000), S. 620–623. Die Übertragung beobachteter Routinenänderungen auf eine vorgelagerte Fähigkeit bleibt eine Annahme; bloße Änderbarkeit oder häufige Änderungen belegen keine Verbesserung."
+        "description": "Kann ein Team seinen Workflow anpassen, setzt es erkannten Verbesserungsbedarf eher um und prüft die Folgen. Quelle: Feldman (2000), S. 620–623. Annahme: Häufige Änderungen sind nicht automatisch Verbesserungen."
+      }
+    },
+    {
+      "_id": "conn-workflowanpassungsfaehigkeit-004",
+      "from": "elem-hAWDYq8W",
+      "to": "elem-6709ipyy",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Darf ein Team selbst über seine Arbeitsweise entscheiden, kann es seinen Workflow anpassen, ohne auf Genehmigungen zu warten. Lee & Xia zeigen an über 500 Softwareprojekten, dass Teamautonomie die Fähigkeit verbessert, schnell und umfassend auf Änderungen zu reagieren. Quelle: Lee & Xia (2010), MIS Quarterly 34(1), 87–114, DOI: 10.2307/20721416. Annahme: Die Studie misst Reaktionen auf Anforderungsänderungen, nicht Workflow-Änderungen."
+      }
+    },
+    {
+      "_id": "conn-workflowanpassungsfaehigkeit-005",
+      "from": "elem-6709ipyy",
+      "to": "elem-SVQRqUSA",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Einen eigenen Ablauf umstellen zu können ist ein Baustein dafür, dass sich ein Team insgesamt an neue Lagen anpasst. Burke et al. beschreiben die Umstellung von Rollen und Abläufen als einen Kernschritt der Teamanpassung. Quelle: Burke, Stagl, Salas, Pierce & Kendall (2006), Understanding team adaptation, Journal of Applied Psychology 91(6), 1189–1207, DOI: 10.1037/0021-9010.91.6.1189. Annahme: konzeptionelles Modell."
       }
     }
   ]
