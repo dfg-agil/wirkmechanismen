@@ -5167,6 +5167,23 @@
         "measurability": 0.5,
         "influenceability": 0.5
       }
+    },
+    {
+      "_id": "elem-ausuebungTeamautonomie",
+      "attributes": {
+        "label": "Nutzungsgrad der Entscheidungsautonomie des Entwicklungsteams bei der Arbeitsplanung",
+        "element type": "Einflussfaktoren",
+        "cluster": "Informationsnutzung (Entscheidung/Handlung)",
+        "tags": [
+          "Mensch",
+          "Organisation",
+          "operativ",
+          "taktisch"
+        ],
+        "description": "Wie weit ein Entwicklungsteam die Entscheidungsrechte, die es bei der Arbeitsplanung hat, auch selbst nutzt. Gemeint sind Entscheidungen darüber, wann, in welcher Reihenfolge und von wem im Team Aufgaben bearbeitet werden, innerhalb vorgegebener Ziele und Grenzen. Selbst entschieden heißt: nach einer im Team vereinbarten Regel und ohne Einzelgenehmigung von außen. Beratung von außen ist erlaubt. Wie groß der Spielraum ist und wie gut die Entscheidungen sind, wird getrennt betrachtet. Grundlagen: Wageman (2001), DOI: 10.1287/orsc.12.5.559.10094; Conzon & Mellody (2025), DOI: 10.1287/orsc.2023.17738.",
+        "measurability": 0.5,
+        "influenceability": 0.5
+      }
     }
   ],
   "connections": [
@@ -14056,6 +14073,61 @@
         "label": "[A]",
         "connection type": "+-",
         "description": "Bei tatsächlicher Nachnutzung kann höhere Nachnutzbarkeit spätere Rückfragen und Abstimmungen des nachnutzenden Teams verringern, wenn relevante Kontextinformationen selbstständig erschlossen werden können. Grundlage: Yoon (2017), Diskussion. Die Übertragung berichteter Datenreuse-Erfahrungen auf Koordinationsaufwand bleibt eine Annahme. Herstellungskosten und zusätzliche Abstimmungen neuer Anwendungen sind getrennt zu erfassen; eine Nettoersparnis wird nicht behauptet."
+      }
+    },
+    {
+      "_id": "conn-autonomieausuebung-001",
+      "from": "elem-Cp80iMCp",
+      "to": "elem-ausuebungTeamautonomie",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Eine Führung, die berät, statt selbst zu entscheiden, ermutigt das Team, seine Planungsrechte auch zu nutzen. Quelle: Wageman (2001), S. 566–568, DOI: 10.1287/orsc.12.5.559.10094. Annahme: Die Studie betrachtet Selbstmanagement von Teams allgemein."
+      }
+    },
+    {
+      "_id": "conn-autonomieausuebung-005",
+      "from": "elem-ausuebungTeamautonomie",
+      "to": "elem-7iCVuvkI",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Plant ein Team selbst, kann es Zusagen an seine tatsächliche Kapazität anpassen und Überstunden vermeiden, sofern die Auftraggeber diese Grenzen akzeptieren. Quelle: Conzon & Mellody (2025), Abschnitt „Team Autonomy“, DOI: 10.1287/orsc.2023.17738. Annahme: qualitative Befunde. Autonomie allein verhindert keine Überlastung."
+      }
+    },
+    {
+      "_id": "conn-autonomieausuebung-006",
+      "from": "elem-hAWDYq8W",
+      "to": "elem-ausuebungTeamautonomie",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Ein Team kann nur Rechte nutzen, die es tatsächlich hat. Moe et al. zeigen aber auch, dass Teams vorhandene Autonomie oft nicht nutzen, z. B. wegen Gewohnheit oder weil Einzelne lieber allein entscheiden. Ein größerer Spielraum erhöht die Nutzung also, garantiert sie aber nicht. Quelle: Moe, Dingsøyr & Dybå (2009), Overcoming Barriers to Self-Management in Software Teams, IEEE Software 26(6), 20–26, DOI: 10.1109/MS.2009.182. Annahme: Fallstudien in Softwareteams."
+      }
+    },
+    {
+      "_id": "conn-autonomieausuebung-007",
+      "from": "elem-ausuebungTeamautonomie",
+      "to": "elem-6709ipyy",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Teams, die ihre Planung selbst in die Hand nehmen, gestalten auch ihre Arbeitsabläufe eher selbst und passen sie an, wenn nötig. Lee & Xia zeigen an über 500 Softwareprojekten, dass Teamautonomie die Reaktionsfähigkeit auf Änderungen verbessert. Quelle: Lee & Xia (2010), MIS Quarterly 34(1), 87–114, DOI: 10.2307/20721416. Annahme: Die Studie misst Reaktionen auf Anforderungsänderungen, nicht Workflow-Änderungen."
+      }
+    },
+    {
+      "_id": "conn-autonomieausuebung-008",
+      "from": "elem-ausuebungTeamautonomie",
+      "to": "elem-xGnKBSH9",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Plant das Team selbst, fühlt es sich an seine Zusagen stärker gebunden als an fremd geplante Vorgaben. Moe et al. beschreiben in einer Scrum-Fallstudie, dass geteilte Entscheidungen und Autonomie eng mit dem Commitment des Teams zusammenhängen. Quelle: Moe, Dingsøyr & Dybå (2010), A teamwork model for understanding an agile team, Information and Software Technology 52(5), 480–491, DOI: 10.1016/j.infsof.2009.11.004. Annahme: Einzelfallstudie."
       }
     }
   ]
