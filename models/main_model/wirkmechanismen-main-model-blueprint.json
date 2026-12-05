@@ -5172,7 +5172,7 @@
       "_id": "elem-freigabestatusZusaetzlicherEntwicklungsiteration",
       "attributes": {
         "label": "Freigabestatus einer zusätzlichen Entwicklungsiteration",
-        "description": "Status des verbindlichen Beschlusses der zuständigen Personen, nach Bewertung eines benannten Arbeitsstands eine zusätzliche abgegrenzte Bearbeitungs- und Überprüfungsschleife desselben Entwicklungsgegenstands durchzuführen. Zusätzlich bedeutet: über den bereits verbindlich freigegebenen Bearbeitungsumfang hinaus. Erfasst wird die getroffene Fortsetzungs- oder Nichtfortsetzungsentscheidung; vertagte und noch offene Entscheidungen werden gesondert dokumentiert. Entscheidungsangemessenheit, tatsächliche Durchführung und Anzahl abgeschlossener Iterationen sind getrennte Gegenstände. Eigene binäre Operationalisierung in Anlehnung an Erat und Kavadias (2008), DOI: 10.1287/mnsc.1070.0784. Messbarkeit 1 setzt eindeutige, datierte und zuständigkeitsgeprüfte Beschlussnachweise voraus. Beeinflussbarkeit 0.5: zuständige Projektverantwortliche gestalten den Beschluss innerhalb ihres Mandats, begrenzt durch Budget, Fristen und verbindliche Freigaben. Erfassungsverfahren zu pilotieren; Fortsetzung ist kein Qualitätsurteil.",
+        "description": "Ob die zuständigen Personen verbindlich entschieden haben, nach Bewertung eines Arbeitsstands eine weitere Runde aus Bearbeitung und Überprüfung für denselben Entwicklungsgegenstand durchzuführen. „Zusätzlich“ heißt: über den bereits freigegebenen Umfang hinaus. Erfasst wird die Entscheidung für oder gegen die Fortsetzung. Ob die Entscheidung richtig war und ob die Runde tatsächlich durchgeführt wurde, ist nicht Teil dieses Elements. Quelle: eigene Definition in Anlehnung an Erat & Kavadias (2008), DOI: 10.1287/mnsc.1070.0784.",
         "element type": "Einflussfaktoren",
         "cluster": "Informationsnutzung (Entscheidung/Handlung)",
         "tags": [
@@ -14082,7 +14082,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "+-",
-        "description": "Höhere Artefaktqualität kann die Freigabe einer zusätzlichen Korrektur- und Verifikationsiteration entbehrlich machen, wenn feststehende Anforderungen bereits erfüllt sind, keine weitere Prüfpflicht und kein eigenständiger Erkundungsbedarf bestehen. Grundlage: Tahera et al. (2019), Abschn. 4.3.5; Erat und Kavadias (2008), S. 966–967. Die Übertragung auf einen ausdrücklichen Freigabebeschluss bleibt eine Annahme; kein allgemeiner Qualitäts-Fortsetzungszusammenhang."
+        "description": "Erfüllt ein Artefakt die festen Anforderungen bereits, ist keine weitere Korrekturrunde nötig. Quellen: Tahera et al. (2019), Abschn. 4.3.5; Erat & Kavadias (2008), S. 966–967. Annahme: Das gilt nicht, wenn noch Prüfpflichten oder Erkundungsbedarf bestehen."
       }
     },
     {
@@ -14093,7 +14093,29 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Eine verbindliche Freigabe kann zusätzliche durchgeführte Iterationen ermöglichen, wenn sie umgesetzt wird und Ressourcen sowie verbleibende Zeit ausreichen. Grundlage: Erat und Kavadias (2008), S. 957–958; Herrmann (2005), Abschn. 2. Die Übertragung idealisierter Entscheidungsmodelle auf reale Freigaben bleibt eine Annahme. Beschluss und abgeschlossene Bearbeitungs- und Überprüfungsschleife sind unabhängig zu dokumentieren."
+        "description": "Wird eine weitere Runde freigegeben, werden mehr Iterationen durchgeführt, sofern Zeit und Ressourcen reichen. Quellen: Erat & Kavadias (2008), S. 957–958; Herrmann (2005), Abschn. 2. Annahme: Übertragung idealisierter Entscheidungsmodelle auf reale Freigaben."
+      }
+    },
+    {
+      "_id": "conn-iterationsfreigabe-009",
+      "from": "elem-U6qgcZdK",
+      "to": "elem-freigabestatusZusaetzlicherEntwicklungsiteration",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Je mehr offene Fragen ein Entwicklungsstand noch hat, desto eher lohnt sich eine weitere Test- und Bearbeitungsrunde. Thomke zeigt, dass Experimentieren in der Produktentwicklung vor allem dazu dient, Unsicherheit abzubauen, und dass der Nutzen weiterer Durchläufe von der verbleibenden Unsicherheit abhängt. Quelle: Thomke (1998), Managing Experimentation in the Design of New Products, Management Science 44(6), 743–762, DOI: 10.1287/mnsc.44.6.743. Annahme: Ob tatsächlich freigegeben wird, hängt auch von Budget und Fristen ab."
+      }
+    },
+    {
+      "_id": "conn-iterationsfreigabe-010",
+      "from": "elem-niveauZeitdruck",
+      "to": "elem-freigabestatusZusaetzlicherEntwicklungsiteration",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "+-",
+        "description": "Unter hohem Zeitdruck wird seltener eine weitere Runde freigegeben, weil jede Iteration Zeit kostet. Thomke & Bell zeigen, dass die optimale Zahl an Testrunden sinkt, je teurer und zeitaufwendiger jede Runde ist. Quelle: Thomke & Bell (2001), Sequential Testing in Product Development, Management Science 47(2), 308–323, DOI: 10.1287/mnsc.47.2.308.9838. Annahme: mathematisches Modell. Reale Entscheidungen weichen davon ab."
       }
     }
   ]
