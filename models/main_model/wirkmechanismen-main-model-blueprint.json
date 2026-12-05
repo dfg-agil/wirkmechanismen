@@ -4613,16 +4613,15 @@
     {
       "_id": "elem-informelleKommunikationQualitaet",
       "attributes": {
-        "label": "Qualitaet der informellen Kommunikation",
+        "label": "Qualität des Informationsaustauschs bei informellen Begegnungen",
         "element type": "Einflussfaktoren",
         "cluster": "Informationsverteilung (Zugänglichkeit)",
         "tags": [
           "Mensch",
           "Organisation",
-          "operativ",
-          "normativ"
+          "operativ"
         ],
-        "description": "Qualitaet spontaner, nicht formalisierter Kommunikation (z.B. kurze Rueckfragen, Ad-hoc-Abstimmungen, informeller Austausch). Hohe Qualitaet bedeutet: schnell, respektvoll, loesungsorientiert und mit ausreichendem Kontext.",
+        "description": "Wie gut der Austausch von Informationen in informellen Gesprächen ist, also in Gesprächen ohne feste Tagesordnung und Rollen. Das können spontane Gespräche sein, z. B. an der Kaffeemaschine, oder Gespräche bei organisierten informellen Anlässen. Auch Telefonate und Chats mit zeitnahen Antworten zählen. Bloße Anwesenheit oder einseitige Mitteilungen zählen nicht. Bewertet werden zwei Seiten: Sind die Informationen relevant, verständlich und richtig? Und sind Rückfragen möglich, und werden Unklarheiten geklärt? Ein angenehmes Gespräch heißt noch nicht, dass die Informationen stimmen. Wie oft und wie lange gesprochen wird, wird getrennt betrachtet. Grundlagen: Kraut et al. (1990), Informal Communication in Organizations; Clark & Brennan (1991), DOI: 10.1037/10096-006; Wang & Strong (1996), DOI: 10.1080/07421222.1996.11518099.",
         "measurability": 0.5,
         "influenceability": 0.5,
         "indegree": 6,
@@ -14056,6 +14055,28 @@
         "label": "[A]",
         "connection type": "+-",
         "description": "Bei tatsächlicher Nachnutzung kann höhere Nachnutzbarkeit spätere Rückfragen und Abstimmungen des nachnutzenden Teams verringern, wenn relevante Kontextinformationen selbstständig erschlossen werden können. Grundlage: Yoon (2017), Diskussion. Die Übertragung berichteter Datenreuse-Erfahrungen auf Koordinationsaufwand bleibt eine Annahme. Herstellungskosten und zusätzliche Abstimmungen neuer Anwendungen sind getrennt zu erfassen; eine Nettoersparnis wird nicht behauptet."
+      }
+    },
+    {
+      "_id": "conn-informelleraustausch-001",
+      "from": "elem-psychSicherheit",
+      "to": "elem-informelleKommunikationQualitaet",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Wer keine Bloßstellung fürchtet, spricht im lockeren Gespräch eher Zweifel an und stellt Rückfragen. Dadurch wird der Austausch klarer. Quelle: Edmondson (1999), S. 353–355 und 363–367, DOI: 10.2307/2666999. Annahme: Ob die ausgetauschten Informationen stimmen, folgt daraus nicht."
+      }
+    },
+    {
+      "_id": "conn-informelleraustausch-002",
+      "from": "elem-informelleKommunikationQualitaet",
+      "to": "elem-gemeinsamVerstaendnis",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Verständliche Beiträge und geklärte Rückfragen helfen dem Team, ein gemeinsames Verständnis zu entwickeln, sofern über dasselbe Thema gesprochen wird und das Geklärte weitergetragen wird. Quelle: Clark & Brennan (1991), S. 127–135, DOI: 10.1037/10096-006. Annahme: Zustimmung im Gespräch bedeutet noch kein gemeinsames Verständnis."
       }
     }
   ]
