@@ -5180,7 +5180,7 @@
           "operativ",
           "taktisch"
         ],
-        "description": "Ausmaß, in dem ein benanntes Team Retrospektiven im festgelegten Beobachtungszeitraum tatsächlich nach einer vorab vereinbarten zeitlichen oder ereignisbezogenen Wiederholungsregel durchführt. Bewertet wird die Einhaltung dieser Regel, nicht die Gleichmäßigkeit von Kalenderabständen oder die Anzahl der Treffen pro Zeiteinheit. Eine Retrospektive erfordert einen tatsächlich stattgefundenen gemeinsamen Rückblick betroffener Teammitglieder auf die bisherige Zusammenarbeit beziehungsweise Arbeitsweise und eine Erörterung möglicher Beibehaltungen oder Veränderungen. Kalendereintrag, reiner Statusbericht oder Produktreview genügen nicht; hohe Reflexionsqualität, beschlossene Maßnahmen und wirksame Verbesserungen werden nicht vorausgesetzt. Erforderliche Beteiligung und zulässige Zeitfenster sind vorab festzulegen. Begriffsbezug: Schwaber und Sutherland (2020), Scrum Guide, Sprint Retrospective, https://scrumguides.org/scrum-guide.html. Der Guide ist eine normative Grundlage für den Scrum-Spezialfall, kein wissenschaftlicher Wirkungsnachweis oder allgemeiner Taktzwang. Messvorschlag: alle im Zeitraum eingetretenen relevanten Anlässe gegen die jeweils zuvor gültige versionierte Wiederholungsregel prüfen. Unter den bis zum Bewertungsstichtag fälligen Pflichtfällen den Anteil nachweislich innerhalb des zulässigen Fensters durchgeführter Retrospektiven bestimmen; ungeklärte Fälle bleiben im Nenner und ergeben bei unvollständiger Nachweislage nur eine bestätigte Mindestquote. Noch nicht fällige Fälle und regelgemäß ausgenommene Anlässe separat ausweisen. Ausnahmen benötigen vorab festgelegte Kriterien; ursprüngliche Anlässe, Ausnahmegrund und Zeitpunkt bleiben nachvollziehbar. Regeländerungen gelten nur für die Zukunft und beseitigen frühere Ausfälle nicht. Zusätzliche Treffen gleichen Ausfälle nicht automatisch aus; eine Durchführung wird höchstens einem Pflichtfall zugeordnet. Neben Zähler, Nenner und Nachweisstatus aufeinanderfolgende Ausfälle und Lücken in der Folge der erwarteten Anlässe ausweisen. Kalenderabstände ergänzend dokumentieren, bei ereignisbezogenen Regeln aber nicht automatisch als Unregelmäßigkeit bewerten. Ohne gültige Referenzregel oder fällige Pflichtfälle keine beliebige Null- oder Vollerfüllung vergeben. Angemessenheit des Rhythmus, Frequenz, Termintreue einzelner Termine, Qualität und Wirksamkeit bleiben getrennt. Register- und Zuordnungsregeln sind eigene, zu pilotierende Vorschläge. Messbarkeit 1: bei expliziter Regel und Durchführungskriterien unmittelbar prüfbare Ereignis- und Anteilsdaten; unvollständige Nachweise werden offengelegt. Beeinflussbarkeit 0.5: Team und mandatierte Moderations- beziehungsweise Führungsverantwortliche können während des betrachteten Projektabschnitts Wiederkehr organisieren und geschützte Zeiten schaffen; konkurrierende Aufgaben, externe Vorgaben und Verfügbarkeit erforderlicher Beteiligter begrenzen die Kontrolle.",
+        "description": "Wie zuverlässig ein Team seine Retrospektiven so durchführt, wie es das vereinbart hat, z. B. am Ende jedes Sprints oder nach jedem Meilenstein. Bewertet wird, ob die vereinbarte Regel eingehalten wird, nicht ob die Abstände gleich lang sind. Als Retrospektive zählt nur ein tatsächlicher gemeinsamer Rückblick auf die Zusammenarbeit, bei dem besprochen wird, was bleiben oder sich ändern soll. Ein Kalendereintrag, ein Statusbericht oder ein Produkt-Review reicht nicht. Zusätzliche Treffen gleichen ausgefallene nicht automatisch aus. Wie gut die Retrospektiven sind und was sie bewirken, wird getrennt betrachtet. Begriffsgrundlage: Scrum Guide (2020), Sprint Retrospective, https://scrumguides.org/scrum-guide.html.",
         "measurability": 1,
         "influenceability": 0.5
       }
@@ -14085,7 +14085,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Unterstützende Führung kann regelgebundene Retrospektiven ermöglichen, wenn sie wiederkehrend nutzbare Zeit schützt, konkurrierende Aufgaben umplant und erforderliche Beteiligung ermöglicht. Grundlage: De Brún und McAuliffe (2020), CMOC3 und CMOC5. Die Übertragung organisatorischer Unterstützung auf weniger ausgefallene Pflichtgelegenheiten bleibt eine Annahme; bloße Zustimmung oder Terminsetzung genügt nicht. Führungshandlungen und tatsächliche Durchführung unabhängig erfassen."
+        "description": "Eine unterstützende Führung schützt Zeit für Retrospektiven, verschiebt andere Aufgaben und sorgt dafür, dass die Nötigen teilnehmen können. Dadurch fallen weniger Retrospektiven aus. Quelle: De Brún & McAuliffe (2020), CMOC3 und CMOC5. Annahme: Zustimmung allein oder ein Termin im Kalender reicht nicht."
       }
     },
     {
@@ -14098,7 +14098,18 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Weniger ausgefallene Retrospektiven können bei unveränderter Wiederholungsregel mentale Modelle verbessern, wenn relevante Erfahrungen gemeinsam ausgewertet und fehlerhafte Erwartungen geklärt werden. Grundlage: Kneisel (2020), Abstract. Übertragung wiederholter Reflexionsinterventionen auf vermiedene Ausfälle; kein isolierter Nachweis eines Regelmäßigkeitseffekts bei gleicher Treffenzahl. Beteiligung und geeignete Bearbeitung sind erforderlich; Modellwissen unabhängig von Durchführungshäufigkeit prüfen."
+        "description": "Fallen weniger Retrospektiven aus, wertet das Team seine Erfahrungen öfter gemeinsam aus und klärt falsche Erwartungen. So entsteht ein besseres gemeinsames Bild der Arbeit. Quelle: Kneisel (2020). Annahme: Die Studie untersucht wiederholte Reflexion, nicht die Regelmäßigkeit allein."
+      }
+    },
+    {
+      "_id": "conn-retroregelmaessigkeit-006",
+      "from": "elem-regelmaessigkeitRetrospektive",
+      "to": "elem-1fahG9AM",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Regelmäßige Retrospektiven sind ein fester Anlass, die eigene Arbeitsweise zu überprüfen und Verbesserungen anzustoßen. Lehtinen et al. haben echte Retrospektiven agiler Teams ausgewertet: Es entstanden konkrete Verbesserungen, aber viele Themen wurden immer wieder besprochen, ohne dass etwas passierte. Quelle: Lehtinen, Itkonen & Lassenius (2017), Recurring opinions or productive improvements – what agile teams actually discuss in retrospectives, Empirical Software Engineering, DOI: 10.1007/s10664-016-9464-2. Annahme: Regelmäßigkeit schafft nur die Gelegenheit. Ob sie zu Verbesserungen führt, hängt von der Umsetzung ab."
       }
     }
   ]
