@@ -5167,6 +5167,22 @@
         "measurability": 0.5,
         "influenceability": 0.5
       }
+    },
+    {
+      "_id": "elem-informationsgehaltArtefakt",
+      "attributes": {
+        "label": "Aufgabenbezogener Informationsgehalt des Artefakts",
+        "element type": "Einflussfaktoren",
+        "cluster": "Informationsspeicherung (Persistenz)",
+        "tags": [
+          "Technik",
+          "Organisation",
+          "operativ"
+        ],
+        "description": "Wie vollständig ein Arbeitsergebnis, z. B. ein Dokument, Modell, Prototyp oder Code, die Inhalte enthält, die für eine bestimmte Aufgabe und Nutzergruppe gebraucht werden. Es zählt nur, was im Artefakt ausdrücklich steht oder dargestellt ist. Ein bloßer Verweis auf eine andere Quelle zählt nicht, Wiederholungen zählen nur einmal. Wie viel Text es gibt, wie detailliert, richtig, aktuell und verständlich er ist und ob das Artefakt genutzt wird, wird getrennt betrachtet. Grundlage: Wang & Strong (1996), S. 16–21, DOI: 10.1080/07421222.1996.11518099.",
+        "measurability": 0.5,
+        "influenceability": 0.5
+      }
     }
   ],
   "connections": [
@@ -14056,6 +14072,32 @@
         "label": "[A]",
         "connection type": "+-",
         "description": "Bei tatsächlicher Nachnutzung kann höhere Nachnutzbarkeit spätere Rückfragen und Abstimmungen des nachnutzenden Teams verringern, wenn relevante Kontextinformationen selbstständig erschlossen werden können. Grundlage: Yoon (2017), Diskussion. Die Übertragung berichteter Datenreuse-Erfahrungen auf Koordinationsaufwand bleibt eine Annahme. Herstellungskosten und zusätzliche Abstimmungen neuer Anwendungen sind getrennt zu erfassen; eine Nettoersparnis wird nicht behauptet."
+      }
+    },
+    {
+      "_id": "conn-artefaktinformationsgehalt-001",
+      "from": "elem-reviewQualitaet",
+      "to": "elem-informationsgehaltArtefakt",
+      "direction": "directed",
+      "delayed": true,
+      "reversed": false,
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Prüfen Fachleute ein Artefakt gründlich, fallen fehlende Inhalte auf und können ergänzt werden. Das gilt, sofern jemand die Lücken auch tatsächlich schließt. Quelle: Basili et al. (1996), Abschn. 1.2 und 3.1. Annahme: Die Studie untersucht, wie Fehler gefunden werden, nicht wie Inhalte ergänzt werden."
+      }
+    },
+    {
+      "_id": "conn-artefaktinformationsgehalt-005",
+      "from": "elem-informationsgehaltArtefakt",
+      "to": "elem-NmSn5Afu",
+      "direction": "directed",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Enthält ein Artefakt alle Informationen, die für eine Entscheidung wichtig sind, können die Alternativen besser bewertet werden. Voraussetzung ist, dass die Informationen richtig sind und auch gelesen werden. Quelle: Ahituv et al. (1998). Annahme: Unter Zeitdruck brachte vollständige Information einem Teil der Teilnehmenden keinen Vorteil."
       }
     }
   ]
