@@ -5167,6 +5167,23 @@
         "measurability": 0.5,
         "influenceability": 0.5
       }
+    },
+    {
+      "_id": "elem-effizienzKoordinationsprozesse",
+      "attributes": {
+        "label": "Effizienz der Koordinationsprozesse",
+        "element type": "Einflussfaktoren",
+        "cluster": "Ergebnisgrößen (Outcomes)",
+        "tags": [
+          "Mensch",
+          "Organisation",
+          "operativ",
+          "taktisch"
+        ],
+        "description": "Wie viel Aufwand ein Team braucht, um Abhängigkeiten, Zuständigkeiten und Übergaben zwischen Aufgaben gut abzustimmen. Effizienter heißt: Das gleiche gute Abstimmungsergebnis wird mit weniger Aufwand erreicht, oder ein besseres Ergebnis mit gleichem Aufwand. Zum Aufwand zählt die Zeit aller Beteiligten, auch für informelle Absprachen, Chats und Wartezeiten. Wer notwendige Abstimmung einfach weglässt, wird dadurch nicht effizienter. Wie gut die spätere Arbeit und ihr Ergebnis sind, wird getrennt betrachtet. Grundlage: Malone & Crowston (1994), DOI: 10.1145/174666.174668.",
+        "measurability": 0.5,
+        "influenceability": 0.5
+      }
     }
   ],
   "connections": [
@@ -14056,6 +14073,43 @@
         "label": "[A]",
         "connection type": "+-",
         "description": "Bei tatsächlicher Nachnutzung kann höhere Nachnutzbarkeit spätere Rückfragen und Abstimmungen des nachnutzenden Teams verringern, wenn relevante Kontextinformationen selbstständig erschlossen werden können. Grundlage: Yoon (2017), Diskussion. Die Übertragung berichteter Datenreuse-Erfahrungen auf Koordinationsaufwand bleibt eine Annahme. Herstellungskosten und zusätzliche Abstimmungen neuer Anwendungen sind getrennt zu erfassen; eine Nettoersparnis wird nicht behauptet."
+      }
+    },
+    {
+      "_id": "conn-koordinationseffizienz-001",
+      "from": "elem-mentalModelle",
+      "to": "elem-effizienzKoordinationsprozesse",
+      "direction": "directed",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Haben alle ein zutreffendes gemeinsames Bild der Aufgabe, können sie vorhersehen, was die anderen brauchen. Dadurch fallen viele Rückfragen und Klärungsrunden weg. Quelle: Entin & Serfaty (1999). Annahme: Die Studie untersucht ein Trainingsprogramm, nicht die mentalen Modelle allein."
+      }
+    },
+    {
+      "_id": "conn-koordinationseffizienz-005",
+      "from": "elem-effizienzKoordinationsprozesse",
+      "to": "elem-K92vjGHC",
+      "direction": "directed",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Wird für die Abstimmung weniger Zeit gebraucht, bleibt mehr Zeit für die eigentliche Arbeit, und das Team schafft mehr. Voraussetzung ist, dass die gewonnene Zeit dort eingesetzt wird, wo der Engpass liegt. Quelle: Legros et al. (2006), Abschn. 2.1.4, S. 12. Annahme: Übertragung eines Produktionsmodells."
+      }
+    },
+    {
+      "_id": "conn-koordinationseffizienz-006",
+      "from": "elem-arbeitszeitOverlap",
+      "to": "elem-effizienzKoordinationsprozesse",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Arbeiten Teammitglieder zur gleichen Zeit, können sie Fragen sofort klären. Ohne gemeinsame Arbeitszeit wartet man oft bis zum nächsten Tag auf eine Antwort, und Missverständnisse brauchen mehrere Runden. Espinosa et al. zeigen in einem Experiment, dass Teams mit weniger gemeinsamer Arbeitszeit mehr Abstimmungsprobleme haben und schlechter abschneiden. Quelle: Espinosa, Nan & Carmel (2015), Temporal Distance, Communication Patterns, and Task Performance in Teams, Journal of Management Information Systems 32(1), 151–191, DOI: 10.1080/07421222.2015.1029390. Annahme: Laborexperiment. Gemessen wurde die Teamleistung, nicht die Koordinationseffizienz direkt."
       }
     }
   ]
