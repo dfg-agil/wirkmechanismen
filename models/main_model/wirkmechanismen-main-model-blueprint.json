@@ -5167,6 +5167,22 @@
         "measurability": 0.5,
         "influenceability": 0.5
       }
+    },
+    {
+      "_id": "elem-definitionFertigstellungskriterien",
+      "attributes": {
+        "label": "Festlegungsgrad der Fertigstellungskriterien",
+        "description": "Wie vollständig für die Arbeitsergebnisse und Prozessschritte verbindlich festgelegt ist, wann etwas als fertig gilt. Dazu gehören z. B. die Definition of Done, Akzeptanzkriterien einzelner Aufgaben und Abschlussbedingungen einzelner Prozessstufen. Festgelegt heißt: von einer zuständigen Stelle verbindlich beschlossen. Betrachtet wird, wie viele der nötigen Kriterien festgelegt sind, nicht wie gut sie sind. Ob die Kriterien bekannt, verstanden, angewendet und erfüllt werden, wird getrennt betrachtet. Grundlagen: Kopczyńska et al. (2022), DOI: 10.1016/j.jss.2022.111479; Sargent (2013), DOI: 10.1057/jos.2012.20.",
+        "element type": "Einflussfaktoren",
+        "cluster": "Rahmenbedingungen (Kontext/Moderatoren)",
+        "tags": [
+          "Organisation",
+          "operativ",
+          "taktisch"
+        ],
+        "measurability": 0.5,
+        "influenceability": 0.5
+      }
     }
   ],
   "connections": [
@@ -14056,6 +14072,50 @@
         "label": "[A]",
         "connection type": "+-",
         "description": "Bei tatsächlicher Nachnutzung kann höhere Nachnutzbarkeit spätere Rückfragen und Abstimmungen des nachnutzenden Teams verringern, wenn relevante Kontextinformationen selbstständig erschlossen werden können. Grundlage: Yoon (2017), Diskussion. Die Übertragung berichteter Datenreuse-Erfahrungen auf Koordinationsaufwand bleibt eine Annahme. Herstellungskosten und zusätzliche Abstimmungen neuer Anwendungen sind getrennt zu erfassen; eine Nettoersparnis wird nicht behauptet."
+      }
+    },
+    {
+      "_id": "conn-kriteriendefinition-001",
+      "from": "elem-backlogRefinement",
+      "to": "elem-definitionFertigstellungskriterien",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Im Refinement fällt auf, wo Fertigstellungskriterien fehlen. Diese können dann verbindlich festgelegt werden, sofern die zuständigen Personen dabei sind und entscheiden. Quelle: Kopczyńska et al. (2022), Abschn. 6.1, DOI: 10.1016/j.jss.2022.111479. Annahme: Darüber zu sprechen allein reicht nicht."
+      }
+    },
+    {
+      "_id": "conn-kriteriendefinition-002",
+      "from": "elem-retrospektive001",
+      "to": "elem-definitionFertigstellungskriterien",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "In Retrospektiven erkennt das Team Lücken in seinen Fertigstellungskriterien und kann Ergänzungen vorschlagen, die dann beschlossen werden. Quelle: Kopczyńska et al. (2022), Abschn. 6.1. Annahme: Die Vorschläge müssen auch tatsächlich beschlossen werden."
+      }
+    },
+    {
+      "_id": "conn-kriteriendefinition-003",
+      "from": "elem-definitionFertigstellungskriterien",
+      "to": "elem-uDiTVbXE",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Sind die Kriterien festgelegt, verständlich formuliert und an Beispielen erklärt, weiß das Team besser, wann etwas fertig ist. Quelle: Glinz & Fricker (2015), Abschn. 6 und 8. Annahme: Festgelegte Kriterien garantieren noch kein Verständnis."
+      }
+    },
+    {
+      "_id": "conn-kriteriendefinition-004",
+      "from": "elem-definitionFertigstellungskriterien",
+      "to": "elem-lcDSwFU2",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Ist verbindlich festgelegt, was ein fertiges Ergebnis erfüllen muss, z. B. Tests, Reviews oder Dokumentation, werden diese Schritte seltener ausgelassen, und die Ergebnisse werden besser. In einer Umfrage unter Softwareentwicklern nennen die Befragten eine höhere Produktqualität als einen der Hauptnutzen einer Definition of Done. Quelle: Kopczyńska, Ochodek, Piechowiak & Nawrocki (2022), On the benefits and problems related to using Definition of Done – A survey study, Journal of Systems and Software 193, 111479, DOI: 10.1016/j.jss.2022.111479. Annahme: Die Umfrage gibt die Wahrnehmung der Befragten wieder. Die Kriterien müssen außerdem angewendet werden."
       }
     }
   ]
