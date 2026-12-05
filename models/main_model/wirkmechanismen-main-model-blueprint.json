@@ -5180,7 +5180,7 @@
           "operativ",
           "taktisch"
         ],
-        "description": "Ausmaß, in dem vorab benannte Kommunikationsmedien einer festgelegten Beteiligtenkonstellation für benannte Kommunikationssituationen zu den betrachteten Zeitpunkten technisch beziehungsweise räumlich funktionsbereit und organisatorisch zugänglich sind. Erfasst werden synchrone und asynchrone Formen, einschließlich persönlicher Begegnungen, Telefonie, Text-, Video- und gemeinsam verwendeter visueller Kommunikationsmedien. Für jedes Medium werden die benötigten Basisfunktionen, berechtigten Beteiligten und Prüfzeitpunkte vorab festgelegt. Bloße Existenz, Beschaffbarkeit oder zugesagte Bereitstellung genügt nicht. Erforderliche Geräte, Verbindungen, kompatible Gegenstellen, Zugangsrechte und gegebenenfalls Räume müssen die Nutzung des benannten Mediums ermöglichen. Aufgabeneignung, Medienreichhaltigkeit, Medienkompetenz, Nutzungsbereitschaft, gemeinsame freie Gesprächszeit, tatsächliche Nutzung und Verfügbarkeit bestimmter Informationsinhalte bleiben getrennt. Technische Erreichbarkeit einer Gegenstelle bedeutet einen nutzbaren Kanal beziehungsweise ein adressierbares Konto, nicht persönliche Anwesenheit, Antwortbereitschaft oder einen gemeinsamen Termin. Maßgeblich ist die Verfügbarkeit des Kanals, nicht das Zustandekommen einer konkreten Unterhaltung; persönliche Begegnungen setzen räumlich realisierbaren Zugang voraus. Grundlage: Kraut et al. (1998), DOI: 10.1287/orsc.9.4.437. Die Studie erfasst bereitgestellte Videotelefonie getrennt von Nutzung; die Erweiterung auf ein medienübergreifendes Prüfprofil ist ein eigener Vorschlag. Messvorschlag: pro Medium, Beteiligtenkonstellation und Prüfzeitpunkt Berechtigungen, Funktionsbereitschaft, Erreichbarkeit der benötigten Endpunkte und gegebenenfalls Raumzugang prüfen. Bestätigt verfügbar, nachweislich nicht verfügbar und Nachweis ungeklärt getrennt ausweisen; Ursachen ergänzend dokumentieren. Keine unbegründete Gesamtnote oder Zählung zusätzlicher Apps als zusätzliche Verfügbarkeit. Verläufe nur bei gleicher Referenzmenge vergleichen; Momentprüfungen belegen keine durchgängige Verfügbarkeit eines Zeitfensters. Prüfregeln sind zu pilotieren. Messbarkeit 1: der abgegrenzte Kanalzustand ist durch Funktions- und Zugangsprüfungen unmittelbar überprüfbar; geprüft werden keine Kompetenz oder Wirkungsqualität. Beeinflussbarkeit 0.5: zuständige IT-, Raum- und Ressourcenverantwortliche können im benannten Bereitstellungs- und Betriebszeitraum innerhalb ihres Mandats Zugänge und Betrieb gestalten; Budget, externe Anbieter und organisationsübergreifende Rechte begrenzen ihren Einfluss.",
+        "description": "Wie gut bestimmte Kommunikationsmittel für die Beteiligten zum benötigten Zeitpunkt tatsächlich funktionieren und zugänglich sind. Dazu gehören persönliche Treffen, Telefon, Chat, E-Mail, Videokonferenzen und gemeinsame Whiteboards. Verfügbar heißt: Geräte, Verbindung, Zugangsrechte und, wo nötig, Räume sind vorhanden, und die Gegenseite ist technisch erreichbar. Dass ein Werkzeug existiert, bestellt oder versprochen ist, reicht nicht. Ob das Medium zur Aufgabe passt, ob die Beteiligten damit umgehen können und ob sie es tatsächlich nutzen, wird getrennt betrachtet. Grundlage: Kraut et al. (1998), DOI: 10.1287/orsc.9.4.437.",
         "measurability": 1,
         "influenceability": 0.5
       }
@@ -14085,7 +14085,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Die Möglichkeit, benötigte Geräte, Räume oder Software kurzfristig bereitzustellen, kann die praktische Medienverfügbarkeit erhöhen, wenn konkrete Bedarfe ausgelöst, Ressourcen rechtzeitig geliefert, integriert und erforderliche Zugänge freigeschaltet werden. Grundlage: Sirmon et al. (2007), S. 277–278 und 283–285. Übertragung unternehmensbezogener Ressourcenprozesse auf Kommunikationsmedien; Beschaffbarkeit oder Zusage allein genügt nicht."
+        "description": "Können benötigte Geräte, Räume oder Software kurzfristig bereitgestellt werden, sind die Kommunikationsmittel eher verfügbar, sofern sie rechtzeitig geliefert, eingerichtet und freigeschaltet werden. Quelle: Sirmon et al. (2007), S. 277–278 und 283–285. Annahme: Die Studie betrachtet Ressourcen von Unternehmen allgemein."
       }
     },
     {
@@ -14098,7 +14098,18 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Praktische Verfügbarkeit des betrachteten Mediums kann dessen Nutzung ermöglichen, wenn bisherige Zugangshürden entfallen und Kommunikationsbedarf, erreichbare Gesprächspartner sowie Nutzungsbereitschaft bestehen. Quelle: Kraut et al. (1998), S. 444–446. Die Studie betrifft Videotelefonie; eine allgemeine Nutzungssteigerung durch zusätzliche Medien folgt daraus nicht. Übertragung auf teambezogene Nutzung bleibt eine Annahme; beide Konstrukte sind getrennt zu erheben."
+        "description": "Wenn ein Kommunikationsmittel wirklich funktioniert und zugänglich ist, wird es eher genutzt, sofern es Gesprächsbedarf und erreichbare Gesprächspartner gibt. Quelle: Kraut et al. (1998), S. 444–446, DOI: 10.1287/orsc.9.4.437. Annahme: Die Studie betrifft Videotelefonie."
+      }
+    },
+    {
+      "_id": "conn-medienverfuegbarkeit-003",
+      "from": "elem-praktischeVerfuegbarkeitKommunikationsmedien",
+      "to": "elem-kommunikationsMediumPassung",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Ein Team kann das passende Medium nur wählen, wenn es tatsächlich verfügbar ist. Für eine schwierige Abstimmung braucht man z. B. ein Videogespräch statt einer E-Mail. Die Theorie der Mediensynchronizität beschreibt, dass unterschiedliche Kommunikationsaufgaben unterschiedliche Medien brauchen und dass die Leistung besser wird, wenn Medium und Aufgabe zusammenpassen. Quelle: Dennis, Fuller & Valacich (2008), Media, Tasks, and Communication Processes: A Theory of Media Synchronicity, MIS Quarterly 32(3), 575–600, DOI: 10.2307/25148857. Annahme: Theorie. Dass ein Medium verfügbar ist, garantiert nicht, dass es richtig gewählt wird."
       }
     }
   ]
