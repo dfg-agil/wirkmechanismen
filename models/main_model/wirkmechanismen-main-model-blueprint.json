@@ -5163,7 +5163,7 @@
           "taktisch",
           "operativ"
         ],
-        "description": "Eignung gemeinsam erarbeiteter Daten, Methoden, Software oder anderer Ergebnisartefakte für eine spätere Verwendung durch fachkundige Dritte. Maßgeblich sind ausreichende Dokumentation, nachvollziehbare Herkunft, zugängliche erforderliche Bestandteile und geklärte Nutzungsbedingungen für benannte Nachnutzungszwecke.\n\nQuelle: Wilkinson, M. D. et al. (2016). The FAIR Guiding Principles for scientific data management and stewardship. Scientific Data, 3, 160018. DOI: 10.1038/sdata.2016.18.\n\nBeurteilung: artefakt- und zweckbezogenes Prüfprofil mit fachkundigen Dritten; noch zu pilotieren. Messbarkeit 0.5: Operationalisierung und Vergleichbarkeit zwischen Szenarien sind noch zu prüfen. Beeinflussbarkeit 0.5: Ergebnisgestaltung und Bereitstellung liegen teilweise im Projektmandat; Rechte, externe Abhängigkeiten und spätere Anforderungen begrenzen den Einfluss.",
+        "description": "Wie gut sich gemeinsam erarbeitete Daten, Methoden, Software oder andere Ergebnisse später von fachkundigen Dritten weiterverwenden lassen. Dafür müssen die Ergebnisse ausreichend dokumentiert sein, ihre Herkunft muss nachvollziehbar sein, die nötigen Bestandteile müssen zugänglich sein und die Nutzungsbedingungen müssen geklärt sein. Quelle: Wilkinson et al. (2016), The FAIR Guiding Principles for scientific data management and stewardship, Scientific Data 3, 160018, DOI: 10.1038/sdata.2016.18.",
         "measurability": 0.5,
         "influenceability": 0.5
       }
@@ -14033,7 +14033,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Reviews können die Nachnutzbarkeit erhöhen, wenn sie Nachnutzungshürden prüfen und fachlich vertretbare Korrekturen tatsächlich umgesetzt werden. Grundlage: Peer et al. (2014), S. 266–271; Marsolek et al. (2023), Ergebnisse, Abb. 3–4. Die Übertragung kuratorischer Datenreviews auf allgemeine Reviewqualität und unterschiedliche Forschungsartefakte bleibt eine Annahme; reine Prüfung genügt nicht."
+        "description": "Prüfen Reviews gezielt, was eine Nachnutzung erschwert, und werden die Mängel behoben, lassen sich die Ergebnisse besser weiterverwenden. Quellen: Peer et al. (2014), S. 266–271; Marsolek et al. (2023), Ergebnisse, Abb. 3–4. Annahme: Die Studien betreffen Datenkuratierung. Prüfen allein reicht nicht."
       }
     },
     {
@@ -14044,7 +14044,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Externalisierung kann die Nachnutzbarkeit erhöhen, wenn zuvor implizite Herstellungsannahmen und Anwendungsgrenzen geklärt und für fachkundige Dritte im Ergebnisartefakt nutzbar gemacht werden. Grundlage: Hoeppe (2021), Abschn. 3.4 und 4.1. Die Übertragung der beobachteten Kataloggestaltung auf den allgemeinen Externalisierungsfaktor und andere Artefaktarten bleibt eine Annahme; bloße Kommunikation im Ursprungsteam genügt nicht."
+        "description": "Werden unausgesprochene Annahmen und Anwendungsgrenzen eines Ergebnisses aufgeschrieben, können auch Außenstehende es richtig einsetzen. Quelle: Hoeppe (2021), Abschn. 3.4 und 4.1. Annahme: Die Studie untersucht astronomische Kataloge. Es reicht nicht, die Annahmen nur im eigenen Team zu besprechen."
       }
     },
     {
@@ -14055,7 +14055,18 @@
       "attributes": {
         "label": "[A]",
         "connection type": "+-",
-        "description": "Bei tatsächlicher Nachnutzung kann höhere Nachnutzbarkeit spätere Rückfragen und Abstimmungen des nachnutzenden Teams verringern, wenn relevante Kontextinformationen selbstständig erschlossen werden können. Grundlage: Yoon (2017), Diskussion. Die Übertragung berichteter Datenreuse-Erfahrungen auf Koordinationsaufwand bleibt eine Annahme. Herstellungskosten und zusätzliche Abstimmungen neuer Anwendungen sind getrennt zu erfassen; eine Nettoersparnis wird nicht behauptet."
+        "description": "Sind Ergebnisse gut nachnutzbar, muss ein Team, das sie weiterverwendet, weniger nachfragen und abstimmen. Quelle: Yoon (2017), Diskussion. Annahme: Die Aufbereitung kostet selbst Aufwand. Eine Nettoersparnis wird nicht behauptet."
+      }
+    },
+    {
+      "_id": "conn-nachnutzbarkeit-004",
+      "from": "elem-nachnutzbarkeitGemeinsamerForschungsergebnisse",
+      "to": "elem-0er3OquT",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Gut dokumentierte, nachnutzbare Ergebnisse bleiben der Organisation als festgehaltenes Wissen erhalten, auch wenn die beteiligten Personen gehen. Nonaka beschreibt, wie Wissen erst durch Dokumentation und Verknüpfung für die ganze Organisation verfügbar wird. Quelle: Nonaka (1994), A Dynamic Theory of Organizational Knowledge Creation, Organization Science 5(1), 14–37, DOI: 10.1287/orsc.5.1.14. Annahme: allgemeine Theorie zur Wissensentstehung, keine Studie zur Nachnutzung von Forschungsergebnissen."
       }
     }
   ]
