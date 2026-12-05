@@ -5167,6 +5167,23 @@
         "measurability": 0.5,
         "influenceability": 0.5
       }
+    },
+    {
+      "_id": "elem-erfuellungsquoteTeamzusagen",
+      "attributes": {
+        "label": "Erfüllungsquote der Teamzusagen",
+        "element type": "Einflussfaktoren",
+        "cluster": "Ergebnisgrößen (Outcomes)",
+        "tags": [
+          "Mensch",
+          "Organisation",
+          "operativ",
+          "taktisch"
+        ],
+        "measurability": 0.5,
+        "influenceability": 0.5,
+        "description": "Welcher Anteil der Zusagen, die ein Team ausdrücklich übernommen hat, im betrachteten Zeitraum vollständig und rechtzeitig erfüllt wurde, und zwar so, wie sie ursprünglich vereinbart waren. Ziele, Schätzungen, bloße Pläne und Zusagen einzelner Personen zählen nicht als Teamzusagen. Teilweise oder verspätete Erfüllung zählt nicht als erfüllt. Wird eine Zusage nachträglich geändert, zählt sie trotzdem mit ihrer ursprünglichen Vereinbarung. Ob die Zusagen sinnvoll waren und wie gut die Ergebnisse sind, wird getrennt betrachtet. Grundlage: Ballard & Tommelein (2021), Lean Construction Journal, Abschn. 8.2.14 (Kennzahl „Percent Plan Complete“)."
+      }
     }
   ],
   "connections": [
@@ -14056,6 +14073,61 @@
         "label": "[A]",
         "connection type": "+-",
         "description": "Bei tatsächlicher Nachnutzung kann höhere Nachnutzbarkeit spätere Rückfragen und Abstimmungen des nachnutzenden Teams verringern, wenn relevante Kontextinformationen selbstständig erschlossen werden können. Grundlage: Yoon (2017), Diskussion. Die Übertragung berichteter Datenreuse-Erfahrungen auf Koordinationsaufwand bleibt eine Annahme. Herstellungskosten und zusätzliche Abstimmungen neuer Anwendungen sind getrennt zu erfassen; eine Nettoersparnis wird nicht behauptet."
+      }
+    },
+    {
+      "_id": "conn-teamzusagenerfuellung-001",
+      "from": "elem-jz5ga33J",
+      "to": "elem-erfuellungsquoteTeamzusagen",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Werden drohende Verzögerungen früh erkannt und rechtzeitig Gegenmaßnahmen ergriffen, hält das Team seine Zusagen eher ein. Quelle: Ballard & Tommelein (2021), Abschn. 8.2.12. Annahme: Übertragung aus dem Bauwesen."
+      }
+    },
+    {
+      "_id": "conn-teamzusagenerfuellung-002",
+      "from": "elem-stabilitaetProjektbezogenerRessourcenversorgung",
+      "to": "elem-erfuellungsquoteTeamzusagen",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Stehen die nötigen Personen und Arbeitsmittel verlässlich zur Verfügung, kommt es seltener zu Unterbrechungen, und Zusagen werden eher eingehalten. Quelle: Ballard & Howell (1998), Abschn. „Quality Requirements of Commitment Plans“, DOI: 10.1061/(ASCE)0733-9364(1998)124:1(11). Annahme: Andere Ausfallursachen können den Effekt schwächen."
+      }
+    },
+    {
+      "_id": "conn-teamzusagenerfuellung-007",
+      "from": "elem-erfuellungsquoteTeamzusagen",
+      "to": "elem-1qjjXjCN",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Erleben Teammitglieder, dass Zusagen eingehalten werden und andere verlässlich beitragen, wächst das Vertrauen. Quellen: Palanski et al. (2011), Studie 1–2; Schweitzer et al. (2006), S. 6–11. Annahme: Das gilt nicht, wenn nur leichte Zusagen gemacht werden."
+      }
+    },
+    {
+      "_id": "conn-teamzusagenerfuellung-008",
+      "from": "elem-K1bUPwjJ",
+      "to": "elem-erfuellungsquoteTeamzusagen",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Werden nur Aufgaben zugesagt, die wirklich vorbereitet und machbar sind, werden mehr Zusagen eingehalten. Ballard & Howell zeigen in Bauprojekten, dass die Quote erfüllter Zusagen steigt, wenn Pläne vorher auf Machbarkeit geprüft werden („Shielding“). Quelle: Ballard & Howell (1998), Shielding Production: Essential Step in Production Control, Journal of Construction Engineering and Management 124(1), 11–17, DOI: 10.1061/(ASCE)0733-9364(1998)124:1(11). Annahme: Übertragung aus dem Bauwesen."
+      }
+    },
+    {
+      "_id": "conn-teamzusagenerfuellung-009",
+      "from": "elem-xGnKBSH9",
+      "to": "elem-erfuellungsquoteTeamzusagen",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Steht ein Team innerlich hinter seinen Zielen und Zusagen, setzt es sich stärker für deren Erfüllung ein. Eine Metaanalyse zeigt, dass höhere Zielbindung mit höherer Leistung einhergeht, vor allem bei schwierigen Zielen. Quelle: Klein, Wesson, Hollenbeck & Alge (1999), Goal commitment and the goal-setting process, Journal of Applied Psychology 84(6), 885–896, DOI: 10.1037/0021-9010.84.6.885. Annahme: Die Metaanalyse betrachtet überwiegend Einzelpersonen und nicht die Zusagenquote direkt."
       }
     }
   ]
