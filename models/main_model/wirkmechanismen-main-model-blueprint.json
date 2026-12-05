@@ -5180,7 +5180,7 @@
           "operativ",
           "taktisch"
         ],
-        "description": "Grad der Übereinstimmung tatsächlicher prioritätsgebundener Arbeitsaufnahme- und Fortsetzungsentscheidungen sowie Ressourcenzuweisungen mit den für benannte Aufgaben, Beteiligte und Zeitpunkte geltenden verbindlichen Vorrangregeln. Diese Umsetzungsaspekte werden getrennt beurteilt. Maßgeblich sind die vor der bewerteten Entscheidung autorisierte Prioritätenfassung, erlaubte Gleichrangigkeiten und Ausnahmen sowie die damals ausführbaren Aufgaben, Abhängigkeiten und verfügbaren Kapazitäten. Eine rechtzeitig autorisierte Änderung gilt erst ab ihrem Geltungsbeginn; nachträgliche Umpriorisierung beseitigt frühere Abweichungen nicht. Begründete, aber nicht autorisierte Abweichungen werden gesondert ausgewiesen und nicht allein wegen ihrer fachlichen Zweckmäßigkeit als konform bewertet. Die Reihenfolge tatsächlicher Fertigstellungen ist ohne entsprechende verbindliche Regel und vergleichbare Ausführungsbedingungen kein Konformitätsnachweis. Priorisierungsqualität, Kenntnis und Verständnis der Prioritäten, allgemeine Regelbefolgung, Termintreue, Produktivität und Ergebnisqualität bleiben getrennt; auch ungeeignete Prioritäten können konform umgesetzt werden. Grundlage zur Trennung von vorgegebener Priorität und tatsächlicher Aufgabenwahl: Lewis, Gutzwiller und Johnson (2024), DOI: 10.1016/j.apergo.2024.104317, Abstract. Die Erweiterung auf Projektumsetzung und Ressourcenzuweisung ist eine eigene Operationalisierung. Messvorschlag: vorab abgegrenzte Entscheidungsepisoden mit versionierter Prioritätenreferenz und zulässigen Ausnahmen gegen unabhängige, zeitlich zuordenbare Umsetzungsnachweise prüfen. Reguläre Konformität, autorisierte Ausnahme, bestätigte Abweichung, fehlende Prioritätenreferenz und ungeklärte Nachweise getrennt ausweisen. Nachweisverbesserung allein belegt keine Verhaltensverbesserung. Keine unbegründete Gesamtnote oder Rangkorrelation; Arbeitsaufnahme, Fortsetzung und Ressourcenzuweisung als getrenntes Fallprofil beurteilen. Fallauswahl und Bewertungsanker sind zu pilotieren. Messbarkeit 0.5: Referenzgültigkeit, Ausführbarkeit und Entscheidungsnachweise erfordern kontextbezogene Prüfung. Beeinflussbarkeit 0.5: mandatierte Teammitglieder und Arbeitsverantwortliche können im betrachteten Arbeitsabschnitt eigene Entscheidungen steuern; externe Eingriffe, konkurrierende Mandate und Ressourcenrestriktionen begrenzen ihren Einfluss.",
+        "description": "Wie gut die tatsächliche Arbeit eines Teams den verbindlich festgelegten Prioritäten folgt. Betrachtet wird, welche Aufgaben begonnen oder fortgesetzt werden und wie Personen und Mittel verteilt werden. Maßgeblich sind die Prioritäten, die zum Zeitpunkt der Entscheidung galten, einschließlich erlaubter Ausnahmen. Eine nachträgliche Umpriorisierung macht eine frühere Abweichung nicht ungeschehen. Eine Abweichung, die fachlich sinnvoll, aber nicht abgestimmt ist, wird gesondert erfasst. Ob die Prioritäten selbst sinnvoll sind, wird getrennt betrachtet: Auch ungeeignete Prioritäten können konform umgesetzt werden. Grundlage: Lewis, Gutzwiller & Johnson (2024), DOI: 10.1016/j.apergo.2024.104317.",
         "measurability": 0.5,
         "influenceability": 0.5
       }
@@ -14085,7 +14085,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Klare, adressatengerechte Übermittlung geltender Prioritäten kann prioritätskonforme Aufgabenwahl erleichtern, wenn Entscheidende entsprechende Handlungsmöglichkeiten besitzen. Quelle: Lewis et al. (2024), Abstract. Prioritätsinstruktionen erhöhten die Wahl vorgegebener Aufgaben unter untersuchten Konfliktbedingungen; allgemeine Kommunikationsqualität wurde nicht isoliert geprüft. Die Übertragung auf Projektentscheidungen bleibt eine Annahme. Kommunikationsmerkmale und tatsächliche Auswahl sind unabhängig zu bewerten."
+        "description": "Werden die geltenden Prioritäten klar und verständlich mitgeteilt, richten die Beteiligten ihre Aufgabenwahl eher danach aus. Quelle: Lewis et al. (2024), DOI: 10.1016/j.apergo.2024.104317. Annahme: In der Studie führten klare Prioritätsvorgaben zu prioritätsgerechter Aufgabenwahl. Allgemeine Kommunikationsqualität wurde nicht untersucht."
       }
     },
     {
@@ -14098,7 +14098,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Beobachtete Umsetzung zuvor mitgeteilter und akzeptierter Prioritäten kann Vertrauen unterstützen, wenn Beteiligte darin Verlässlichkeit angekündigten Handelns erkennen. Quelle: Palanski et al. (2011), Abschn. Study 1: Measures und Results. Übertragung wahrgenommener Team-Verhaltensintegrität auf unabhängig geprüfte Prioritätskonformität und Vertrauen zwischen Mitgliedern bleibt eine Annahme. Vertrauen ist zeitlich nachgelagert und getrennt von Konformitätsurteilen zu erheben."
+        "description": "Erleben Teammitglieder, dass vereinbarte Prioritäten auch umgesetzt werden, halten sie einander für verlässlicher. Quelle: Palanski et al. (2011), Study 1. Annahme: Die Studie misst, wie integer das Team wahrgenommen wird, nicht die Prioritätskonformität direkt."
       }
     }
   ]
