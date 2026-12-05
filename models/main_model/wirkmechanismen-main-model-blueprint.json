@@ -5167,6 +5167,23 @@
         "measurability": 0.5,
         "influenceability": 0.5
       }
+    },
+    {
+      "_id": "elem-transparenzVerfuegbarerInformationen",
+      "attributes": {
+        "label": "Transparenz verfügbarer Informationen",
+        "description": "Wie gut Beteiligte nachvollziehen können, welche aufgabenrelevanten Informationen in ihrem Bereich vorhanden sind, worum es darin geht und wie man an sie herankommt. Gemeint sind Dokumente ebenso wie Hinweise auf Personen, die etwas wissen. Dazu gehört, dass erkennbar ist, wo die Information liegt, wer zuständig ist, wer Zugriff hat und wie aktuell sie ist. Einschränkungen und Unklarheiten beim Zugang werden offen ausgewiesen. Ob man tatsächlich Zugriff bekommt und ob die Informationen passen, verstanden und genutzt werden, wird getrennt betrachtet. Grundlagen: Eppler (2001), DOI: 10.1109/HICSS.2001.926495; Wilkinson et al. (2016), DOI: 10.1038/sdata.2016.18.",
+        "element type": "Einflussfaktoren",
+        "cluster": "Informationsverteilung (Zugänglichkeit)",
+        "tags": [
+          "Mensch",
+          "Organisation",
+          "operativ",
+          "taktisch"
+        ],
+        "measurability": 0.5,
+        "influenceability": 0.5
+      }
     }
   ],
   "connections": [
@@ -14056,6 +14073,61 @@
         "label": "[A]",
         "connection type": "+-",
         "description": "Bei tatsächlicher Nachnutzung kann höhere Nachnutzbarkeit spätere Rückfragen und Abstimmungen des nachnutzenden Teams verringern, wenn relevante Kontextinformationen selbstständig erschlossen werden können. Grundlage: Yoon (2017), Diskussion. Die Übertragung berichteter Datenreuse-Erfahrungen auf Koordinationsaufwand bleibt eine Annahme. Herstellungskosten und zusätzliche Abstimmungen neuer Anwendungen sind getrennt zu erfassen; eine Nettoersparnis wird nicht behauptet."
+      }
+    },
+    {
+      "_id": "conn-informationstransparenz-001",
+      "from": "elem-standardisierungsgradMetadatenTerminologie",
+      "to": "elem-transparenzVerfuegbarerInformationen",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Werden Informationen einheitlich beschrieben und verschlagwortet, findet man leichter heraus, was es gibt und wo es liegt. Die Angaben müssen aber gepflegt und verständlich angezeigt werden. Quelle: Musen et al. (2022), Results und Discussion. Annahme: Formale Standards allein garantieren keine richtigen Zugangsangaben."
+      }
+    },
+    {
+      "_id": "conn-informationstransparenz-002",
+      "from": "elem-reviewQualitaet",
+      "to": "elem-transparenzVerfuegbarerInformationen",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Prüfen Fachleute eine Informationsübersicht gezielt und werden gefundene Fehler korrigiert, wird sie verlässlicher. Quelle: Kim et al. (2003), S. 40–42, DOI: 10.1108/13673270310477270. Annahme: Fehler nur festzustellen reicht nicht."
+      }
+    },
+    {
+      "_id": "conn-informationstransparenz-004",
+      "from": "elem-transparenzVerfuegbarerInformationen",
+      "to": "elem-gdWissAust01",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Weiß man, welche Inhalte und Ansprechpartner es gibt, kann man gezielt nachfragen und teilen, sofern Bedarf besteht und die Wissensträger erreichbar und bereit sind. Quelle: Eppler (2001), Abschn. 3.6–4.1, DOI: 10.1109/HICSS.2001.926495. Annahme: theoretische Übertragung."
+      }
+    },
+    {
+      "_id": "conn-informationstransparenz-005",
+      "from": "elem-kollabArtefaktInfra",
+      "to": "elem-transparenzVerfuegbarerInformationen",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Gemeinsame digitale Werkzeuge wie Wikis, Intranets oder Dokumentenablagen mit Übersichtsseiten machen sichtbar, welche Informationen wo liegen. Eppler zeigt an Fallbeispielen, wie solche Wissenslandkarten im Intranet Informationen auffindbar machen. Quelle: Eppler (2001), Making knowledge visible through intranet knowledge maps, Proc. 34th HICSS, DOI: 10.1109/HICSS.2001.926495. Annahme: Das Werkzeug allein reicht nicht, die Inhalte müssen gepflegt werden."
+      }
+    },
+    {
+      "_id": "conn-informationstransparenz-006",
+      "from": "elem-transparenzVerfuegbarerInformationen",
+      "to": "elem-hHvH3JMB",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Vorhandenes Wissen wird nur genutzt, wenn man weiß, dass es existiert und wo es liegt. Alavi & Leidner beschreiben das Auffinden gespeicherten Wissens als Voraussetzung dafür, dass es angewendet wird. Quelle: Alavi & Leidner (2001), Knowledge Management and Knowledge Management Systems, MIS Quarterly 25(1), 107–136, DOI: 10.2307/3250961. Annahme: Übersichtsarbeit. Das Finden allein garantiert keine Nutzung."
       }
     }
   ]
