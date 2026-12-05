@@ -5106,7 +5106,7 @@
       "_id": "elem-disziplinbezogeneEinflussasymmetrien",
       "attributes": {
         "label": "Ausmaß disziplinbezogener Einflussasymmetrien",
-        "description": "Ungleichverteilung des tatsächlichen Einflusses der vertretenen Disziplinen auf verbindliche Projektentscheidungen, Ressourcenverteilung und Sichtbarkeit gemeinsamer Ergebnisse. Bewertet werden Unterschiede im festgelegten Projektzeitraum. Ihre Begründung durch Aufgabenmandate, Expertise oder institutionellen Status wird gesondert untersucht.\n\nQuellen: Gray (2008), DOI: 10.1016/j.amepre.2008.03.037; Nembhard und Edmondson (2006), DOI: 10.1002/job.413. Beurteilung anhand getrennter Einflussprofile für Entscheidungen, Ressourcenverteilung und Ergebnissichtbarkeit. Messbarkeit 0.5: tatsächliche Einflussnahme und disziplinäre Zuordnung erfordern triangulierte Fallbeurteilung. Beeinflussbarkeit 0.5: projektseitige Entscheidungs- und Beteiligungsverfahren sind teilweise gestaltbar; externe Mandate und institutionelle Machtpositionen begrenzen dies. Ungleichverteilung wird nicht mit ungerechtfertigter Dominanz gleichgesetzt.",
+        "description": "Wie ungleich der tatsächliche Einfluss der beteiligten Disziplinen im Projekt verteilt ist: auf verbindliche Entscheidungen, auf die Verteilung von Ressourcen und darauf, wer bei gemeinsamen Ergebnissen sichtbar wird. Ob die Ungleichheit sachlich begründet ist, z. B. durch Aufgabe oder Expertise, wird gesondert betrachtet. Ungleich verteilter Einfluss ist nicht automatisch ungerecht. Quellen: Gray (2008), DOI: 10.1016/j.amepre.2008.03.037; Nembhard & Edmondson (2006), DOI: 10.1002/job.413.",
         "element type": "Einflussfaktoren",
         "cluster": "Rahmenbedingungen (Kontext/Moderatoren)",
         "tags": [
@@ -13923,7 +13923,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "+-",
-        "description": "Delegierte Entscheidungsrechte können disziplinbezogene Einflussasymmetrien verringern, wenn sie zuvor einflussschwächere Disziplinen erreichen und praktisch nutzbar sind. Grundlage: Hays et al. (2022), Studie 2, Methodik. Untersucht wurden zugewiesene Machtstrukturen. Tatsächlich durchgeführte Delegation zwischen Disziplinen und deren Übergang in ausgeübten Einfluss sind zusätzliche Übertragungsannahmen; Delegation innerhalb der dominierenden Disziplin genügt nicht."
+        "description": "Werden Entscheidungsrechte auch an bisher weniger einflussreiche Disziplinen übertragen und können diese sie nutzen, gleicht sich der Einfluss an. Quelle: Hays et al. (2022), Studie 2, Methodik. Annahme: Die Studie untersucht zugewiesene Machtstrukturen, nicht Disziplinen. Delegation innerhalb der dominierenden Disziplin hilft nicht."
       }
     },
     {
@@ -13934,7 +13934,29 @@
       "attributes": {
         "label": "[A]",
         "connection type": "+-",
-        "description": "Disziplinbezogene Einflussasymmetrien können bei ausgeprägten Unterschieden im zugeschriebenen Respekt den tatsächlichen Wissensaustausch vermindern. Grundlage: Hays et al. (2022), Studien 1–2: selbstberichtete Austauschbreite beziehungsweise selbstberichtetes Wissensverbergen. Übertragungen auf Disziplinen und tatsächlichen Austausch bleiben Annahmen. Institutioneller Rang allein genügt nicht; bei geringer Statusdifferenzierung sind auch ausbleibende oder gegenläufige Effekte möglich."
+        "description": "Bei großen Unterschieden in Ansehen und Einfluss teilen die Beteiligten weniger Wissen und halten eher Wissen zurück. Quelle: Hays et al. (2022), Studien 1–2. Annahme: selbst berichtete Angaben; Übertragung auf Disziplinen. Ein formaler Rang allein reicht nicht."
+      }
+    },
+    {
+      "_id": "conn-einflussasymmetrien-005",
+      "from": "elem-disziplinbezogeneEinflussasymmetrien",
+      "to": "elem-psychSicherheit",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "+-",
+        "description": "Wer zu einer weniger einflussreichen Gruppe gehört, traut sich seltener, Fragen zu stellen oder Bedenken zu äußern. Nembhard & Edmondson zeigen in Krankenhausteams, dass Berufsgruppen mit niedrigerem Status weniger psychologische Sicherheit empfinden und dass eine einbeziehende Führung diesen Unterschied verringert. Quelle: Nembhard & Edmondson (2006), Journal of Organizational Behavior 27(7), 941–966, DOI: 10.1002/job.413. Annahme: Übertragung von Berufsgruppen auf Disziplinen."
+      }
+    },
+    {
+      "_id": "conn-einflussasymmetrien-006",
+      "from": "elem-disziplinbezogeneEinflussasymmetrien",
+      "to": "elem-effektivitaetKollaboration",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "+-",
+        "description": "Starke Hierarchien in Teams führen im Schnitt zu mehr Konflikten und damit zu schlechteren Teamergebnissen. Das zeigt eine Metaanalyse über viele Studien. Bei klar strukturierten Aufgaben kann Hierarchie auch helfen. Quelle: Greer, de Jong, Schouten & Dannals (2018), Journal of Applied Psychology 103(6), 591–613, DOI: 10.1037/apl0000291. Annahme: Die Metaanalyse betrachtet Hierarchie allgemein, nicht speziell zwischen Disziplinen."
       }
     },
     {
