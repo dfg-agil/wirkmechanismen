@@ -3742,7 +3742,7 @@
       "_id": "elem-pOq2hTBC",
       "attributes": {
         "label": "Frequenz der Lieferzyklen von (Teil)Ergebnissen",
-        "description": "Häufigkeit tatsächlich abgeschlossener Lieferzyklen innerhalb eines festgelegten Projektabschnitts und einer vorab abgegrenzten Lieferfolge. Eine Lieferfolge kann eigenständig bereitgestellte Teilergebnisse umfassen; der Abschluss des gesamten Projektergebnisses ist nicht erforderlich. Ein Zyklus ist abgeschlossen, sobald sein vorab bestimmter Ergebnisumfang in der vorgesehenen Bereitstellungsreife sämtlichen für diese Lieferfolge benannten Empfängern zur vorgesehenen Verwendung bereitgestellt ist. Geplante Zyklen, einzelne Bereitstellungsereignisse und tatsächliche Zyklusabschlüsse werden unterschieden. Mehrere Teilergebnisse, Dateiversionen oder Empfänger desselben Zyklus erzeugen keine zusätzlichen Zykluszählungen. Interne Fertigstellung, Sprintende, Review oder technische Freigabe allein genügen nicht. Höhere Frequenz bedeutet häufigere tatsächliche Zyklusabschlüsse, nicht automatisch höhere Qualität oder bessere Zusammenarbeit.\n\nGrundlage: Hilton, Tunnell, Huang, Marinov und Dig (2016), Usage, Costs, and Benefits of Continuous Integration in Open-Source Projects, RQ11, S. 432–433, DOI: 10.1145/2970276.2970358. Eigene Übertragung der Releases-pro-Monat-Messung auf abgegrenzte Lieferfolgen verschiedener Ergebnisarten; keine Gleichsetzung von Software-Release, Deployment, Prototyp und Sprint.\n\nMessvorschlag: Zahl nachgewiesener Zyklusabschlüsse in einem vorab festgelegten Zeitfenster geteilt durch dessen Dauer. Parallele Lieferfolgen, Ergebnisumfang und Bereitstellungsreife getrennt ausweisen. Teilbereitstellungen schließen den Zyklus erst bei Erfüllung seiner vorab festgelegten Kriterien ab; zusätzliche oder ausgefallene Lieferungen und Planänderungen gesondert dokumentieren. Unregelmäßige Abstände ergänzend berichten; der Kehrwert eines mittleren Intervalls ist nicht automatisch die beobachtete Frequenz. Fehlende Nachweise und unzureichende Beobachtung von nachgewiesen null Lieferungen unterscheiden. Zählregeln und Referenzprüfung zu pilotieren. Messbarkeit 0.5: Zyklusabgrenzung, Nachweisvollständigkeit und Vergleichbarkeit verschiedener Ergebnisarten sind noch zu operationalisieren. Beeinflussbarkeit 0.5: zuständige Projekt- und Lieferverantwortliche können im betrachteten Projektabschnitt Planung und Bereitstellungsprozesse teilweise gestalten; Freigaben, Kapazitäten, Abhängigkeiten und Empfängerbedingungen begrenzen ihren Einfluss.",
+        "description": "Wie oft innerhalb eines Projektabschnitts ein Lieferzyklus tatsächlich abgeschlossen wird. Ein Zyklus ist abgeschlossen, wenn die geplanten Ergebnisse oder Teilergebnisse bei allen vorgesehenen Empfängern angekommen sind und dort genutzt werden können. Intern fertig zu sein, ein Sprintende, ein Review oder eine technische Freigabe reichen nicht. Mehrere Dateien oder Empfänger im selben Zyklus zählen nur einmal. Eine höhere Frequenz bedeutet häufigere Lieferungen, nicht automatisch bessere Qualität oder Zusammenarbeit. Grundlage: Hilton et al. (2016), DOI: 10.1145/2970276.2970358.",
         "element type": "Einflussfaktoren",
         "cluster":"Informationsverteilung (Zugänglichkeit)",
         "tags": [
@@ -14066,7 +14066,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Kontinuierliche Integration kann häufigere Lieferzyklen ermöglichen, indem sie Integrationsprobleme früher sichtbar macht und geprüfte integrierte Stände bereitstellt. Voraussetzung sind passende Freigabeprozesse und Bereitstellungskapazitäten. Grundlage: Hilton et al. (2016), RQ11. Die Übertragung beobachteter Zusammenhänge zwischen CI-Nutzung und Software-Releases auf den Integrationsgrad verschiedener Teilsysteme bleibt eine Annahme; häufigere Lieferungen sind unabhängig zu prüfen."
+        "description": "Wer Teilsysteme laufend zusammenführt und prüft, erkennt Integrationsprobleme früher und hat öfter einen lieferfähigen Stand. Das ermöglicht häufigere Lieferungen, sofern Freigabe und Bereitstellung mithalten. Quelle: Hilton et al. (2016), RQ11, DOI: 10.1145/2970276.2970358. Annahme: Die Studie betrachtet Open-Source-Software-Releases."
       }
     },
     {
@@ -14077,7 +14077,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Häufigere Lieferzyklen können zusätzliche Rückmeldungen anregen, wenn Empfänger unterscheidbare Ergebnisstände erproben können und erreichbare Rückmeldekanäle sowie ausreichende Rückmeldekapazität bestehen. Grundlage: Pagano und Maalej (2013), Abschn. III.A.1. Die Studie zeigt zeitliche Reviewhäufungen nach Releases, keine allgemeine Mengensteigerung. Ob insgesamt mehr statt lediglich vorgezogener oder ersetzter Rückmeldungen entstehen, bleibt unabhängig zu prüfen."
+        "description": "Wird öfter geliefert, haben Empfänger öfter etwas Neues zum Ausprobieren und geben eher Rückmeldung, sofern es dafür einen Kanal gibt. Quelle: Pagano & Maalej (2013), Abschn. III.A.1. Annahme: Die Studie zeigt mehr Bewertungen kurz nach Releases. Ob es insgesamt mehr Feedback gibt, ist offen."
       }
     }
   ]
