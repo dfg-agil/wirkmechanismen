@@ -5167,6 +5167,23 @@
         "measurability": 0.5,
         "influenceability": 0.5
       }
+    },
+    {
+      "_id": "elem-praktischeVerfuegbarkeitKommunikationsmedien",
+      "attributes": {
+        "label": "Praktische Verfügbarkeit von Kommunikationsmedien",
+        "element type": "Einflussfaktoren",
+        "cluster": "Informationsverteilung (Zugänglichkeit)",
+        "tags": [
+          "Technik",
+          "Organisation",
+          "operativ",
+          "taktisch"
+        ],
+        "description": "Wie gut bestimmte Kommunikationsmittel für die Beteiligten zum benötigten Zeitpunkt tatsächlich funktionieren und zugänglich sind. Dazu gehören persönliche Treffen, Telefon, Chat, E-Mail, Videokonferenzen und gemeinsame Whiteboards. Verfügbar heißt: Geräte, Verbindung, Zugangsrechte und, wo nötig, Räume sind vorhanden, und die Gegenseite ist technisch erreichbar. Dass ein Werkzeug existiert, bestellt oder versprochen ist, reicht nicht. Ob das Medium zur Aufgabe passt, ob die Beteiligten damit umgehen können und ob sie es tatsächlich nutzen, wird getrennt betrachtet. Grundlage: Kraut et al. (1998), DOI: 10.1287/orsc.9.4.437.",
+        "measurability": 1,
+        "influenceability": 0.5
+      }
     }
   ],
   "connections": [
@@ -14056,6 +14073,43 @@
         "label": "[A]",
         "connection type": "+-",
         "description": "Bei tatsächlicher Nachnutzung kann höhere Nachnutzbarkeit spätere Rückfragen und Abstimmungen des nachnutzenden Teams verringern, wenn relevante Kontextinformationen selbstständig erschlossen werden können. Grundlage: Yoon (2017), Diskussion. Die Übertragung berichteter Datenreuse-Erfahrungen auf Koordinationsaufwand bleibt eine Annahme. Herstellungskosten und zusätzliche Abstimmungen neuer Anwendungen sind getrennt zu erfassen; eine Nettoersparnis wird nicht behauptet."
+      }
+    },
+    {
+      "_id": "conn-medienverfuegbarkeit-001",
+      "from": "elem-Q3uEEe5Q",
+      "to": "elem-praktischeVerfuegbarkeitKommunikationsmedien",
+      "direction": "directed",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Können benötigte Geräte, Räume oder Software kurzfristig bereitgestellt werden, sind die Kommunikationsmittel eher verfügbar, sofern sie rechtzeitig geliefert, eingerichtet und freigeschaltet werden. Quelle: Sirmon et al. (2007), S. 277–278 und 283–285. Annahme: Die Studie betrachtet Ressourcen von Unternehmen allgemein."
+      }
+    },
+    {
+      "_id": "conn-medienverfuegbarkeit-002",
+      "from": "elem-praktischeVerfuegbarkeitKommunikationsmedien",
+      "to": "elem-gradMediaNutzung",
+      "direction": "directed",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Wenn ein Kommunikationsmittel wirklich funktioniert und zugänglich ist, wird es eher genutzt, sofern es Gesprächsbedarf und erreichbare Gesprächspartner gibt. Quelle: Kraut et al. (1998), S. 444–446, DOI: 10.1287/orsc.9.4.437. Annahme: Die Studie betrifft Videotelefonie."
+      }
+    },
+    {
+      "_id": "conn-medienverfuegbarkeit-003",
+      "from": "elem-praktischeVerfuegbarkeitKommunikationsmedien",
+      "to": "elem-kommunikationsMediumPassung",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Ein Team kann das passende Medium nur wählen, wenn es tatsächlich verfügbar ist. Für eine schwierige Abstimmung braucht man z. B. ein Videogespräch statt einer E-Mail. Die Theorie der Mediensynchronizität beschreibt, dass unterschiedliche Kommunikationsaufgaben unterschiedliche Medien brauchen und dass die Leistung besser wird, wenn Medium und Aufgabe zusammenpassen. Quelle: Dennis, Fuller & Valacich (2008), Media, Tasks, and Communication Processes: A Theory of Media Synchronicity, MIS Quarterly 32(3), 575–600, DOI: 10.2307/25148857. Annahme: Theorie. Dass ein Medium verfügbar ist, garantiert nicht, dass es richtig gewählt wird."
       }
     }
   ]
