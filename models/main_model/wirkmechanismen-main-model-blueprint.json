@@ -5181,7 +5181,7 @@
         ],
         "measurability": 0.5,
         "influenceability": 0.5,
-        "description": "Motivationale Bereitschaft einer benannten entscheidungsbeteiligten Person, innerhalb ihres Rollenbeitrags an einer begründeten Änderung des vereinbarten Bereitstellungsrhythmus festgelegter Ergebnisse oder Teilergebnisse für benannte Empfänger mitzuwirken. Die Aussage bezieht sich auf einen dokumentierten Änderungsanlass, den geltenden Rhythmus und einen festgelegten Projektabschnitt. Anpassung kann Verkürzung, Verlängerung oder eine andere geeignete Taktung bedeuten; eine begründete Ablehnung eines ungeeigneten Vorschlags ist nicht automatisch geringe Bereitschaft. Lieferung bezeichnet die tatsächliche Bereitstellung des vereinbarten Gegenstands an die vorgesehenen Empfänger und ist nicht automatisch Sprint, Iteration oder Review. Bereitschaft, Vorschlagszustimmung, Befugnisse, Anpassungsfähigkeit, Beschluss, Umsetzung und realisierte Intervalle werden getrennt betrachtet. Grundlagen: Ajzen (1991), DOI: 10.1016/0749-5978(91)90020-T; Weiner (2009), DOI: 10.1186/1748-5908-4-67. Die lieferbezogene individuelle Eingrenzung ist eine eigene Übertragung, keine validierte spezifische Skala. Messvorschlag: anlassbezogene Selbstauskunft zur beabsichtigten Mitwirkung mit getrennten Verkürzungs- und Verlängerungsszenarien; keine automatische Teamaggregation. Messbarkeit 0.5: Sprachfassung, Trennung der Konstrukte und Szenarienvergleichbarkeit sind zu pilotieren. Beeinflussbarkeit 0.5 für die Person und zuständige Veränderungsverantwortliche innerhalb des benannten Projektabschnitts: Information und Beteiligung sind gestaltbar, persönliche Bewertung und Änderungsabsicht nicht vollständig steuerbar."
+        "description": "Wie bereit eine an der Entscheidung beteiligte Person ist, an einer begründeten Änderung des vereinbarten Lieferrhythmus mitzuwirken, also daran, wie oft Ergebnisse oder Teilergebnisse an die vorgesehenen Empfänger geliefert werden. Anpassen kann heißen, häufiger, seltener oder in einem anderen Takt zu liefern. Wer einen ungeeigneten Vorschlag begründet ablehnt, ist nicht automatisch wenig bereit. Ob die Person die Befugnis hat, ob ein Beschluss fällt und ob er umgesetzt wird, wird getrennt betrachtet. Grundlagen: Ajzen (1991), DOI: 10.1016/0749-5978(91)90020-T; Weiner (2009), DOI: 10.1186/1748-5908-4-67."
       }
     }
   ],
@@ -14082,7 +14082,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Verständliche, adressatengerechte Kommunikation kann die Bereitschaft zur Lieferrhythmusanpassung fördern, wenn sie einen fachlich begründeten Änderungsbedarf und tragfähige Folgen nachvollziehbar macht. Grundlage: Wanberg und Banas (2000), S. 135–139, DOI: 10.1037/0021-9010.85.1.132. Die Übertragung erhaltener Veränderungsinformation und berichteter Akzeptanz auf Kommunikationsqualität und lieferbezogene Änderungsabsicht bleibt eine bedingte Annahme; zusätzliche Information kann auch begründete Ablehnung auslösen."
+        "description": "Wird verständlich erklärt, warum eine Änderung nötig ist und was sie bewirkt, sind Beteiligte eher bereit mitzumachen. Quelle: Wanberg & Banas (2000), S. 135–139, DOI: 10.1037/0021-9010.85.1.132. Annahme: Mehr Information kann auch zu einer begründeten Ablehnung führen."
       }
     },
     {
@@ -14093,7 +14093,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Aktive Beteiligung am Änderungsprozess kann die Bereitschaft zur Anpassung des Lieferrhythmus fördern, wenn zuständige Beteiligte tatsächlich Einfluss auf die Gestaltung erhalten. Grundlage: Lenberg et al. (2017), Abschn. 3.3–4, DOI: 10.1007/s10664-016-9482-0. Die Übertragung wahrgenommener Beteiligung und breiterer Veränderungseinstellungen auf Team-Partizipation und individuelle lieferbezogene Änderungsabsicht bleibt eine Annahme; bloße Anwesenheit genügt nicht."
+        "description": "Können Beteiligte die Änderung mitgestalten, unterstützen sie sie eher. Quelle: Lenberg et al. (2017), Abschn. 3.3–4, DOI: 10.1007/s10664-016-9482-0. Annahme: Bloße Anwesenheit reicht nicht, sie brauchen echten Einfluss."
       }
     },
     {
@@ -14104,7 +14104,18 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Bei vorab begründetem Verkürzungsbedarf kann höhere Anpassungsbereitschaft zu häufigeren tatsächlichen Lieferungen beitragen, sofern die Person maßgeblich entscheidet, erforderliche Mitentscheidungen vorliegen und die Änderung umgesetzt werden kann. Theoretische Übertragung: Ajzen (1991), S. 181–185, DOI: 10.1016/0749-5978(91)90020-T. Bereitschaft, Beschluss und realisierte Bereitstellungen sind getrennt zu prüfen; für Verlängerung oder offene Anpassungsrichtung gilt kein positives Frequenzvorzeichen."
+        "description": "Ist eine kürzere Taktung begründet und sind die Beteiligten dazu bereit, wird häufiger geliefert, sofern die Änderung beschlossen und umgesetzt werden kann. Quelle: Ajzen (1991), S. 181–185, DOI: 10.1016/0749-5978(91)90020-T. Annahme: Gilt nur bei Verkürzung, nicht bei Verlängerung des Rhythmus."
+      }
+    },
+    {
+      "_id": "conn-lieferrhythmusbereitschaft-006",
+      "from": "elem-CuaFkCcT",
+      "to": "elem-bereitschaftLieferrhythmusanpassung",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Wer Veränderungen allgemein offen gegenübersteht, ist auch bei einer konkreten Änderung wie einem neuen Lieferrhythmus eher bereit mitzumachen. Rafferty et al. beschreiben, wie die allgemeine Veränderungsbereitschaft in einer Organisation die Bereitschaft für konkrete Veränderungen prägt. Quelle: Rafferty, Jimmieson & Armenakis (2013), Change Readiness: A Multilevel Review, Journal of Management 39(1), 110–135, DOI: 10.1177/0149206312457417. Annahme: Übersichtsarbeit; die konkrete Bereitschaft hängt zusätzlich vom Anlass ab."
       }
     }
   ]
