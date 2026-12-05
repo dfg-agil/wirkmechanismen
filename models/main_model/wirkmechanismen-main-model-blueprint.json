@@ -5172,7 +5172,7 @@
       "_id": "elem-anpassungsfaehigkeitFuehrungsverhalten",
       "attributes": {
         "label": "Fähigkeit zur Anpassung des Führungsverhaltens",
-        "description": "Fähigkeit einer Person mit Führungsverantwortung, veränderte Aufgabenanforderungen und Unterstützungsbedarfe zu erkennen und ihr Führungsverhalten bei Bedarf begründet anzupassen. Betrachtet werden situationsgerechte Auswahl und Ausführung unterschiedlicher Führungsverhaltensweisen im benannten Verantwortungsbereich. Tatsächlich gezeigte Anpassung, institutioneller Handlungsspielraum und nachfolgende Teamwirkungen werden getrennt erfasst.\n\nBegriffsgrundlage: Yukl und Mahsud (2010), DOI: 10.1037/a0019835. Eigene Eingrenzung auf individuelle Kompetenz.\n\nBeurteilung durch neue Führungsszenarien mit getrennter Bewertung von Diagnose, Auswahl und Ausführung; Verfahren zu pilotieren. Messbarkeit 0.5: Kriterien für Situationsangemessenheit und Transfer sowie die Szenarienvergleichbarkeit sind noch zu operationalisieren. Beeinflussbarkeit 0.5: Kompetenzentwicklung ist gestaltbar, Lernerfolg jedoch nicht vollständig steuerbar.",
+        "description": "Wie gut eine Führungsperson erkennt, dass sich Aufgaben oder der Unterstützungsbedarf im Team verändert haben, und ihr Führungsverhalten dann begründet anpasst. Gemeint ist die Fähigkeit, aus verschiedenen Führungsweisen die passende auszuwählen und gut umzusetzen. Ob sie das tatsächlich tut, welchen Spielraum die Institution lässt und wie das Team darauf reagiert, wird getrennt betrachtet. Quelle: Yukl & Mahsud (2010), Why flexible and adaptive leadership is essential, Consulting Psychology Journal 62(2), 81–93, DOI: 10.1037/a0019835.",
         "element type": "Einflussfaktoren",
         "cluster": "Rahmenbedingungen (Kontext/Moderatoren)",
         "tags": [
@@ -14081,7 +14081,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Bedarfsgerecht gestaltete Führungstrainings können Anpassungskompetenz entwickeln, wenn die Person Diagnose, Verhaltensauswahl und Ausführung übt und auf neue Situationen überträgt. Grundlage: Lacerenza et al. (2017), Tabellen 3–4; Yukl und Mahsud (2010), S. 87–88. Der spezifische Kompetenzzuwachs bleibt eine Übertragungsannahme; Angebot, Teilnahme und Trainingszufriedenheit genügen nicht."
+        "description": "Führungstrainings, in denen man übt, Situationen einzuschätzen und das passende Verhalten zu wählen, verbessern die Anpassungsfähigkeit. Quellen: Lacerenza et al. (2017), Tabellen 3–4; Yukl & Mahsud (2010), S. 87–88. Annahme: Teilnahme oder Zufriedenheit mit dem Training allein reichen nicht."
       }
     },
     {
@@ -14092,7 +14092,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Teamreflexion kann die spätere Anpassungskompetenz einer Führungsperson stärken, wenn Führungsinteraktionen ausdrücklich ausgewertet und alternative Vorgehensweisen erprobt werden. Grundlage: Thommes et al. (2024), „Reflecting on the leadership transition process“. Die Übertragung des theoretischen Teamlernmechanismus auf individuelle Kompetenz bleibt eine Annahme; ein Retrospektiventermin allein genügt nicht."
+        "description": "Spricht das Team ausdrücklich darüber, wie Führung funktioniert hat, und probiert Alternativen aus, lernt auch die Führungsperson dazu. Quelle: Thommes et al. (2024), Abschnitt „Reflecting on the leadership transition process“. Annahme: theoretisches Modell. Ein Retrospektiventermin allein reicht nicht."
       }
     },
     {
@@ -14103,7 +14103,29 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Individuelle Anpassungsfähigkeit kann die Ergebniswirksamkeit der Kollaboration unterstützen, wenn veränderte Aufgaben passende Führungswechsel erfordern und Führungskraft sowie Team diese abgestimmt umsetzen. Grundlage: Thommes et al. (2024), Prozessmodell der Führungsübergänge. Der Übergang von Fähigkeit zu gemeinsam realisierter Anpassung und Ergebnisverbesserung bleibt eine theoretische Annahme; Wechselkosten sind zu berücksichtigen."
+        "description": "Kann eine Führungsperson ihr Verhalten an veränderte Aufgaben anpassen, arbeitet das Team wirksamer zusammen, sofern der Wechsel mit dem Team abgestimmt wird. Quelle: Thommes et al. (2024), Prozessmodell der Führungsübergänge. Annahme: theoretisches Modell. Wechsel können auch Reibung verursachen."
+      }
+    },
+    {
+      "_id": "conn-fuehrungsanpassung-005",
+      "from": "elem-cHlGVpZ5",
+      "to": "elem-anpassungsfaehigkeitFuehrungsverhalten",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Erhalten Führungskräfte strukturierte Rückmeldungen von Mitarbeitenden, Kolleginnen und Kollegen sowie Vorgesetzten, können sie ihr Verhalten gezielt verbessern. Eine Metaanalyse zu solchem Rundum-Feedback findet kleine, aber messbare Verbesserungen, vor allem wenn die Führungskräfte das Feedback annehmen und Ziele daraus ableiten. Quelle: Smither, London & Reilly (2005), Personnel Psychology 58(1), 33–66, DOI: 10.1111/j.1744-6570.2005.514_1.x. Annahme: Der Effekt ist klein und hängt von der Person ab."
+      }
+    },
+    {
+      "_id": "conn-fuehrungsanpassung-006",
+      "from": "elem-anpassungsfaehigkeitFuehrungsverhalten",
+      "to": "elem-Cp80iMCp",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Die Fähigkeit einer Person ist die Voraussetzung dafür, dass im Unternehmen tatsächlich flexibel und mitarbeiterorientiert geführt wird. Yukl & Mahsud beschreiben, welche Fähigkeiten Führungskräfte brauchen, um ihr Verhalten an die Lage anzupassen. Quelle: Yukl & Mahsud (2010), Consulting Psychology Journal 62(2), 81–93, DOI: 10.1037/a0019835. Annahme: Ob die Fähigkeit genutzt wird, hängt auch von Spielraum und Unternehmenskultur ab."
       }
     }
   ]
