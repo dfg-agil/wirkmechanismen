@@ -5180,7 +5180,7 @@
           "operativ",
           "taktisch"
         ],
-        "description": "Umfang, in dem ein benanntes Team innerhalb eines festgelegten Zeitraums vorab bestimmte Aspekte seiner gemeinsamen Erwartungen, Normen und praktizierten Reaktionen im Umgang mit Fehlern ausdrücklich untersucht und bewertet. Betrachtet werden Offenlegung, Verantwortungszuschreibung, Reaktionen auf Fehlermeldungen und Lernmöglichkeiten. Konkrete Fehler dienen als Belege; ihre Ursachenanalyse allein genügt nicht. Gemessen wird die belegte inhaltliche Abdeckung, nicht Sitzungshäufigkeit, Maßnahmenumsetzung oder erreichte Kulturverbesserung. Eigene Operationalisierung auf Grundlage von Cannon und Edmondson (2005), DOI: 10.1016/j.lrp.2005.04.005, und van Dyck et al. (2005), DOI: 10.1037/0021-9010.90.6.1228. Beurteilung anhand unabhängig kodierter Reflexionsepisoden; fehlende Nachweise und nachgewiesene Nichtbearbeitung getrennt ausweisen. Messbarkeit 0.5: Inhaltskriterien und Beobachtungsabdeckung sind zu pilotieren. Beeinflussbarkeit 0.5: Team und zuständige Moderation können Reflexion gestalten; Offenheit, Beteiligung und institutionelle Grenzen begrenzen die Steuerbarkeit.",
+        "description": "Wie gründlich ein Team ausdrücklich darüber spricht, wie es mit Fehlern umgeht. Dazu gehören die Fragen, ob Fehler offen angesprochen werden, wem sie zugeschrieben werden, wie auf Fehlermeldungen reagiert wird und ob man daraus lernt. Konkrete Fehler dienen dabei als Beispiele. Es reicht aber nicht, nur die Ursache eines einzelnen Fehlers zu analysieren. Wie oft solche Gespräche stattfinden und ob sich die Kultur danach verbessert, ist nicht Teil dieses Elements. Grundlagen: Cannon & Edmondson (2005), DOI: 10.1016/j.lrp.2005.04.005; van Dyck et al. (2005), DOI: 10.1037/0021-9010.90.6.1228.",
         "measurability": 0.5,
         "influenceability": 0.5
       }
@@ -14083,7 +14083,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Psychologische Sicherheit kann die offene Untersuchung gemeinsamer Fehlernormen und Reaktionen erleichtern, wenn Beteiligte kritische Erfahrungen einbringen und Reflexionsgelegenheiten nutzen. Quelle: Edmondson (1999), S. 353–355, 366–367, DOI: 10.2307/2666999. Die Übertragung des Zusammenhangs mit allgemeinem Teamlernverhalten auf die inhaltliche Abdeckung der Fehlerkulturreflexion bleibt eine Annahme; Sicherheit allein erzeugt keine Reflexion."
+        "description": "Fühlen sich Teammitglieder sicher, sprechen sie eher offen über eigene Fehler und über ungeschriebene Regeln im Umgang damit. Quelle: Edmondson (1999), S. 353–355 und 366–367, DOI: 10.2307/2666999. Annahme: Die Studie untersucht Lernverhalten allgemein. Sicherheit allein führt noch nicht zu Reflexion."
       }
     },
     {
@@ -14094,7 +14094,18 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Die Reflexion kann einen offenen, verantwortlichen Fehlerumgang stärken, wenn erkannte hinderliche Normen fachlich angemessen verändert und neue Praktiken umgesetzt werden. Grundlage: Cannon und Edmondson (2005), S. 314–316, DOI: 10.1016/j.lrp.2005.04.005. Die Übertragung auf spätere Teamkultur bleibt eine Annahme; bloße Diskussion oder Zustimmung genügt nicht. Keine allgemeine Bevorzugung riskanten Ausprobierens."
+        "description": "Erkennt ein Team in der Reflexion hinderliche Gewohnheiten, z. B. Schuldzuweisungen, und ändert sie, wird der Umgang mit Fehlern offener und verantwortlicher. Quelle: Cannon & Edmondson (2005), S. 314–316, DOI: 10.1016/j.lrp.2005.04.005. Annahme: Darüber reden allein reicht nicht, die Gewohnheiten müssen sich tatsächlich ändern."
+      }
+    },
+    {
+      "_id": "conn-fehlerkulturreflexion-005",
+      "from": "elem-retrospektive001",
+      "to": "elem-reflexionFehlerkultur",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Gut strukturierte Retrospektiven sind der naheliegende Ort, um auch über den Umgang mit Fehlern zu sprechen. Ellis & Davidi zeigen, dass systematische Nachbesprechungen, die gezielt Fehler und Erfolge auswerten, das Lernen aus Erfahrungen deutlich verbessern. Quelle: Ellis & Davidi (2005), After-Event Reviews, Journal of Applied Psychology 90(5), 857–871, DOI: 10.1037/0021-9010.90.5.857. Annahme: Die Studie untersucht Nachbesprechungen beim Militär. Ob dabei auch die Fehlerkultur selbst Thema wird, hängt von der Moderation ab."
       }
     }
   ]
