@@ -5167,6 +5167,23 @@
         "measurability": 0.5,
         "influenceability": 0.5
       }
+    },
+    {
+      "_id": "elem-robustheitTeamperformanceVUCA",
+      "attributes": {
+        "label": "Robustheit der Teamperformance unter VUCA",
+        "element type": "Einflussfaktoren",
+        "cluster": "Ergebnisgrößen (Outcomes)",
+        "tags": [
+          "Mensch",
+          "Organisation",
+          "operativ",
+          "taktisch"
+        ],
+        "description": "Wie gut ein Team seine Leistung auf einem angemessenen Niveau hält, während es mit schnellen Veränderungen, Unsicherheit, hoher Komplexität oder unklaren Situationen (VUCA) umgehen muss. Betrachtet wird, wie stark und wie lange die Leistung einbricht. Wenig Schwankung bei ohnehin schwacher Leistung zählt nicht als robust. Das Team darf dabei seine Arbeitsweise ändern. Wie schnell es sich nach einem Einbruch erholt und wie anpassungsfähig es allgemein ist, wird getrennt betrachtet. Grundlage: Grimm et al. (2023), DOI: 10.1177/15553434231199729.",
+        "measurability": 0.5,
+        "influenceability": 0.5
+      }
     }
   ],
   "connections": [
@@ -14056,6 +14073,39 @@
         "label": "[A]",
         "connection type": "+-",
         "description": "Bei tatsächlicher Nachnutzung kann höhere Nachnutzbarkeit spätere Rückfragen und Abstimmungen des nachnutzenden Teams verringern, wenn relevante Kontextinformationen selbstständig erschlossen werden können. Grundlage: Yoon (2017), Diskussion. Die Übertragung berichteter Datenreuse-Erfahrungen auf Koordinationsaufwand bleibt eine Annahme. Herstellungskosten und zusätzliche Abstimmungen neuer Anwendungen sind getrennt zu erfassen; eine Nettoersparnis wird nicht behauptet."
+      }
+    },
+    {
+      "_id": "conn-teamrobustheit-002",
+      "from": "elem-mentalModelle",
+      "to": "elem-robustheitTeamperformanceVUCA",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Haben alle im Team ein ähnliches und aktuelles Bild von Aufgabe und Lage, können sie sich unter Druck vorausschauend abstimmen und ihre Leistung halten. Quelle: Entin & Serfaty (1999). Annahme: Die Studie untersucht ein Trainingsprogramm, nicht die Modellqualität allein."
+      }
+    },
+    {
+      "_id": "conn-teamrobustheit-005",
+      "from": "elem-robustheitTeamperformanceVUCA",
+      "to": "elem-1qjjXjCN",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Hält das Team auch in schwierigen Phasen seine Leistung und ist sichtbar, dass alle verlässlich beigetragen haben, wächst das Vertrauen untereinander. Quelle: Grossman & Feitosa (2018), Abschn. 2.2 und 3.2. Annahme: theoretisches Modell."
+      }
+    },
+    {
+      "_id": "conn-teamrobustheit-006",
+      "from": "elem-SVQRqUSA",
+      "to": "elem-robustheitTeamperformanceVUCA",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Teams, die ihre Abläufe und Rollen flexibel an eine neue Lage anpassen, halten ihre Leistung unter wechselnden Bedingungen eher. Ein Literaturüberblick über 15 Jahre Forschung zeigt, dass Team-Anpassung zu besserer Leistung unter veränderten Bedingungen führt. Eine Studie mit Kraftwerks-Leitstandsteams zeigt, dass leistungsstärkere Teams in Krisen flexibler und gezielter miteinander kommunizierten. Quellen: Maynard, Kennedy & Sommer (2015), European Journal of Work and Organizational Psychology 24(5), 652–677, DOI: 10.1080/1359432X.2014.1001376; Stachowski, Kaplan & Waller (2009), Journal of Applied Psychology 94(6), 1536–1543, DOI: 10.1037/a0016903. Annahme: Die Krisenstudie ist eine Simulation in einem Hochrisiko-Umfeld."
       }
     }
   ]
