@@ -5180,7 +5180,7 @@
           "operativ",
           "taktisch"
         ],
-        "description": "Ausmaß der beobachteten Aufrechterhaltung eines vorab als aufgabenangemessen bestimmten Teamleistungsniveaus während konkret benannter volatiler, unsicherer, komplexer oder mehrdeutiger Bedingungen in einem festgelegten Zeitraum. Team, Aufgabe, Leistungsdimensionen, Referenzniveau, Mindestanforderungen und Kontextbedingungen werden vorab festgelegt. Bewertet werden Leistungseinbußen und deren Dauer während der betrachteten Bedingungen; geringe Schwankungen bei unzureichender Leistung genügen nicht. Änderungen der Arbeitsweise sind zulässig. Erholung nach einer Einbuße, allgemeine Anpassungsfähigkeit und subjektiv eingeschätzte Fähigkeit werden getrennt betrachtet. Ohne geeignete Beobachtung unter den benannten Bedingungen bleibt die Robustheit unbestimmt.\n\nGrundlage: Grimm, Gorman, Cooke, Demir und McNeese (2023), Dynamical Measurement of Team Resilience, Tabelle 1 und Diskussion zu Robustheit und Erholung, S. 353 und 377–379, DOI: 10.1177/15553434231199729. Eigene Operationalisierung beobachteter Leistungsaufrechterhaltung; die Experimente zu Ausfällen in Mensch-Autonomie-Teams validieren keine allgemeine VUCA-Skala.\n\nMessvorschlag: vergleichbare Leistungsbeobachtungen vor und während dokumentierter Bedingungen. Qualität, Menge, Zeit und gegebenenfalls Sicherheit getrennt ausweisen, einschließlich Mindestanforderungserfüllung sowie Ausmaß und Dauer von Einbußen. Aufgaben-, Ressourcen-, Besetzungs- und Zieländerungen dokumentieren; keine unbegründete Gesamtnote. Messbarkeit 0.5: Referenzen, Vergleichbarkeit und zeitliche Auflösung sind noch zu operationalisieren und zu pilotieren. Beeinflussbarkeit 0.5: Team- und Projektleitung können innerhalb ihres Mandats im benannten Projektabschnitt Vorbereitung, Arbeitsorganisation und Ressourcen teilweise gestalten; externe Bedingungen und nicht verfügbare Kompetenzen begrenzen ihren Einfluss.",
+        "description": "Wie gut ein Team seine Leistung auf einem angemessenen Niveau hält, während es mit schnellen Veränderungen, Unsicherheit, hoher Komplexität oder unklaren Situationen (VUCA) umgehen muss. Betrachtet wird, wie stark und wie lange die Leistung einbricht. Wenig Schwankung bei ohnehin schwacher Leistung zählt nicht als robust. Das Team darf dabei seine Arbeitsweise ändern. Wie schnell es sich nach einem Einbruch erholt und wie anpassungsfähig es allgemein ist, wird getrennt betrachtet. Grundlage: Grimm et al. (2023), DOI: 10.1177/15553434231199729.",
         "measurability": 0.5,
         "influenceability": 0.5
       }
@@ -14083,7 +14083,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Zutreffende, situationsgerecht aktualisierte gemeinsame mentale Modelle können die Leistungsaufrechterhaltung bei dynamischen Koordinationsanforderungen unterstützen, wenn sie zur vorausschauenden Abstimmung genutzt werden. Quelle: Entin und Serfaty (1999), Abstract. Die Studie untersucht ein adaptives Trainingspaket; ein isolierter Effekt der Modellqualität und eine allgemeine Wirkung über sämtliche VUCA-Bedingungen sind damit nicht nachgewiesen."
+        "description": "Haben alle im Team ein ähnliches und aktuelles Bild von Aufgabe und Lage, können sie sich unter Druck vorausschauend abstimmen und ihre Leistung halten. Quelle: Entin & Serfaty (1999). Annahme: Die Studie untersucht ein Trainingsprogramm, nicht die Modellqualität allein."
       }
     },
     {
@@ -14094,7 +14094,18 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Aufrechterhaltene angemessene Teamleistung kann späteres Vertrauen stärken, wenn sie erkennbar wird und den verlässlichen Beiträgen der Teammitglieder zugeschrieben wird. Quelle: Grossman und Feitosa (2018), Abschn. 2.2 und 3.2. Die Übertragung ihres theoretischen Leistungs-Feedback-Modells auf Robustheit unter benannten VUCA-Bedingungen bleibt eine Annahme; externe Rettung oder Vertrauensverletzungen können den Übergang verhindern."
+        "description": "Hält das Team auch in schwierigen Phasen seine Leistung und ist sichtbar, dass alle verlässlich beigetragen haben, wächst das Vertrauen untereinander. Quelle: Grossman & Feitosa (2018), Abschn. 2.2 und 3.2. Annahme: theoretisches Modell."
+      }
+    },
+    {
+      "_id": "conn-teamrobustheit-006",
+      "from": "elem-SVQRqUSA",
+      "to": "elem-robustheitTeamperformanceVUCA",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Teams, die ihre Abläufe und Rollen flexibel an eine neue Lage anpassen, halten ihre Leistung unter wechselnden Bedingungen eher. Ein Literaturüberblick über 15 Jahre Forschung zeigt, dass Team-Anpassung zu besserer Leistung unter veränderten Bedingungen führt. Eine Studie mit Kraftwerks-Leitstandsteams zeigt, dass leistungsstärkere Teams in Krisen flexibler und gezielter miteinander kommunizierten. Quellen: Maynard, Kennedy & Sommer (2015), European Journal of Work and Organizational Psychology 24(5), 652–677, DOI: 10.1080/1359432X.2014.1001376; Stachowski, Kaplan & Waller (2009), Journal of Applied Psychology 94(6), 1536–1543, DOI: 10.1037/a0016903. Annahme: Die Krisenstudie ist eine Simulation in einem Hochrisiko-Umfeld."
       }
     }
   ]
