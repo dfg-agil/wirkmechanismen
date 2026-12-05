@@ -5167,6 +5167,23 @@
         "measurability": 0.5,
         "influenceability": 0.5
       }
+    },
+    {
+      "_id": "elem-anteilBeseitigterHindernisse",
+      "attributes": {
+        "label": "Anteil nachweislich beseitigter Hindernisse",
+        "element type": "Einflussfaktoren",
+        "cluster": "Ergebnisgrößen (Outcomes)",
+        "tags": [
+          "Mensch",
+          "Technik",
+          "Organisation",
+          "operativ"
+        ],
+        "description": "Welcher Anteil der Hindernisse, die zu Beginn eines Zeitraums bekannt waren, bis zum Ende nachweislich beseitigt ist. Beseitigt heißt, dass die Arbeit dadurch nicht mehr behindert wird, z. B. durch eine dauerhafte Lösung oder eine geeignete Alternative. Vorübergehende Umgehungen, Teilverbesserungen oder das bloße Schließen eines Tickets zählen nicht. Grundlagen: Tucker & Edmondson (2003), DOI: 10.2307/41166165; Wiesche (2021), DOI: 10.1177/8756972821991365.",
+        "measurability": 0.5,
+        "influenceability": 0.5
+      }
     }
   ],
   "connections": [
@@ -14056,6 +14073,61 @@
         "label": "[A]",
         "connection type": "+-",
         "description": "Bei tatsächlicher Nachnutzung kann höhere Nachnutzbarkeit spätere Rückfragen und Abstimmungen des nachnutzenden Teams verringern, wenn relevante Kontextinformationen selbstständig erschlossen werden können. Grundlage: Yoon (2017), Diskussion. Die Übertragung berichteter Datenreuse-Erfahrungen auf Koordinationsaufwand bleibt eine Annahme. Herstellungskosten und zusätzliche Abstimmungen neuer Anwendungen sind getrennt zu erfassen; eine Nettoersparnis wird nicht behauptet."
+      }
+    },
+    {
+      "_id": "conn-hindernisbeseitigung-001",
+      "from": "elem-jz5ga33J",
+      "to": "elem-anteilBeseitigterHindernisse",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Werden die Ursachen von Hindernissen geklärt, die richtigen Stellen eingebunden und Maßnahmen umgesetzt und geprüft, werden mehr Hindernisse beseitigt. Quellen: Wiesche (2021), Diskussion; Tucker & Edmondson (2003), S. 66–67. Annahme: Sichtbar machen oder Ticket schließen reicht nicht."
+      }
+    },
+    {
+      "_id": "conn-hindernisbeseitigung-004",
+      "from": "elem-anteilBeseitigterHindernisse",
+      "to": "elem-kQpp3aDS",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "+-",
+        "description": "Werden Hindernisse früh beseitigt, die die Arbeit tatsächlich verzögern, sind Aufgaben schneller fertig. Quelle: Wiesche (2021), Ergebnisse und Diskussion. Annahme: qualitative Befunde. Neue Engpässe können den Effekt aufheben."
+      }
+    },
+    {
+      "_id": "conn-hindernisbeseitigung-005",
+      "from": "elem-p5ivPyza",
+      "to": "elem-anteilBeseitigterHindernisse",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Hindernisse zu beseitigen ist eine Kernaufgabe des Scrum Masters. Noll et al. zeigen in Fallstudien, dass Scrum Master in der Praxis vor allem damit beschäftigt sind, Hindernisse zu erkennen und aus dem Weg zu räumen. Quelle: Noll, Razzak, Bass & Beecham (2017), A Study of the Scrum Master's Role, PROFES 2017, LNCS 10611, 307–323, DOI: 10.1007/978-3-319-69926-4_22. Annahme: Kompetenz allein reicht nicht, es braucht auch Befugnisse und Zugang zu den zuständigen Stellen."
+      }
+    },
+    {
+      "_id": "conn-hindernisbeseitigung-006",
+      "from": "elem-psychSicherheit",
+      "to": "elem-anteilBeseitigterHindernisse",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Hindernisse werden nur beseitigt, wenn sie jemand meldet. Tucker & Edmondson zeigen im Krankenhaus, dass Mitarbeitende Probleme oft still umgehen, statt sie anzusprechen. Dadurch bleiben die Ursachen bestehen. Wo man Probleme ohne Angst ansprechen kann, werden sie eher dauerhaft gelöst. Quelle: Tucker & Edmondson (2003), California Management Review 45(2), 55–72, DOI: 10.2307/41166165. Annahme: Übertragung aus dem Krankenhaus auf Entwicklungsteams."
+      }
+    },
+    {
+      "_id": "conn-hindernisbeseitigung-007",
+      "from": "elem-anteilBeseitigterHindernisse",
+      "to": "elem-mvmya4O4",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Hindernisse unterbrechen den Arbeitsfluss und kosten Zeit. Werden sie beseitigt, schafft das Team eher, was es sich für den Sprint vorgenommen hat. Power & Conboy beschreiben solche „Impediments to Flow“ als zentrale Ursache für verzögerte Lieferung in der Softwareentwicklung. Quelle: Power & Conboy (2014), XP 2014, LNBIP 179, 203–217, DOI: 10.1007/978-3-319-06862-6_14. Annahme: konzeptioneller Beitrag mit Fallbeispielen."
       }
     }
   ]
