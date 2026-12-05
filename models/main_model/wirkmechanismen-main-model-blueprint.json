@@ -4775,7 +4775,7 @@
           "operativ",
           "taktisch"
         ],
-        "description": "Häufigkeit bestätigter, wirksam gewordener fachlicher Änderungen der für einen benannten Scrum-Sprint maßgeblichen Ergebnisanforderungen während seiner Laufzeit. Betrachtet werden inhaltliche Änderungen einschließlich fachlicher Akzeptanzkriterien sowie tatsächliche Ergänzungen, Entfernungen und Ersetzungen im maßgeblichen Anforderungsumfang. Reine Präzisierungen unveränderter Anforderungen, Dokumentationskorrekturen, Ticketaufteilungen, Umbenennungen, interne Prioritätswechsel und Änderungen des Umsetzungsplans zählen nicht. Das erstmalige Erkennen einer bereits maßgeblichen Anforderung ist gesondert zu erfassen und allein noch kein Änderungsereignis. Änderungsausmaß, betroffene Anforderungen, Zeitpunkt, Vorhersehbarkeit und Änderung beziehungsweise Aufgabe des Sprintziels werden getrennt dokumentiert; keine Gesamtnote und keine automatische negative Bewertung.\n\nGrundlagen: McGee und Greer (2012), Towards an understanding of the causes and effects of software requirements change: two case studies, DOI: 10.1007/s00766-012-0149-0; Nurmuliani, Zowghi und Williams (2006), Requirements Volatility and Its Impact on Change Effort, Abschn. 2–3. Die Übertragung projektweiter Befunde und die folgende sprintbezogene Zählregel sind eigene, zu pilotierende Vorschläge. Scrum Guide (Schwaber und Sutherland, 2020), Abschnitte The Sprint, Sprint Backlog und Sprint Goal, ausschließlich als Begriffsgrundlage.\n\nMessung: Ausgangsstand, fachliche Anforderungsidentitäten und Granularität vor Sprintbeginn festlegen. Je Anforderung und gemeinsamem Wirksamkeitsvorgang eine Änderung zählen; zusammengehörige Änderungen verknüpfen, dieselbe Änderung nicht mehrfach durch Tickets oder Dokumentstände zählen. Ersetzungen nicht zugleich als Entfernung und Ergänzung doppelt zählen. Spätere Rücknahmen sind neue Ereignisse, sofern zwischenzeitlich ein anderer Sollstand galt. Anträge, Beschlüsse, Wirksamkeit und Implementierung getrennt erfassen. Änderungszahl, Sprintdauer, Ausgangsumfang, Änderungsarten und Nachweisabdeckung gemeinsam berichten; fehlende Nachweise sind keine belegte Stabilität. Vergleiche erfordern vergleichbare Dauer, Granularität und Änderungsarten; Ausmaß und Zeitpunkt dürfen nicht durch die Häufigkeit ersetzt werden. Messbarkeit 0.5: semantische Fallabgrenzung, Prüfdeckung und Vergleichbarkeit sind noch zu pilotieren. Beeinflussbarkeit 0.5: Product Owner und Developers können im Projektmandat die Berücksichtigung im laufenden Sprint gestalten; externe bindende Änderungen sind begrenzt steuerbar. Reine Erfassungsänderungen verändern den Faktor nicht.",
+        "description": "Wie oft sich während eines Sprints die fachlichen Anforderungen an das Sprint-Ergebnis tatsächlich ändern. Dazu zählen inhaltliche Änderungen, auch an Akzeptanzkriterien, sowie neu hinzugekommene, gestrichene oder ersetzte Anforderungen. Nicht dazu zählen reine Präzisierungen, Korrekturen an Dokumenten, das Aufteilen von Tickets, Umbenennungen, interne Umpriorisierungen oder Änderungen am Umsetzungsplan. Wie groß eine Änderung ist und ob sich das Sprintziel ändert, wird getrennt betrachtet. Häufige Änderungen sind nicht automatisch schlecht. Grundlagen: McGee & Greer (2012), DOI: 10.1007/s00766-012-0149-0; Nurmuliani, Zowghi & Williams (2006), Requirements Volatility and Its Impact on Change Effort; Scrum Guide (2020) als Begriffsgrundlage.",
         "measurability": 0.5,
         "influenceability": 0.5,
         "indegree": 3,
@@ -13309,7 +13309,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Bei vergleichbaren Änderungsarten, sonstigem Arbeitsumfang und Kapazitäten können zusätzliche wirksame Änderungen die Aufgabenbelastung erhöhen, wenn bereits erstellte Beiträge fachlich angepasst werden müssen. Quelle: Nurmuliani et al. (2006), Abschn. 3 und 5. Die Übertragung geschätzten Projektänderungsaufwands auf Sprint-Workload bleibt eine Annahme. Wegfallende Arbeit ist zu berücksichtigen; reine Änderungszahlen belegen keine Nettomehrbelastung."
+        "description": "Ändern sich Anforderungen im laufenden Sprint, muss bereits erledigte Arbeit angepasst werden. Das erhöht die Belastung, solange nicht im gleichen Maß Arbeit wegfällt. Quelle: Nurmuliani et al. (2006), Abschn. 3 und 5. Annahme: Die Studie betrachtet den Änderungsaufwand im ganzen Projekt, nicht im einzelnen Sprint."
       }
     },
     {
@@ -14065,7 +14065,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Änderungen äußerer organisatorischer Vorgaben können zusätzliche fachliche Änderungen laufender Sprintanforderungen auslösen, wenn sie die betrachteten Ergebnisanforderungen betreffen und im Sprint wirksam werden. Quelle: McGee und Greer (2012), Abschn. 4–5. Die Übertragung projektweiter organisationsbezogener Änderungsbefunde auf Sprint-Ereignishäufigkeit bleibt eine Annahme; bereits gezählte Anforderungsänderungen sind kein unabhängiger Eingang."
+        "description": "Ändern sich äußere Vorgaben, z. B. organisatorische oder rechtliche, müssen oft auch laufende Sprint-Anforderungen angepasst werden. Quelle: McGee & Greer (2012), Abschn. 4–5, DOI: 10.1007/s00766-012-0149-0. Annahme: Die Studie betrachtet ganze Projekte."
       }
     }
   ]
