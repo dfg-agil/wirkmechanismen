@@ -14057,6 +14057,32 @@
         "connection type": "+-",
         "description": "Bei tatsächlicher Nachnutzung kann höhere Nachnutzbarkeit spätere Rückfragen und Abstimmungen des nachnutzenden Teams verringern, wenn relevante Kontextinformationen selbstständig erschlossen werden können. Grundlage: Yoon (2017), Diskussion. Die Übertragung berichteter Datenreuse-Erfahrungen auf Koordinationsaufwand bleibt eine Annahme. Herstellungskosten und zusätzliche Abstimmungen neuer Anwendungen sind getrennt zu erfassen; eine Nettoersparnis wird nicht behauptet."
       }
+    },
+    {
+      "_id": "conn-reviewinhaltsverstaendlichkeit-001",
+      "from": "elem-nachvollziehbarkeitVersionierungGemeinsamerArtefakte",
+      "to": "elem-zBsDMddD",
+      "direction": "directed",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Ist nachvollziehbar, was sich wann und warum an einem Artefakt geändert hat, können die Prüfenden im Review die Inhalte besser verstehen und einordnen. Quelle: Ebert et al. (2021), Abschn. 3.2.4. Annahme: Die Studie betrifft Code-Reviews. Versionsnummern allein reichen nicht."
+      }
+    },
+    {
+      "_id": "conn-reviewinhaltsverstaendlichkeit-005",
+      "from": "elem-zBsDMddD",
+      "to": "elem-reviewQualitaet",
+      "direction": "directed",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Sind Ergebnisse und Erläuterungen gut verständlich, können die Prüfenden tiefer einsteigen und begründete Rückmeldungen geben, sofern sie Fachwissen und genug Zeit haben. Quellen: Bacchelli & Bird (2013), Abschn. VI.A–C; Chen et al. (2019), Abschn. 1. Annahme: Das verbessert nicht automatisch alle Aspekte eines Reviews."
+      }
     }
   ]
 }
