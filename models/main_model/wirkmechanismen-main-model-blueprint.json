@@ -148,7 +148,7 @@
       "_id": "elem-1Y4HaQAF",
       "attributes": {
         "label": "Zeitbezogener Gesamtauslastungsgrad einer projektbenötigten Ressource",
-        "description": "Anteil der tatsächlich beanspruchten Zeit an der verfügbaren Kapazitätszeit einer benannten personellen oder technischen Einzelressource innerhalb eines festgelegten Zeitfensters. Erfasst werden sämtliche konkurrierenden Arbeiten einschließlich anderer Projekte; der Anteil des betrachteten Projekts wird gesondert ausgewiesen. Reservierung oder Zuweisung allein zählt nicht als Nutzung. Aufgabenangemessenheit und Ergebnisqualität bleiben getrennte Gegenstände.\n\nGrundlagen: Hopp und Spearman (2004), DOI: 10.1287/msom.1030.0028; Jodlbauer (2005), DOI: 10.1080/00207540500137555. Die projektbezogene Anwendung ist eine eigene Operationalisierung. Messbarkeit 1 setzt eindeutige Zeit-, Kapazitäts- und Erfassungsregeln einschließlich externer Belegungen voraus. Beeinflussbarkeit 0.5: Team und zuständige Ressourcenkoordination können die Nutzung innerhalb ihres Mandats teilweise gestalten; konkurrierende Verpflichtungen und Abhängigkeiten begrenzen dies. Regeln und Erfassungsverfahren sind zu pilotieren. Höhere Auslastung ist kein allgemeines Verbesserungsziel.",
+        "description": "Welcher Anteil der verfügbaren Zeit einer bestimmten Person oder eines technischen Mittels in einem Zeitraum tatsächlich belegt ist. Mitgezählt wird alle Arbeit, auch die für andere Projekte. Der Anteil des betrachteten Projekts wird gesondert ausgewiesen. Eine Reservierung allein zählt nicht als Belegung. Eine höhere Auslastung ist kein Ziel an sich. Grundlagen: Hopp & Spearman (2004), DOI: 10.1287/msom.1030.0028; Jodlbauer (2005), DOI: 10.1080/00207540500137555.",
         "tags": [
           "Mensch",
           "Technik",
@@ -14064,7 +14064,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Zusätzliche begonnene Projektarbeit kann die Gesamtauslastung einer benötigten Ressource erhöhen, wenn daraus rechtzeitig ausführbare Arbeit entsteht und zuvor aufgabenbedingter Leerlauf bestand. Kapazität und Aufgabenarten müssen vergleichbar bleiben; andere Belegungen dürfen nicht lediglich verdrängt werden. Wartende oder blockierte Aufgaben allein genügen nicht. Theoretische Grundlage: Hopp und Spearman (2004), S. 136; Übertragung auf Projektarbeit: Annahme."
+        "description": "Wird mehr Arbeit gleichzeitig begonnen, ist eine Ressource stärker belegt, sofern sie vorher mangels Arbeit Leerlauf hatte. Quelle: Hopp & Spearman (2004), S. 136. Annahme: Übertragung aus der Fertigung. Wartende oder blockierte Aufgaben erhöhen die Auslastung nicht."
       }
     },
     {
@@ -14075,7 +14075,18 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Steigende Gesamtauslastung einer gemeinsam benötigten Einzelressource kann nahe ihrer Kapazitätsgrenze die durchschnittliche Durchlaufzeit erhöhen, wenn variable Zugänge und Bearbeitungszeiten zusätzliche Warteschlangen erzeugen. Sämtliche konkurrierenden Belegungen sind einzubeziehen; Kapazität, Bearbeitungsregeln und Aufgabenarten müssen vergleichbar sein. Wartezeiten müssen zwischen Arbeitsbeginn und Abschluss liegen. Grundlage: Boon et al. (2023), Preprint 2022, Abschnitte 1.2 und 6.2; Projektübertragung: Annahme."
+        "description": "Je näher eine gemeinsam genutzte Ressource an ihrer Kapazitätsgrenze arbeitet, desto länger werden die Warteschlangen, und Aufgaben brauchen länger, bis sie fertig sind. Quelle: Boon et al. (2023), Abschnitte 1.2 und 6.2. Annahme: Übertragung aus der Warteschlangentheorie auf Projektarbeit."
+      }
+    },
+    {
+      "_id": "conn-ressourcenauslastung-003",
+      "from": "elem-1Y4HaQAF",
+      "to": "elem-GzVWvit5",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "+-",
+        "description": "Wer fast vollständig ausgelastet ist, hat kaum Zeit für Rückfragen, spontane Abstimmungen oder dringende Zusatzaufgaben. Nach der Warteschlangentheorie steigen Wartezeiten bei hoher Auslastung überproportional an. Quelle: Hopp & Spearman (2004), To Pull or Not to Pull: What Is the Question?, Manufacturing & Service Operations Management 6(2), 133–148, DOI: 10.1287/msom.1030.0028. Annahme: Übertragung von Maschinen auf Personen. Gilt nur für personelle Ressourcen."
       }
     }
   ]
