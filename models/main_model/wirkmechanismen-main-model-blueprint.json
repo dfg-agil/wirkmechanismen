@@ -5089,7 +5089,7 @@
       "_id": "elem-methodischeIntegrationshindernisse",
       "attributes": {
         "label": "Ausmaß methodischer Integrationshindernisse zwischen disziplinären Beiträgen",
-        "description": "Ausmaß, in dem methodische Voraussetzungen, Bezugsgrößen oder Gütekriterien disziplinärer Beiträge deren wissenschaftlich begründbare Verknüpfung für die gemeinsame Fragestellung erschweren. Der Faktor erfasst die daraus entstehenden Integrationshindernisse zum jeweiligen Arbeitsstand. Unterschiedliche Methoden oder widersprechende Befunde gelten allein noch nicht als Unvereinbarkeit.\n\nQuelle: Eigenbrode et al. (2007), Employing Philosophical Dialogue in Collaborative Science, BioScience 57(1), 55–64, DOI: 10.1641/B570109. Beurteilung anhand eines aufgabenbezogenen Hindernisprofils; wissenschaftlich unvertretbare Zusammenführung zählt nicht als Erfolg. Messbarkeit 0.5: fachkundige Beurteilung konkreter Verknüpfungen erforderlich. Beeinflussbarkeit 0.5: vertretbare Methoden- und Schnittstellenanpassungen können Hindernisse verringern; Gültigkeitsanforderungen und vorhandene Daten begrenzen dies.",
+        "description": "Wie stark unterschiedliche methodische Voraussetzungen, Bezugsgrößen oder Gütekriterien es erschweren, die Beiträge verschiedener Disziplinen wissenschaftlich sauber miteinander zu verbinden. Unterschiedliche Methoden oder widersprüchliche Befunde sind allein noch kein Hindernis. Ein Hindernis besteht erst, wenn sich die Beiträge deshalb nicht begründet zusammenführen lassen. Quelle: Eigenbrode et al. (2007), Employing Philosophical Dialogue in Collaborative Science, BioScience 57(1), 55–64, DOI: 10.1641/B570109.",
         "element type": "Einflussfaktoren",
         "cluster": "Rahmenbedingungen (Kontext/Moderatoren)",
         "tags": [
@@ -13901,7 +13901,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "+-",
-        "description": "Fachübergreifende Reviews können methodische Integrationshindernisse verringern, wenn sie Gültigkeitsbereiche und Schnittstellen prüfen und vertretbare Korrekturen umgesetzt werden. Grundlage: MacLeod und Nagatsu (2016), S. 424–425. Die Übertragung beobachteter Modellkorrekturen auf Reviewqualität ist eine Annahme; bloße Diagnose oder zusätzliche Dokumentation zählt nicht als Hindernisabbau."
+        "description": "Prüfen fachübergreifende Reviews, wo die Methoden gelten und wie sie zusammenpassen, und werden Korrekturen umgesetzt, werden Hindernisse kleiner. Quelle: MacLeod & Nagatsu (2016), S. 424–425. Annahme: Ein Problem nur festzustellen beseitigt es noch nicht."
       }
     },
     {
@@ -13912,7 +13912,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Methodische Integrationshindernisse können zusätzlichen Abstimmungsaufwand auslösen, solange eine gemeinsame Verknüpfung weiterverfolgt wird und Bezugsgrößen, Erhebungsdesigns oder Gültigkeitsanforderungen ausgehandelt werden müssen. Grundlage: Tobi und Kampen (2018), „Sampling design“; MacLeod und Nagatsu (2016), S. 428. Ein allgemeiner Aufwandsgradient bleibt eine Annahme; abgebrochene Integrationsversuche können weniger Abstimmung erzeugen."
+        "description": "Solange das Team trotz methodischer Hindernisse eine Verbindung anstrebt, muss es Bezugsgrößen, Erhebungsdesigns und Anforderungen aushandeln, und das kostet Abstimmung. Quellen: Tobi & Kampen (2018), Abschnitt „Sampling design“; MacLeod & Nagatsu (2016), S. 428. Annahme: Gibt das Team die Integration auf, sinkt der Aufwand eher."
       }
     },
     {
