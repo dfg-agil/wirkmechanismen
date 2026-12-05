@@ -5167,6 +5167,23 @@
         "measurability": 0.5,
         "influenceability": 0.5
       }
+    },
+    {
+      "_id": "elem-regelmaessigkeitRetrospektive",
+      "attributes": {
+        "label": "Regelmäßigkeit der Retrospektive",
+        "element type": "Einflussfaktoren",
+        "cluster": "Informationsverarbeitung (Verstehen/Bewerten)",
+        "tags": [
+          "Mensch",
+          "Organisation",
+          "operativ",
+          "taktisch"
+        ],
+        "description": "Wie zuverlässig ein Team seine Retrospektiven so durchführt, wie es das vereinbart hat, z. B. am Ende jedes Sprints oder nach jedem Meilenstein. Bewertet wird, ob die vereinbarte Regel eingehalten wird, nicht ob die Abstände gleich lang sind. Als Retrospektive zählt nur ein tatsächlicher gemeinsamer Rückblick auf die Zusammenarbeit, bei dem besprochen wird, was bleiben oder sich ändern soll. Ein Kalendereintrag, ein Statusbericht oder ein Produkt-Review reicht nicht. Zusätzliche Treffen gleichen ausgefallene nicht automatisch aus. Wie gut die Retrospektiven sind und was sie bewirken, wird getrennt betrachtet. Begriffsgrundlage: Scrum Guide (2020), Sprint Retrospective, https://scrumguides.org/scrum-guide.html.",
+        "measurability": 1,
+        "influenceability": 0.5
+      }
     }
   ],
   "connections": [
@@ -14056,6 +14073,43 @@
         "label": "[A]",
         "connection type": "+-",
         "description": "Bei tatsächlicher Nachnutzung kann höhere Nachnutzbarkeit spätere Rückfragen und Abstimmungen des nachnutzenden Teams verringern, wenn relevante Kontextinformationen selbstständig erschlossen werden können. Grundlage: Yoon (2017), Diskussion. Die Übertragung berichteter Datenreuse-Erfahrungen auf Koordinationsaufwand bleibt eine Annahme. Herstellungskosten und zusätzliche Abstimmungen neuer Anwendungen sind getrennt zu erfassen; eine Nettoersparnis wird nicht behauptet."
+      }
+    },
+    {
+      "_id": "conn-retroregelmaessigkeit-001",
+      "from": "elem-Cp80iMCp",
+      "to": "elem-regelmaessigkeitRetrospektive",
+      "direction": "directed",
+      "delayed": true,
+      "reversed": false,
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Eine unterstützende Führung schützt Zeit für Retrospektiven, verschiebt andere Aufgaben und sorgt dafür, dass die Nötigen teilnehmen können. Dadurch fallen weniger Retrospektiven aus. Quelle: De Brún & McAuliffe (2020), CMOC3 und CMOC5. Annahme: Zustimmung allein oder ein Termin im Kalender reicht nicht."
+      }
+    },
+    {
+      "_id": "conn-retroregelmaessigkeit-005",
+      "from": "elem-regelmaessigkeitRetrospektive",
+      "to": "elem-mentalModelle",
+      "direction": "directed",
+      "delayed": true,
+      "reversed": false,
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Fallen weniger Retrospektiven aus, wertet das Team seine Erfahrungen öfter gemeinsam aus und klärt falsche Erwartungen. So entsteht ein besseres gemeinsames Bild der Arbeit. Quelle: Kneisel (2020). Annahme: Die Studie untersucht wiederholte Reflexion, nicht die Regelmäßigkeit allein."
+      }
+    },
+    {
+      "_id": "conn-retroregelmaessigkeit-006",
+      "from": "elem-regelmaessigkeitRetrospektive",
+      "to": "elem-1fahG9AM",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Regelmäßige Retrospektiven sind ein fester Anlass, die eigene Arbeitsweise zu überprüfen und Verbesserungen anzustoßen. Lehtinen et al. haben echte Retrospektiven agiler Teams ausgewertet: Es entstanden konkrete Verbesserungen, aber viele Themen wurden immer wieder besprochen, ohne dass etwas passierte. Quelle: Lehtinen, Itkonen & Lassenius (2017), Recurring opinions or productive improvements – what agile teams actually discuss in retrospectives, Empirical Software Engineering, DOI: 10.1007/s10664-016-9464-2. Annahme: Regelmäßigkeit schafft nur die Gelegenheit. Ob sie zu Verbesserungen führt, hängt von der Umsetzung ab."
       }
     }
   ]
