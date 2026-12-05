@@ -5024,7 +5024,7 @@
       "_id": "elem-standardisierungsgradMetadatenTerminologie",
       "attributes": {
         "label": "Standardisierungsgrad von Metadaten und Terminologie",
-        "description": "Forschungsdaten sind entsprechend festgelegter Metadatenschemata und kontrollierter Vokabulare beschrieben. Der Standardisierungsgrad bezeichnet die Einhaltung vereinbarter Felddefinitionen, Formate und Begriffszuordnungen innerhalb des gemeinsamen Datenbestands.\n\nQuellen: National Academies (2005), DOI: 10.17226/11153; Stokols et al. (2008), DOI: 10.1016/j.amepre.2008.05.002. Beurteilung als getrenntes Konformitätsprofil gegen versionierte Schemata, Vokabulare und Zuordnungsregeln; fachliche Richtigkeit separat. Messbarkeit 1 setzt eindeutige, wiederholbar anwendbare Prüfregeln voraus. Beeinflussbarkeit 0.5 berücksichtigt Grenzen durch Altdaten, Partneranforderungen und inkompatible Fachstandards.",
+        "description": "Wie konsequent gemeinsame Forschungsdaten nach vereinbarten Regeln beschrieben werden: mit festgelegten Metadatenschemata, einheitlichen Feldern und Formaten sowie einem kontrollierten Vokabular, also festgelegten Begriffen. Ob die Daten inhaltlich richtig sind, ist nicht Teil dieses Elements. Quellen: National Academies (2005), Facilitating Interdisciplinary Research, DOI: 10.17226/11153; Stokols et al. (2008), DOI: 10.1016/j.amepre.2008.05.002.",
         "element type": "Einflussfaktoren",
         "cluster": "Informationsspeicherung (Persistenz)",
         "tags": [
@@ -13813,7 +13813,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Verfügbare kollaborative Infrastruktur kann Standardkonformität fördern, wenn gemeinsam genutzte Metadatenwerkzeuge passende Schemata, kontrollierte Vokabulare und Prüfungen unterstützen und tatsächlich eingesetzt werden. Musen et al. (2022), Abschnitte zu CEDAR und FAIRware, DOI: 10.1038/s41597-022-01815-3. Die Übertragung auf Infrastrukturverfügbarkeit bleibt bedingt; zulässige Werte gewährleisten keine fachlich richtigen Zuordnungen."
+        "description": "Gemeinsame Werkzeuge für Metadaten (z. B. Vorlagen mit vorgegebenen Feldern und Begriffslisten) helfen, Daten einheitlich zu beschreiben, wenn sie tatsächlich genutzt werden. Quelle: Musen et al. (2022), Abschnitte zu CEDAR und FAIRware, DOI: 10.1038/s41597-022-01815-3. Annahme: Formal korrekte Einträge sind noch nicht fachlich richtig."
       }
     },
     {
@@ -13824,7 +13824,18 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Regelkonforme Feldbeschreibungen und Begriffszuordnungen können die Interpretation gemeinsamer Forschungsdaten erleichtern, wenn fachlich angemessene Schemata, zugängliche Begriffserklärungen und benötigter Kontext vorliegen. Rashid et al. (2020), Abschnitte 1 und 3.4, DOI: 10.1162/dint_a_00058. Die Wirkung eines höheren Konformitätsgrads bleibt eine Annahme; formale Einheitlichkeit allein garantiert weder richtiges Verständnis noch inhaltliche Vergleichbarkeit."
+        "description": "Sind Felder und Begriffe einheitlich beschrieben und erklärt, verstehen auch Fachfremde leichter, was die Daten bedeuten. Quelle: Rashid et al. (2020), Abschnitte 1 und 3.4, DOI: 10.1162/dint_a_00058. Annahme: Einheitliche Form allein garantiert kein richtiges Verständnis."
+      }
+    },
+    {
+      "_id": "conn-metadatenstandardisierung-003",
+      "from": "elem-standardisierungsgradMetadatenTerminologie",
+      "to": "elem-nachnutzbarkeitGemeinsamerForschungsergebnisse",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Daten, die nach gängigen Standards einer Fachgemeinschaft beschrieben sind, können andere leichter finden, verstehen und weiterverwenden. Die FAIR-Prinzipien nennen die Einhaltung solcher Standards ausdrücklich als Voraussetzung für Wiederverwendbarkeit (Prinzip R1.3). Quelle: Wilkinson et al. (2016), Scientific Data 3, 160018, DOI: 10.1038/sdata.2016.18. Annahme: Empfehlung, keine Wirkungsstudie."
       }
     },
     {
