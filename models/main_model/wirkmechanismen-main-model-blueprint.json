@@ -5180,7 +5180,7 @@
           "Organisation",
           "taktisch"
         ],
-        "description": "Häufigkeit fachlich bestätigter Richtungswechsel der evidenzgestützten Unsicherheitsbeurteilung zu denselben vorab festgelegten Entwicklungsfragen innerhalb eines benannten Abschnitts des Produktentwicklungsprozesses. Gezählt werden Wechsel zwischen Zu- und Abnahme, nicht jede Änderung. Gleichbleibende Phasen unterbrechen eine belegte Richtung nicht; ungeklärte oder fehlende Beobachtungen werden nicht überbrückt. Fragenmenge, Zeitfenster und Beobachtungsbedingungen müssen vergleichbar sein. Ausschlagsausprägung, fachliche Relevanz, Niveau, Trend, neue Fragen und Erfassungsänderungen werden gesondert dokumentiert. Grundlagen: Cash und Kreye (2018), DOI: 10.1016/j.destud.2017.10.004; Wynn et al. (2011), DOI: 10.1007/s12008-011-0131-y. Die Zählregel ist ein eigener, zu pilotierender Vorschlag, keine validierte Skala. Messbarkeit 0.5: Richtungswechsel, Messrauschen und Vergleichbarkeit sind noch zu operationalisieren. Beeinflussbarkeit 0.5: Entwicklungsleitung und Team können Erkenntnisprozesse und Evidenzqualität teilweise gestalten; externe Änderungen begrenzen die Steuerbarkeit.",
+        "description": "Wie oft sich im Produktentwicklungsprozess (PEP) die Einschätzung umkehrt, wie unsicher das Wissen zu einer bestimmten Entwicklungsfrage ist. Beispiel: Erst scheint eine technische Frage fast geklärt, dann tauchen neue Befunde auf und sie wirkt wieder offen, danach wieder geklärt. Gezählt wird jeder solche Richtungswechsel, nicht jede kleine Änderung. „Epistemisch“ heißt, dass es um unvollständiges Wissen geht, nicht um echten Zufall. Grundlagen: Cash & Kreye (2018), DOI: 10.1016/j.destud.2017.10.004; Wynn et al. (2011), DOI: 10.1007/s12008-011-0131-y.",
         "measurability": 0.5,
         "influenceability": 0.5
       }
@@ -14083,7 +14083,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Volatile Randbedingungen können häufigere Richtungswechsel begünstigen, wenn Änderungen die Evidenz zu denselben Entwicklungsfragen wiederholt entwerten und zwischenzeitliche Klärung erneut unterbrechen. Grundlage: Wynn et al. (2011), Abschn. 3.4 und 4.2. Die Übertragung auf die Wechselhäufigkeit bleibt theoretisch; vergleichbare Beobachtung und Klärungsmöglichkeiten sind erforderlich. Neue Fragen oder reine Erfassungsänderungen genügen nicht."
+        "description": "Ändern sich die Randbedingungen immer wieder, wird bereits gewonnenes Wissen entwertet, und eine fast geklärte Frage wird wieder unsicher. Quelle: Wynn et al. (2011), Abschn. 3.4 und 4.2. Annahme: theoretisches Modell."
       }
     },
     {
@@ -14094,7 +14094,29 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Häufigere Unsicherheitsrichtungswechsel können Aufgabenwechsel begünstigen, wenn entscheidungsrelevante Neubewertungen zeitnahes Wechseln zwischen laufender Ausführung und gesonderten Prüfaufgaben erfordern. Grundlage: Cash und Kreye (2018), Abschn. 3.1; Maier et al. (2014), Abschn. 3.3.2. Die Übertragung von Aktivitäts- und Änderungsmodellen bleibt eine Annahme; bloße Strategiewechsel innerhalb derselben Aufgabe zählen nicht."
+        "description": "Muss eine Frage ständig neu bewertet werden, wechseln die Beteiligten häufiger zwischen ihrer eigentlichen Arbeit und Prüfaufgaben. Quellen: Cash & Kreye (2018), Abschn. 3.1; Maier et al. (2014), Abschn. 3.3.2. Annahme: Übertragung aus Aktivitäts- und Änderungsmodellen."
+      }
+    },
+    {
+      "_id": "conn-unsicherheitsschwankungen-010",
+      "from": "elem-reqVolatilitaet",
+      "to": "elem-schwankungenEpistemischerUnsicherheitPEP",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Ändern sich die Anforderungen, stimmen bisherige Erkenntnisse oft nicht mehr, und Fragen, die als geklärt galten, sind wieder offen. Wynn et al. beschreiben, wie neue Informationen und Änderungen im Entwicklungsverlauf den Unsicherheitsstand immer wieder erhöhen. Quelle: Wynn, Grebici & Clarkson (2011), IJIDeM 5(3), 187–202, DOI: 10.1007/s12008-011-0131-y. Annahme: theoretisches Modell. Nicht jede Anforderungsänderung betrifft bereits geklärte Fragen."
+      }
+    },
+    {
+      "_id": "conn-unsicherheitsschwankungen-011",
+      "from": "elem-schwankungenEpistemischerUnsicherheitPEP",
+      "to": "elem-koordin001",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Kippt die Einschätzung immer wieder, müssen sich die Beteiligten jedes Mal neu abstimmen. Galbraith zeigt, dass mehr Unsicherheit mehr Informationsverarbeitung und Abstimmung in der Organisation erfordert. Quelle: Galbraith (1974), Organization Design: An Information Processing View, Interfaces 4(3), 28–36, DOI: 10.1287/inte.4.3.28. Annahme: Galbraith betrachtet die Höhe der Unsicherheit, nicht ihr Schwanken."
       }
     }
   ]
