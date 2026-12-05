@@ -4897,7 +4897,7 @@
       "_id": "elem-transparenzDisziplinaererGrundannahmen",
       "attributes": {
         "label": "Transparenz disziplinärer Grundannahmen",
-        "description": "Ausmaß, in dem die für die gemeinsame Entwicklungsaufgabe relevanten theoretischen, erkenntnistheoretischen und methodischen Grundannahmen sowie zugrunde liegende Wertmaßstäbe der Beteiligten offengelegt sind. Bewertet wird, ob diese Annahmen ihren fachlichen Beiträgen zugeordnet und mit ihren Begründungen, Voraussetzungen und Geltungsgrenzen nachvollziehbar dargestellt sind. Quelle: Eigenbrode et al. (2007), DOI: 10.1641/B570109. Messbarkeit 0.5: dokumentierte Offenlegung ist strukturiert fachlich beurteilbar; unbekannte oder unbewusste Annahmen begrenzen die Erfassbarkeit. Beeinflussbarkeit 0.5: durch Reflexion und explizite Darstellung mittelbar veränderbar, abhängig von Erkennen und Offenlegen eigener Grundannahmen. Vollständige Erfassung wird nicht unterstellt.",
+        "description": "Wie offen die Beteiligten die Grundannahmen ihrer Disziplin darlegen, die für die gemeinsame Aufgabe wichtig sind. Dazu gehören Annahmen darüber, was als Wissen gilt, welche Theorien und Methoden angemessen sind und welche Werte die Arbeit leiten. Transparent sind solche Annahmen, wenn klar ist, zu welchem fachlichen Beitrag sie gehören, wie sie begründet sind und wo ihre Grenzen liegen. Quelle: Eigenbrode et al. (2007), Employing Philosophical Dialogue in Collaborative Science, BioScience 57(1), 55–64, DOI: 10.1641/B570109.",
         "element type": "Einflussfaktoren",
         "cluster": "Informationsinput (Erzeugung)",
         "tags": [
@@ -13626,7 +13626,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Externalisierung kann die Transparenz disziplinärer Grundannahmen erhöhen, wenn erkannte Annahmen tatsächlich expliziert und ihren fachlichen Beiträgen mit Begründungen und Grenzen zugeordnet werden. Quelle: Carlile (2004), S. 559, DOI: 10.1287/orsc.1040.0094. Die Übertragung allgemeinen Explizierens auf diesen Offenlegungszustand bleibt eine Annahme; bloße Gesprächsaktivität genügt nicht."
+        "description": "Werden unausgesprochene Annahmen ausgesprochen und dem jeweiligen Fachbeitrag zugeordnet, werden die disziplinären Grundannahmen für alle sichtbar. Quelle: Carlile (2004), S. 559, DOI: 10.1287/orsc.1040.0094. Annahme: Carlile beschreibt das Explizieren von Wissen allgemein. Bloßes Reden reicht nicht, die Annahmen müssen samt Begründung und Grenzen benannt werden."
       }
     },
     {
@@ -13637,7 +13637,62 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Offengelegte Grundannahmen können gemeinsames Verständnis über Aufgabe und Kontext unterstützen, wenn Beteiligte ihre Bedeutung und Konsequenzen gemeinsam prüfen. Quelle: Eigenbrode et al. (2007), S. 62–63, DOI: 10.1641/B570109. Die Übertragung von Dialogerfahrungen auf den Transparenzzustand bleibt eine Annahme; Offenlegung allein bewirkt weder Verständnis noch Zustimmung oder Auflösung von Differenzen."
+        "description": "Kennen die Beteiligten die Grundannahmen der anderen, können sie Missverständnisse besser erkennen und ein gemeinsames Bild der Aufgabe entwickeln. Quelle: Eigenbrode et al. (2007), S. 62–63, DOI: 10.1641/B570109. Annahme: Die Quelle beschreibt Erfahrungen aus Workshops. Offenlegung allein schafft noch keine Einigkeit, die Unterschiede müssen auch besprochen werden."
+      }
+    },
+    {
+      "_id": "conn-grundannahmen-003",
+      "from": "elem-qualitaetDisziplinuebergreifenderSyntheseWorkshops",
+      "to": "elem-transparenzDisziplinaererGrundannahmen",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Moderierte Workshops, in denen Beteiligte gezielt über ihre fachlichen Grundannahmen sprechen, machen diese Annahmen sichtbar. Das „Toolbox“-Projekt hat solche Workshops mit vielen interdisziplinären Teams durchgeführt. Die Teilnehmenden berichteten, dass sie die Annahmen der anderen und auch ihre eigenen danach besser kannten. Quelle: O'Rourke & Crowley (2013), Philosophical intervention and cross-disciplinary science: the story of the Toolbox Project, Synthese 190(11), 1937–1954, DOI: 10.1007/s11229-012-0175-y. Annahme: Die Befunde beruhen vor allem auf Rückmeldungen der Teilnehmenden. Die Wirkung gilt nur, wenn die Workshops Grundannahmen gezielt behandeln."
+      }
+    },
+    {
+      "_id": "conn-grundannahmen-004",
+      "from": "elem-psychSicherheit",
+      "to": "elem-transparenzDisziplinaererGrundannahmen",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Eigene Grundannahmen offenzulegen bedeutet auch, sie angreifbar zu machen. In einem Team, in dem man keine Abwertung befürchtet, sprechen Beteiligte eher darüber, wovon ihre Disziplin ausgeht. Quelle: Edmondson (1999), S. 353–355, DOI: 10.2307/2666999. Annahme: Edmondson untersucht offenes Ansprechen von Fehlern und Fragen. Die Übertragung auf disziplinäre Grundannahmen ist nicht direkt belegt."
+      }
+    },
+    {
+      "_id": "conn-grundannahmen-005",
+      "from": "elem-transparenzDisziplinaererGrundannahmen",
+      "to": "elem-disziplinuebergreifendeWissensintegration",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Wissen aus verschiedenen Fächern lässt sich nur sinnvoll verbinden, wenn klar ist, unter welchen Annahmen es entstanden ist. Sonst werden Ergebnisse kombiniert, die auf unvereinbaren Voraussetzungen beruhen. Eigenbrode et al. argumentieren, dass das Offenlegen dieser Annahmen die Zusammenarbeit über Fachgrenzen hinweg erleichtert. Quelle: Eigenbrode et al. (2007), BioScience 57(1), 55–64, DOI: 10.1641/B570109. Annahme: konzeptioneller Beitrag mit Workshop-Erfahrungen, keine Wirkungsmessung."
+      }
+    },
+    {
+      "_id": "conn-grundannahmen-006",
+      "from": "elem-transparenzDisziplinaererGrundannahmen",
+      "to": "elem-ausmassDisziplinaererSprachbarrieren",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "+-",
+        "description": "Oft verwenden Disziplinen dieselben Begriffe mit unterschiedlicher Bedeutung, z. B. „Modell“, „Validierung“ oder „Daten“. Werden die dahinterliegenden Annahmen offengelegt, fallen solche Bedeutungsunterschiede auf und lassen sich klären. Quelle: O'Rourke & Crowley (2013), Synthese 190(11), 1937–1954, DOI: 10.1007/s11229-012-0175-y. Annahme: Sprachbarrieren durch unbekannte Fachbegriffe werden dadurch nicht automatisch kleiner."
+      }
+    },
+    {
+      "_id": "conn-grundannahmen-007",
+      "from": "elem-transparenzDisziplinaererGrundannahmen",
+      "to": "elem-methodischeIntegrationshindernisse",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "+-",
+        "description": "Sind die methodischen Voraussetzungen und Gütekriterien jeder Disziplin offengelegt, lassen sich Unverträglichkeiten früh erkennen und durch Anpassungen oder Übersetzungsschritte entschärfen. Quelle: Eigenbrode et al. (2007), BioScience 57(1), 55–64, DOI: 10.1641/B570109. Annahme: Transparenz macht Hindernisse zunächst sichtbar. Ob sie danach kleiner werden, hängt davon ab, ob das Team sie tatsächlich bearbeitet."
       }
     },
     {
