@@ -3741,8 +3741,8 @@
     {
       "_id": "elem-pOq2hTBC",
       "attributes": {
-        "label": "Frequenz der Lieferzyklen",
-        "description": "Es sollte eine kurze Freigabezykluszeit angestrebt werden (\"time boxing\"). Die Freigabezykluszeit beschreibt dabei die Häufigkeit der Lieferung von Teilergebnissen des Projekts an die Stakeholder, also z.B. von Hardware, Simulationen, Prototypen, Diagnosen, Marktforschung. Es muss eine regelmäßige Lieferung funktionierender Produkte an den Kunden angestrebt werden, in möglichst kurzen Zeitabständen von wenigen Wochen, bzw. wenigen Monate.",
+        "label": "Frequenz der Lieferzyklen von (Teil)Ergebnissen",
+        "description": "Wie oft innerhalb eines Projektabschnitts ein Lieferzyklus tatsächlich abgeschlossen wird. Ein Zyklus ist abgeschlossen, wenn die geplanten Ergebnisse oder Teilergebnisse bei allen vorgesehenen Empfängern angekommen sind und dort genutzt werden können. Intern fertig zu sein, ein Sprintende, ein Review oder eine technische Freigabe reichen nicht. Mehrere Dateien oder Empfänger im selben Zyklus zählen nur einmal. Eine höhere Frequenz bedeutet häufigere Lieferungen, nicht automatisch bessere Qualität oder Zusammenarbeit. Grundlage: Hilton et al. (2016), DOI: 10.1145/2970276.2970358.",
         "element type": "Einflussfaktoren",
         "cluster":"Informationsverteilung (Zugänglichkeit)",
         "tags": [
@@ -3754,8 +3754,8 @@
         "micmac influence": 0,
         "metrics::last": 0.6984704611086446,
         "micmac exposure": 0.6984704611086446,
-        "measurability": 1,
-        "influenceability": 1,
+        "measurability": 0.5,
+        "influenceability": 0.5,
         "indegree": 3,
         "outdegree": 1,
         "degree": 4,
@@ -14056,6 +14056,28 @@
         "label": "[A]",
         "connection type": "+-",
         "description": "Bei tatsächlicher Nachnutzung kann höhere Nachnutzbarkeit spätere Rückfragen und Abstimmungen des nachnutzenden Teams verringern, wenn relevante Kontextinformationen selbstständig erschlossen werden können. Grundlage: Yoon (2017), Diskussion. Die Übertragung berichteter Datenreuse-Erfahrungen auf Koordinationsaufwand bleibt eine Annahme. Herstellungskosten und zusätzliche Abstimmungen neuer Anwendungen sind getrennt zu erfassen; eine Nettoersparnis wird nicht behauptet."
+      }
+    },
+    {
+      "_id": "conn-lieferfrequenz-001",
+      "from": "elem-xUIM8LMt",
+      "to": "elem-pOq2hTBC",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Wer Teilsysteme laufend zusammenführt und prüft, erkennt Integrationsprobleme früher und hat öfter einen lieferfähigen Stand. Das ermöglicht häufigere Lieferungen, sofern Freigabe und Bereitstellung mithalten. Quelle: Hilton et al. (2016), RQ11, DOI: 10.1145/2970276.2970358. Annahme: Die Studie betrachtet Open-Source-Software-Releases."
+      }
+    },
+    {
+      "_id": "conn-lieferfrequenz-002",
+      "from": "elem-pOq2hTBC",
+      "to": "elem-y6GVV12J",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Wird öfter geliefert, haben Empfänger öfter etwas Neues zum Ausprobieren und geben eher Rückmeldung, sofern es dafür einen Kanal gibt. Quelle: Pagano & Maalej (2013), Abschn. III.A.1. Annahme: Die Studie zeigt mehr Bewertungen kurz nach Releases. Ob es insgesamt mehr Feedback gibt, ist offen."
       }
     }
   ]
