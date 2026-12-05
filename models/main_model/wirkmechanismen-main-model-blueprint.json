@@ -5167,6 +5167,22 @@
         "measurability": 0.5,
         "influenceability": 0.5
       }
+    },
+    {
+      "_id": "elem-flexibilitaetInstitutionellerFuehrungsvorgaben",
+      "attributes": {
+        "label": "Flexibilität der institutionellen Führungsvorgaben",
+        "description": "Wie viel Spielraum die verbindlichen Vorgaben einer Organisation Führungspersonen lassen, ihr Führungsverhalten an die Situation anzupassen. Gemeint sind die offiziell erlaubten Verhaltensweisen und geregelten Ausnahmen innerhalb festgelegter Verantwortungs- und Entscheidungsgrenzen. Wie viel Spielraum tatsächlich genutzt wird, wie gut die Person sich anpassen kann und ob sich die Vorgaben selbst ändern lassen, wird getrennt betrachtet. Quelle: eigene Eingrenzung nach Adler & Borys (1996), Two Types of Bureaucracy: Enabling and Coercive, Administrative Science Quarterly 41(1), 61–89, S. 74–77, DOI: 10.2307/2393986.",
+        "element type": "Einflussfaktoren",
+        "cluster": "Rahmenbedingungen (Kontext/Moderatoren)",
+        "tags": [
+          "Organisation",
+          "strategisch",
+          "taktisch"
+        ],
+        "measurability": 0.5,
+        "influenceability": 0.5
+      }
     }
   ],
   "connections": [
@@ -14056,6 +14072,61 @@
         "label": "[A]",
         "connection type": "+-",
         "description": "Bei tatsächlicher Nachnutzung kann höhere Nachnutzbarkeit spätere Rückfragen und Abstimmungen des nachnutzenden Teams verringern, wenn relevante Kontextinformationen selbstständig erschlossen werden können. Grundlage: Yoon (2017), Diskussion. Die Übertragung berichteter Datenreuse-Erfahrungen auf Koordinationsaufwand bleibt eine Annahme. Herstellungskosten und zusätzliche Abstimmungen neuer Anwendungen sind getrennt zu erfassen; eine Nettoersparnis wird nicht behauptet."
+      }
+    },
+    {
+      "_id": "conn-fuehrungsvorgaben-001",
+      "from": "elem-93NeBEYA",
+      "to": "elem-flexibilitaetInstitutionellerFuehrungsvorgaben",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Überprüfen die zuständigen Stellen hinderliche Vorgaben und erlauben begründete Alternativen verbindlich, wächst der Spielraum für Führungskräfte. Quellen: Adler & Borys (1996), S. 74–75; Wouters & Wilderom (2008), Abstract. Annahme: Bereitschaft allein reicht nicht, die Regel muss tatsächlich geändert werden."
+      }
+    },
+    {
+      "_id": "conn-fuehrungsvorgaben-004",
+      "from": "elem-flexibilitaetInstitutionellerFuehrungsvorgaben",
+      "to": "elem-1fahG9AM",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Dürfen Führungskräfte neue Vorgehensweisen ausprobieren, die vorher blockiert waren, und wird das Ergebnis ausgewertet, kann sich die Zusammenarbeit laufend verbessern. Quelle: Ahrens & Chapman (2004), Abschn. 7. Annahme: Eine Erlaubnis allein ist noch keine Verbesserung."
+      }
+    },
+    {
+      "_id": "conn-fuehrungsvorgaben-005",
+      "from": "elem-NarZ96yW",
+      "to": "elem-flexibilitaetInstitutionellerFuehrungsvorgaben",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Will das Management agil arbeiten, muss es auch starre Führungsvorgaben lockern, z. B. bei Entscheidungswegen und Kontrolle. Eine Literaturübersicht zu großen agilen Transformationen nennt die Unterstützung durch das Management und angepasste Führungspraktiken als zentrale Erfolgsfaktoren. Quelle: Dikert, Paasivaara & Lassenius (2016), Journal of Systems and Software 119, 87–108, DOI: 10.1016/j.jss.2016.06.013. Annahme: Die Übersicht betrifft große Organisationen. Bereitschaft führt nicht automatisch zu geänderten Regeln."
+      }
+    },
+    {
+      "_id": "conn-fuehrungsvorgaben-006",
+      "from": "elem-flexibilitaetInstitutionellerFuehrungsvorgaben",
+      "to": "elem-Cp80iMCp",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Führungskräfte können nur so flexibel führen, wie die Regeln es zulassen. Adler & Borys unterscheiden „ermöglichende“ Regeln, die Spielraum für situationsgerechtes Handeln lassen, von „erzwingenden“ Regeln, die das Verhalten festlegen. Quelle: Adler & Borys (1996), S. 69–77, DOI: 10.2307/2393986. Annahme: Ob der Spielraum genutzt wird, hängt von der Fähigkeit der Person ab (siehe „Fähigkeit zur Anpassung des Führungsverhaltens“)."
+      }
+    },
+    {
+      "_id": "conn-fuehrungsvorgaben-007",
+      "from": "elem-flexibilitaetInstitutionellerFuehrungsvorgaben",
+      "to": "elem-6709ipyy",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Lassen die Vorgaben Spielraum, darf auch das Team seine Arbeitsabläufe anpassen, ohne gegen Regeln zu verstoßen. Ermöglichende Regeln erlauben es den Ausführenden laut Adler & Borys ausdrücklich, Abläufe zu verändern und zu verbessern. Quelle: Adler & Borys (1996), S. 69–77, DOI: 10.2307/2393986. Annahme: Übertragung von Arbeitsregeln allgemein auf Führungsvorgaben."
       }
     }
   ]
