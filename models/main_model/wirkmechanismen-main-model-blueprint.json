@@ -5167,6 +5167,22 @@
         "measurability": 0.5,
         "influenceability": 0.5
       }
+    },
+    {
+      "_id": "elem-transparenzWorkflowdefinition",
+      "attributes": {
+        "label": "Transparenz der Workflowdefinition",
+        "description": "Wie leicht die betroffenen Teammitglieder die aktuell geltenden Regeln ihres Workflows finden und einsehen können: Arbeitsschritte, Übergangsregeln und Arbeitsvereinbarungen. Dabei muss erkennbar sein, welche Fassung gilt und dass sie verbindlich ist. Ob die Regeln verstanden und eingehalten werden, ist nicht Teil dieses Elements. Quellen: Bolcer & Taylor (1998), Advanced Workflow Management Technologies, Abschn. 3.1.1 „Accessibility“; Kanban Guide für Scrum Teams (2021), S. 5.",
+        "element type": "Einflussfaktoren",
+        "cluster": "Informationsverteilung (Zugänglichkeit)",
+        "tags": [
+          "Technik",
+          "Organisation",
+          "taktisch"
+        ],
+        "measurability": 0.5,
+        "influenceability": 0.5
+      }
     }
   ],
   "connections": [
@@ -14056,6 +14072,61 @@
         "label": "[A]",
         "connection type": "+-",
         "description": "Bei tatsächlicher Nachnutzung kann höhere Nachnutzbarkeit spätere Rückfragen und Abstimmungen des nachnutzenden Teams verringern, wenn relevante Kontextinformationen selbstständig erschlossen werden können. Grundlage: Yoon (2017), Diskussion. Die Übertragung berichteter Datenreuse-Erfahrungen auf Koordinationsaufwand bleibt eine Annahme. Herstellungskosten und zusätzliche Abstimmungen neuer Anwendungen sind getrennt zu erfassen; eine Nettoersparnis wird nicht behauptet."
+      }
+    },
+    {
+      "_id": "conn-workflowtransparenz-001",
+      "from": "elem-kollabArtefaktInfra",
+      "to": "elem-transparenzWorkflowdefinition",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Gibt es ein gemeinsames Werkzeug, in dem die geltenden Workflowregeln abgelegt und für alle freigeschaltet sind, findet man sie leichter. Quelle: Bolcer & Taylor (1998), Abschn. 3.1.1. Annahme: Das Werkzeug allein reicht nicht, die Regeln müssen auch dort gepflegt werden."
+      }
+    },
+    {
+      "_id": "conn-workflowtransparenz-003",
+      "from": "elem-transparenzWorkflowdefinition",
+      "to": "elem-JmXiROgv",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Sind die geltenden Regeln leicht zugänglich und mit den Arbeitsschritten verknüpft, verstehen die Beteiligten den Prozess besser. Quelle: Wang et al. (2017), Abschn. 4–6. Annahme: Die Studie vergleicht verknüpfte und getrennte Darstellungen von Regeln."
+      }
+    },
+    {
+      "_id": "conn-workflowtransparenz-004",
+      "from": "elem-transparenzWorkflowdefinition",
+      "to": "elem-koordin001",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "+-",
+        "description": "Kann jeder die Regeln selbst nachschlagen, sind weniger Rückfragen nötig. Quelle: Dabbish et al. (2014), S. 3. Annahme: Die Regeln bereitzustellen kostet selbst Aufwand. Betrachtet werden nur die eingesparten Rückfragen."
+      }
+    },
+    {
+      "_id": "conn-workflowtransparenz-005",
+      "from": "elem-dCCyLXD0",
+      "to": "elem-transparenzWorkflowdefinition",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Werden die Arbeitsregeln direkt am Board sichtbar gemacht, z. B. als Spaltenregeln oder WIP-Limits, sind sie für alle jederzeit einsehbar. Eine systematische Literaturübersicht zu Kanban nennt bessere Sichtbarkeit von Arbeit und Prozess als einen der wichtigsten berichteten Vorteile. Quelle: Ahmad, Markkula & Oivo (2013), Kanban in software development: A systematic literature review, Proc. 39th Euromicro SEAA, 9–16, DOI: 10.1109/SEAA.2013.28. Annahme: Die Übersicht fasst vor allem Erfahrungsberichte zusammen."
+      }
+    },
+    {
+      "_id": "conn-workflowtransparenz-006",
+      "from": "elem-transparenzWorkflowdefinition",
+      "to": "elem-selbstkoordinationEntwickler",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Kennen alle die geltenden Regeln, kann jeder seine Arbeit selbst darauf abstimmen, ohne ständig nachzufragen. Okhuysen & Bechky beschreiben Regeln und Pläne als Koordinationsmechanismen, die Verantwortlichkeiten klären und Abläufe vorhersehbar machen. Quelle: Okhuysen & Bechky (2009), Coordination in Organizations: An Integrative Perspective, Academy of Management Annals 3(1), 463–502, DOI: 10.5465/19416520903047533. Annahme: Übersichtsarbeit; die Regeln müssen auch tatsächlich gelesen werden."
       }
     }
   ]
