@@ -5167,6 +5167,23 @@
         "measurability": 0.5,
         "influenceability": 0.5
       }
+    },
+    {
+      "_id": "elem-informationsbedarfAufgabenbewaeltigung",
+      "attributes": {
+        "label": "Informationsbedarf zur Aufgabenbewältigung",
+        "description": "Wie viele und welche Informationen ein Team braucht, um eine bestimmte Aufgabe mit den vorgegebenen Zielen und Qualitätsansprüchen zu erledigen. Gemeint ist der fachlich begründete Bedarf, egal ob das Team die Informationen schon hat oder nicht. Was das Team selbst als Bedarf empfindet, ob die Informationen verfügbar sind, wie danach gesucht wird und wie sie verarbeitet werden, wird getrennt betrachtet. Mehr Dokumente oder Fragen bedeuten nicht automatisch einen größeren Bedarf. Grundlage: Byström (1999), S. 24–30, https://urn.fi/urn:isbn:978-952-03-1893-2.",
+        "element type": "Einflussfaktoren",
+        "cluster": "Rahmenbedingungen (Kontext/Moderatoren)",
+        "tags": [
+          "Mensch",
+          "Organisation",
+          "operativ",
+          "taktisch"
+        ],
+        "measurability": 0.5,
+        "influenceability": 0.5
+      }
     }
   ],
   "connections": [
@@ -14056,6 +14073,50 @@
         "label": "[A]",
         "connection type": "+-",
         "description": "Bei tatsächlicher Nachnutzung kann höhere Nachnutzbarkeit spätere Rückfragen und Abstimmungen des nachnutzenden Teams verringern, wenn relevante Kontextinformationen selbstständig erschlossen werden können. Grundlage: Yoon (2017), Diskussion. Die Übertragung berichteter Datenreuse-Erfahrungen auf Koordinationsaufwand bleibt eine Annahme. Herstellungskosten und zusätzliche Abstimmungen neuer Anwendungen sind getrennt zu erfassen; eine Nettoersparnis wird nicht behauptet."
+      }
+    },
+    {
+      "_id": "conn-informationsbedarf-002",
+      "from": "elem-VBKokGEh",
+      "to": "elem-informationsbedarfAufgabenbewaeltigung",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Hat ein System viele technische Abhängigkeiten und Schnittstellen, muss das Team bei einer Aufgabe mehr Zusammenhänge kennen und berücksichtigen. Quelle: Pimmler & Eppinger (1994), Einleitung und Schritt 2. Annahme: Die Studie analysiert Abhängigkeiten, nicht den Informationsbedarf direkt."
+      }
+    },
+    {
+      "_id": "conn-informationsbedarf-008",
+      "from": "elem-informationsbedarfAufgabenbewaeltigung",
+      "to": "elem-gdWissAust01",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Braucht ein Team mehr Wissen, als einzelne Mitglieder haben, fragen sie eher andere und tauschen sich aus, sofern diese erreichbar und bereit sind. Quelle: Byström (1999), S. 94–98 und 109–111. Annahme: Die Studie beobachtet, wie Einzelne Personen als Quelle nutzen. Ist der Bedarf schon gedeckt, entsteht kein zusätzlicher Austausch."
+      }
+    },
+    {
+      "_id": "conn-informationsbedarf-009",
+      "from": "elem-uRg5n0iS",
+      "to": "elem-informationsbedarfAufgabenbewaeltigung",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Je unsicherer eine Aufgabe im Produktentstehungsprozess ist, desto mehr Informationen müssen während der Arbeit beschafft und verarbeitet werden. Das ist die Kernaussage des klassischen Informationsverarbeitungsansatzes der Organisationstheorie. Quelle: Galbraith (1974), Organization Design: An Information Processing View, Interfaces 4(3), 28–36, DOI: 10.1287/inte.4.3.28. Annahme: theoretischer Ansatz."
+      }
+    },
+    {
+      "_id": "conn-informationsbedarf-010",
+      "from": "elem-informationsbedarfAufgabenbewaeltigung",
+      "to": "elem-koordin001",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Muss ein Team viele Informationen aus unterschiedlichen Quellen zusammenführen, braucht es mehr Abstimmung, z. B. mehr Besprechungen, Rückfragen und Absprachen. Tushman & Nadler beschreiben, dass ein höherer Informationsbedarf stärkere Koordinationsmechanismen erfordert. Quellen: Tushman & Nadler (1978), Information Processing as an Integrating Concept in Organizational Design, Academy of Management Review 3(3), 613–624, DOI: 10.2307/257550; Galbraith (1974). Annahme: theoretischer Ansatz."
       }
     }
   ]
