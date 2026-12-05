@@ -5167,6 +5167,23 @@
         "measurability": 0.5,
         "influenceability": 0.5
       }
+    },
+    {
+      "_id": "elem-pruefungWipLimits",
+      "attributes": {
+        "label": "Anwendungsgrad eines rückgekoppelten WIP-Limit-Steuerungsverfahrens",
+        "element type": "Einflussfaktoren",
+        "cluster": "Informationsnutzung (Entscheidung/Handlung)",
+        "tags": [
+          "Mensch",
+          "Organisation",
+          "operativ",
+          "taktisch"
+        ],
+        "measurability": 0.5,
+        "influenceability": 0.5,
+        "description": "Wie konsequent ein Team ein festgelegtes Verfahren anwendet, um seine WIP-Limits (Obergrenzen für gleichzeitig laufende Arbeit) regelmäßig zu überprüfen und anzupassen. Ein vollständiger Durchlauf heißt: Beobachtungen zum Arbeitsfluss auswerten, nach festen Regeln entscheiden, ob das Limit bleibt oder geändert wird, die Änderung tatsächlich umsetzen und danach beobachten, was sie bewirkt. Auch eine begründete Entscheidung, das Limit beizubehalten, zählt als Anwendung. Ob die Limits eingehalten werden und ob sie wirken, wird getrennt betrachtet. Grundlagen: Masin & Prabhu (2009), DOI: 10.1080/07408170802275366; Tomé De Andrade e Silva & Azevedo (2022), DOI: 10.1016/j.cor.2022.105854."
+      }
     }
   ],
   "connections": [
@@ -14056,6 +14073,50 @@
         "label": "[A]",
         "connection type": "+-",
         "description": "Bei tatsächlicher Nachnutzung kann höhere Nachnutzbarkeit spätere Rückfragen und Abstimmungen des nachnutzenden Teams verringern, wenn relevante Kontextinformationen selbstständig erschlossen werden können. Grundlage: Yoon (2017), Diskussion. Die Übertragung berichteter Datenreuse-Erfahrungen auf Koordinationsaufwand bleibt eine Annahme. Herstellungskosten und zusätzliche Abstimmungen neuer Anwendungen sind getrennt zu erfassen; eine Nettoersparnis wird nicht behauptet."
+      }
+    },
+    {
+      "_id": "conn-wiplimitpruefung-001",
+      "from": "elem-dCCyLXD0",
+      "to": "elem-pruefungWipLimits",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Zeigt ein Board den Arbeitsfluss gut, hat das Team die Daten, die es für die Überprüfung der WIP-Limits braucht, sofern es sie auch auswertet. Quelle: Petersen & Wohlin (2011), Abschnitt 5.2, DOI: 10.1002/spe.975. Annahme: Visualisierung ersetzt weder Befugnisse noch Umsetzung."
+      }
+    },
+    {
+      "_id": "conn-wiplimitpruefung-003",
+      "from": "elem-pruefungWipLimits",
+      "to": "elem-s2CSbNkg",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "+-",
+        "description": "Senkt das Verfahren bei zu viel paralleler Arbeit das Limit, werden weniger neue Aufgaben begonnen, und die Menge laufender Arbeit sinkt. Quelle: Tomé De Andrade e Silva & Azevedo (2022), §3.8.1, DOI: 10.1016/j.cor.2022.105854. Annahme: Die Studie untersucht ein automatisches Verfahren. Wird das Limit erhöht oder beibehalten, gilt das nicht."
+      }
+    },
+    {
+      "_id": "conn-wiplimitpruefung-004",
+      "from": "elem-1fahG9AM",
+      "to": "elem-pruefungWipLimits",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Ein Team, das seine Prozesse ohnehin regelmäßig überprüft und verbessert, wendet auch ein Verfahren zur Anpassung der WIP-Limits eher konsequent an. Petersen & Wohlin zeigen, wie Flussmessungen in der Softwareentwicklung genutzt werden, um gezielt Verbesserungen abzuleiten. Quelle: Petersen & Wohlin (2011), Measuring the flow in lean software development, Software: Practice and Experience 41(9), 975–996, DOI: 10.1002/spe.975. Annahme: Fallstudie bei einem Unternehmen."
+      }
+    },
+    {
+      "_id": "conn-wiplimitpruefung-005",
+      "from": "elem-pruefungWipLimits",
+      "to": "elem-X51ThqBL",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Werden WIP-Limits regelmäßig überprüft und an die Lage angepasst, bleiben sie passend und werden eher eingehalten, statt zu veralten und ignoriert zu werden. Quelle: Tomé De Andrade e Silva & Azevedo (2022), Self-adapting WIP parameter setting using deep reinforcement learning, Computers & Operations Research 144, 105854, DOI: 10.1016/j.cor.2022.105854. Annahme: Die Studie betrachtet automatische Anpassung in der Produktion; Übertragung auf menschliche Entscheidungen im Team."
       }
     }
   ]
