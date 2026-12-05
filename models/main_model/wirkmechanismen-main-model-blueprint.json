@@ -5167,6 +5167,21 @@
         "measurability": 0.5,
         "influenceability": 0.5
       }
+    },
+    {
+      "_id": "elem-aktiveFeedbackeinholung",
+      "attributes": {
+        "label": "Häufigkeit aktiv initiierter Feedbackanfragen zur eigenen oder gemeinsamen Arbeit",
+        "element type": "Einflussfaktoren",
+        "cluster": "Informationsinput (Erzeugung)",
+        "tags": [
+          "Mensch",
+          "operativ"
+        ],
+        "measurability": 0.5,
+        "influenceability": 0.5,
+        "description": "Wie oft eine Person von sich aus andere gezielt um eine Einschätzung ihrer eigenen oder der gemeinsamen Arbeit bittet, etwa zu einem Beitrag, einem Vorgehen oder einem Ergebnis. Auch eine Anfrage, auf die keine Antwort kommt, zählt. Reine Sachfragen, Statusmeldungen und formale Freigaben zählen nicht. Ob tatsächlich Feedback kommt, wie gut es ist und ob es genutzt wird, wird getrennt betrachtet. Mehr Anfragen sind nicht automatisch besser. Grundlagen: Ashford & Cummings (1983), DOI: 10.1016/0030-5073(83)90156-3; Crans et al. (2023), DOI: 10.1111/ijtd.12310."
+      }
     }
   ],
   "connections": [
@@ -14056,6 +14071,50 @@
         "label": "[A]",
         "connection type": "+-",
         "description": "Bei tatsächlicher Nachnutzung kann höhere Nachnutzbarkeit spätere Rückfragen und Abstimmungen des nachnutzenden Teams verringern, wenn relevante Kontextinformationen selbstständig erschlossen werden können. Grundlage: Yoon (2017), Diskussion. Die Übertragung berichteter Datenreuse-Erfahrungen auf Koordinationsaufwand bleibt eine Annahme. Herstellungskosten und zusätzliche Abstimmungen neuer Anwendungen sind getrennt zu erfassen; eine Nettoersparnis wird nicht behauptet."
+      }
+    },
+    {
+      "_id": "conn-feedbackeinholung-001",
+      "from": "elem-psychSicherheit",
+      "to": "elem-aktiveFeedbackeinholung",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Wer keine Bloßstellung befürchtet, fragt eher nach einer Einschätzung der eigenen Arbeit. Quelle: Edmondson (1999), S. 351–355 und 371, DOI: 10.2307/2666999. Annahme: Sicherheit allein führt noch nicht zu Anfragen."
+      }
+    },
+    {
+      "_id": "conn-feedbackeinholung-005",
+      "from": "elem-aktiveFeedbackeinholung",
+      "to": "elem-y6GVV12J",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Wer aktiv nach Feedback fragt, bekommt mehr Rückmeldungen, sofern andere antworten können und wollen. Quelle: Ashford & Cummings (1983), DOI: 10.1016/0030-5073(83)90156-3. Annahme: theoretische Ableitung."
+      }
+    },
+    {
+      "_id": "conn-feedbackeinholung-006",
+      "from": "elem-r5uVEKtS",
+      "to": "elem-aktiveFeedbackeinholung",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Wer lernen und sich verbessern will, sucht häufiger aktiv nach Rückmeldung. Eine Metaanalyse über 30 Jahre Forschung zeigt, dass Lernorientierung einer der stärksten Treiber aktiver Feedbacksuche ist. Quelle: Anseel, Beatty, Shen, Lievens & Sackett (2015), How Are We Doing After 30 Years?, Journal of Management 41(1), 318–348, DOI: 10.1177/0149206313484521. Annahme: Die Metaanalyse misst die persönliche Lernorientierung, das Modell-Element beschreibt die Lernunterstützung im Unternehmen."
+      }
+    },
+    {
+      "_id": "conn-feedbackeinholung-007",
+      "from": "elem-aktiveFeedbackeinholung",
+      "to": "elem-U5tPKB1A",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Wer gezielt nach Rückmeldung fragt, erfährt, was er verbessern kann, und lernt dazu. Dieselbe Metaanalyse findet einen positiven, wenn auch eher kleinen Zusammenhang zwischen aktiver Feedbacksuche und Leistung. Quelle: Anseel et al. (2015), Journal of Management 41(1), 318–348, DOI: 10.1177/0149206313484521. Annahme: Die Studien messen Leistung, nicht direkt den Kompetenzzuwachs. Das Feedback muss auch umgesetzt werden."
       }
     }
   ]
