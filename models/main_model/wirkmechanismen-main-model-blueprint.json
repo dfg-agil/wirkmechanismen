@@ -4966,7 +4966,7 @@
           "operativ",
           "taktisch"
         ],
-        "description": "Fähigkeit der Beteiligten, für ihre Zusammenarbeit relevante Methoden anderer Disziplinen hinsichtlich Zweck, Voraussetzungen, Vorgehen und Aussagegrenzen einzuordnen. Dazu gehört, fachlich begründete Rückfragen zu stellen und die Eignung der Methoden für die gemeinsame Aufgabe einzuschätzen. Eine selbstständige Durchführung sämtlicher fachfremder Methoden wird damit nicht vorausgesetzt. Quelle: National Academies (2005), Facilitating Interdisciplinary Research, DOI: 10.17226/11153. Beurteilung durch individuelle aufgabenbezogene Fallaufgaben; Test und Bewertungsanker sind zu pilotieren. Metrikgrundlage: measurability = 0.5 wegen erforderlicher fachlicher Bewertung; influenceability = 0.5 wegen gestaltbaren Lernens bei begrenztem Vorwissen, Lernzeit und verfügbarer Expertise.",
+        "description": "Wie gut die Beteiligten Methoden anderer Disziplinen verstehen und einordnen können, die für die Zusammenarbeit wichtig sind. Sie wissen, wofür eine Methode gedacht ist, was sie voraussetzt, wie sie abläuft und was sie aussagen kann und was nicht. Dazu gehört, gezielt nachzufragen und einzuschätzen, ob eine Methode zur gemeinsamen Aufgabe passt. Die Beteiligten müssen fachfremde Methoden nicht selbst anwenden können. Quelle: National Academies (2005), Facilitating Interdisciplinary Research, DOI: 10.17226/11153.",
         "measurability": 0.5,
         "influenceability": 0.5
       }
@@ -13725,7 +13725,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Methodenbezogene Trainings mit angeleiteter kritischer Analyse und fachlichen Rückmeldungen können die Beurteilungsfähigkeit fördern, wenn Inhalte relevant sind und aktiv bearbeitet werden. Quelle: MacRae et al. (2004), Abstract, DOI: 10.1016/j.surg.2004.02.003. Der Transfer klinischer Studienbeurteilung auf fremddisziplinäre Methoden und auf allgemeine Trainingsqualität bleibt eine Annahme; Teilnahme allein genügt nicht."
+        "description": "Schulungen, in denen Methoden gemeinsam kritisch analysiert und Rückmeldungen gegeben werden, verbessern die Fähigkeit, Methoden zu beurteilen. Quelle: MacRae et al. (2004), Abstract, DOI: 10.1016/j.surg.2004.02.003. Annahme: Die Studie untersucht das Beurteilen klinischer Studien. Teilnahme allein reicht nicht."
       }
     },
     {
@@ -13736,7 +13736,40 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Fachübergreifende Methodenkompetenz kann methodenbezogene Analyse und begründete Rückmeldungen im Review verbessern, wenn sie tatsächlich eingesetzt wird und fachliche Kriterien, Informationen und Zeit verfügbar sind. Quelle: Black et al. (1998), S. 231–233, DOI: 10.1001/jama.280.3.231. Ausbildungszusammenhänge werden auf nachgewiesene Einordnungsfähigkeit und fachübergreifende Reviews übertragen; korrekte Urteile oder Umsetzung sind damit nicht garantiert."
+        "description": "Wer Methoden anderer Fächer versteht, kann im Review gezielter prüfen und begründete Rückmeldungen geben. Quelle: Black et al. (1998), S. 231–233, DOI: 10.1001/jama.280.3.231. Annahme: Übertragung von Gutachten in der Medizin. Gute Urteile sind damit nicht garantiert."
+      }
+    },
+    {
+      "_id": "conn-methodenkompetenz-003",
+      "from": "elem-gdWissAust01",
+      "to": "elem-fachuebergreifendeMethodenkompetenz",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Wer sich regelmäßig mit Fachleuten anderer Disziplinen austauscht, lernt deren Arbeitsweisen kennen. Collins et al. zeigen, dass man allein durch intensive Gespräche ein Fachgebiet so gut verstehen kann, dass man darüber kompetent urteilen kann, ohne selbst darin zu arbeiten („interactional expertise“). Quelle: Collins, Evans & Gorman (2007), Studies in History and Philosophy of Science A 38(4), 657–666, DOI: 10.1016/j.shpsa.2007.09.003. Annahme: konzeptioneller Beitrag; das braucht längeren, intensiven Austausch."
+      }
+    },
+    {
+      "_id": "conn-methodenkompetenz-004",
+      "from": "elem-fachuebergreifendeMethodenkompetenz",
+      "to": "elem-methodischeIntegrationshindernisse",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "+-",
+        "description": "Wer die Methoden der anderen versteht, erkennt früh, wo sie nicht zusammenpassen, und kann Anpassungen vorschlagen. MacLeod zeigt, dass Integrationsprobleme vor allem dort entstehen, wo Beteiligte die fachspezifischen Methoden der anderen nicht durchschauen. Quelle: MacLeod (2018), Synthese 195(2), 697–720, DOI: 10.1007/s11229-016-1236-4. Annahme: philosophische Fallanalyse."
+      }
+    },
+    {
+      "_id": "conn-methodenkompetenz-005",
+      "from": "elem-fachuebergreifendeMethodenkompetenz",
+      "to": "elem-disziplinuebergreifendeWissensintegration",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Um Ergebnisse verschiedener Fächer sinnvoll zu verbinden, muss man verstehen, wie sie zustande gekommen sind. Boix Mansilla & Duraisingh beschreiben fundiertes Verständnis der beteiligten Disziplinen als eine der Voraussetzungen für gelungene interdisziplinäre Arbeit. Quelle: Boix Mansilla & Duraisingh (2007), The Journal of Higher Education 78(2), 215–237, DOI: 10.1353/jhe.2007.0008. Annahme: Die Studie bezieht sich auf studentische Arbeiten; Übertragung auf Projektteams."
       }
     },
     {
