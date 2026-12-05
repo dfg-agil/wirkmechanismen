@@ -5167,6 +5167,23 @@
         "measurability": 0.5,
         "influenceability": 0.5
       }
+    },
+    {
+      "_id": "elem-schwankungenEpistemischerUnsicherheitPEP",
+      "attributes": {
+        "label": "Häufigkeit epistemischer Unsicherheitsschwankungen im PEP",
+        "element type": "Einflussfaktoren",
+        "cluster": "Rahmenbedingungen (Kontext/Moderatoren)",
+        "tags": [
+          "Mensch",
+          "Technik",
+          "Organisation",
+          "taktisch"
+        ],
+        "description": "Wie oft sich im Produktentwicklungsprozess (PEP) die Einschätzung umkehrt, wie unsicher das Wissen zu einer bestimmten Entwicklungsfrage ist. Beispiel: Erst scheint eine technische Frage fast geklärt, dann tauchen neue Befunde auf und sie wirkt wieder offen, danach wieder geklärt. Gezählt wird jeder solche Richtungswechsel, nicht jede kleine Änderung. „Epistemisch“ heißt, dass es um unvollständiges Wissen geht, nicht um echten Zufall. Grundlagen: Cash & Kreye (2018), DOI: 10.1016/j.destud.2017.10.004; Wynn et al. (2011), DOI: 10.1007/s12008-011-0131-y.",
+        "measurability": 0.5,
+        "influenceability": 0.5
+      }
     }
   ],
   "connections": [
@@ -14056,6 +14073,50 @@
         "label": "[A]",
         "connection type": "+-",
         "description": "Bei tatsächlicher Nachnutzung kann höhere Nachnutzbarkeit spätere Rückfragen und Abstimmungen des nachnutzenden Teams verringern, wenn relevante Kontextinformationen selbstständig erschlossen werden können. Grundlage: Yoon (2017), Diskussion. Die Übertragung berichteter Datenreuse-Erfahrungen auf Koordinationsaufwand bleibt eine Annahme. Herstellungskosten und zusätzliche Abstimmungen neuer Anwendungen sind getrennt zu erfassen; eine Nettoersparnis wird nicht behauptet."
+      }
+    },
+    {
+      "_id": "conn-unsicherheitsschwankungen-001",
+      "from": "elem-yvMeM1BT",
+      "to": "elem-schwankungenEpistemischerUnsicherheitPEP",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Ändern sich die Randbedingungen immer wieder, wird bereits gewonnenes Wissen entwertet, und eine fast geklärte Frage wird wieder unsicher. Quelle: Wynn et al. (2011), Abschn. 3.4 und 4.2. Annahme: theoretisches Modell."
+      }
+    },
+    {
+      "_id": "conn-unsicherheitsschwankungen-009",
+      "from": "elem-schwankungenEpistemischerUnsicherheitPEP",
+      "to": "elem-VXY3BWCO",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Muss eine Frage ständig neu bewertet werden, wechseln die Beteiligten häufiger zwischen ihrer eigentlichen Arbeit und Prüfaufgaben. Quellen: Cash & Kreye (2018), Abschn. 3.1; Maier et al. (2014), Abschn. 3.3.2. Annahme: Übertragung aus Aktivitäts- und Änderungsmodellen."
+      }
+    },
+    {
+      "_id": "conn-unsicherheitsschwankungen-010",
+      "from": "elem-reqVolatilitaet",
+      "to": "elem-schwankungenEpistemischerUnsicherheitPEP",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Ändern sich die Anforderungen, stimmen bisherige Erkenntnisse oft nicht mehr, und Fragen, die als geklärt galten, sind wieder offen. Wynn et al. beschreiben, wie neue Informationen und Änderungen im Entwicklungsverlauf den Unsicherheitsstand immer wieder erhöhen. Quelle: Wynn, Grebici & Clarkson (2011), IJIDeM 5(3), 187–202, DOI: 10.1007/s12008-011-0131-y. Annahme: theoretisches Modell. Nicht jede Anforderungsänderung betrifft bereits geklärte Fragen."
+      }
+    },
+    {
+      "_id": "conn-unsicherheitsschwankungen-011",
+      "from": "elem-schwankungenEpistemischerUnsicherheitPEP",
+      "to": "elem-koordin001",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Kippt die Einschätzung immer wieder, müssen sich die Beteiligten jedes Mal neu abstimmen. Galbraith zeigt, dass mehr Unsicherheit mehr Informationsverarbeitung und Abstimmung in der Organisation erfordert. Quelle: Galbraith (1974), Organization Design: An Information Processing View, Interfaces 4(3), 28–36, DOI: 10.1287/inte.4.3.28. Annahme: Galbraith betrachtet die Höhe der Unsicherheit, nicht ihr Schwanken."
       }
     }
   ]
