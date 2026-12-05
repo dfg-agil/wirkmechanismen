@@ -5167,6 +5167,22 @@
         "measurability": 0.5,
         "influenceability": 0.5
       }
+    },
+    {
+      "_id": "elem-handlungsqualitaetTeam",
+      "attributes": {
+        "label": "Handlungsqualität im Team bei vorliegenden Informationen",
+        "element type": "Einflussfaktoren",
+        "cluster": "Informationsnutzung (Entscheidung/Handlung)",
+        "tags": [
+          "Mensch",
+          "Organisation",
+          "operativ"
+        ],
+        "measurability": 0.5,
+        "influenceability": 0.5,
+        "description": "Wie gut ein Team in einer konkreten Aufgabe tatsächlich handelt, gemessen an den Informationen, die zu diesem Zeitpunkt verfügbar waren. Bewertet wird, ob das Vorgehen zur Situation passt, fachgerecht ausgeführt und zeitlich gut abgestimmt ist. Auch nötige Rückfragen, Prüfungen oder Eskalationen gehören dazu. Begründetes Abwarten kann richtig sein, bloße Untätigkeit nicht. Ob das Ergebnis später gut ausfällt, wird getrennt betrachtet: Eine gute Handlung kann auch einmal zu einem schlechten Ergebnis führen. Grundlagen: Lim & Klein (2006), DOI: 10.1002/job.387; Baron & Hershey (1988), DOI: 10.1037/0022-3514.54.4.569."
+      }
     }
   ],
   "connections": [
@@ -14056,6 +14072,50 @@
         "label": "[A]",
         "connection type": "+-",
         "description": "Bei tatsächlicher Nachnutzung kann höhere Nachnutzbarkeit spätere Rückfragen und Abstimmungen des nachnutzenden Teams verringern, wenn relevante Kontextinformationen selbstständig erschlossen werden können. Grundlage: Yoon (2017), Diskussion. Die Übertragung berichteter Datenreuse-Erfahrungen auf Koordinationsaufwand bleibt eine Annahme. Herstellungskosten und zusätzliche Abstimmungen neuer Anwendungen sind getrennt zu erfassen; eine Nettoersparnis wird nicht behauptet."
+      }
+    },
+    {
+      "_id": "conn-handlungsqualitaet-001",
+      "from": "elem-mentalModelle",
+      "to": "elem-handlungsqualitaetTeam",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Haben alle im Team ein zutreffendes, gemeinsames Bild der Aufgabe, handeln sie fachgerechter und besser abgestimmt. Quelle: Lim & Klein (2006), S. 408–412, DOI: 10.1002/job.387. Annahme: Die Studie untersucht militärische Teams. Übereinstimmung allein reicht nicht, das Bild muss auch stimmen."
+      }
+    },
+    {
+      "_id": "conn-handlungsqualitaet-005",
+      "from": "elem-handlungsqualitaetTeam",
+      "to": "elem-lcDSwFU2",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Arbeitet ein Team fachgerecht und gut abgestimmt, entstehen Ergebnisse mit weniger Abweichungen von den Anforderungen. Quelle: Hoegl & Gemuenden (2001), S. 439–447. Annahme: Ein gutes Ergebnis ist trotzdem nicht garantiert."
+      }
+    },
+    {
+      "_id": "conn-handlungsqualitaet-006",
+      "from": "elem-gdWissAust01",
+      "to": "elem-handlungsqualitaetTeam",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Teilen Teammitglieder ihr Wissen, kann das Team bei seinen Handlungen alle relevanten Informationen berücksichtigen. Eine Metaanalyse über 72 Studien zeigt, dass Informationsaustausch im Team die Teamleistung deutlich verbessert, besonders wenn einzigartiges Wissen geteilt wird. Quelle: Mesmer-Magnus & DeChurch (2009), Information sharing and team performance: A meta-analysis, Journal of Applied Psychology 94(2), 535–546, DOI: 10.1037/a0013773. Annahme: Die Metaanalyse misst Teamleistung allgemein, nicht die Handlungsqualität direkt."
+      }
+    },
+    {
+      "_id": "conn-handlungsqualitaet-007",
+      "from": "elem-handlungsqualitaetTeam",
+      "to": "elem-AEqctl8J",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Teams, die gut abgestimmt und fachgerecht handeln, erbringen insgesamt bessere Leistungen. Eine Metaanalyse zeigt, dass Teamwork-Prozesse wie Koordination und gegenseitige Unterstützung deutlich mit der Teamleistung zusammenhängen. Quelle: LePine, Piccolo, Jackson, Mathieu & Saul (2008), A meta-analysis of teamwork processes, Personnel Psychology 61(2), 273–307, DOI: 10.1111/j.1744-6570.2008.00114.x. Annahme: Die Metaanalyse misst Teamprozesse, nicht die Handlungsqualität bei gegebener Informationslage."
       }
     }
   ]
