@@ -5167,6 +5167,24 @@
         "measurability": 0.5,
         "influenceability": 0.5
       }
+    },
+    {
+      "_id": "elem-ressourcenEntscheidungsvorbereitung",
+      "attributes": {
+        "label": "Verfügbarkeit von Ressourcen zur Entscheidungsvorbereitung",
+        "description": "Ob die Personen, die eine Projektentscheidung vorbereiten, rechtzeitig auf die nötigen Fachleute und technischen Hilfsmittel zugreifen können. Die Fachleute müssen tatsächlich Zeit haben, und die Nutzung muss organisatorisch erlaubt sein. Dass es die Ressourcen gibt oder dass sie zugesagt sind, reicht nicht. Informationen und Daten selbst gehören nicht zu diesem Element. Grundlagen: Clark & Urwin (2008), DOI: 10.2139/ssrn.1133015; Todd & Benbasat (2000), DOI: 10.1002/(SICI)1099-0771(200001/03)13:1<91::AID-BDM345>3.0.CO;2-A.",
+        "element type": "Einflussfaktoren",
+        "cluster": "Rahmenbedingungen (Kontext/Moderatoren)",
+        "tags": [
+          "Mensch",
+          "Technik",
+          "Organisation",
+          "taktisch",
+          "operativ"
+        ],
+        "measurability": 0.5,
+        "influenceability": 0.5
+      }
     }
   ],
   "connections": [
@@ -14056,6 +14074,50 @@
         "label": "[A]",
         "connection type": "+-",
         "description": "Bei tatsächlicher Nachnutzung kann höhere Nachnutzbarkeit spätere Rückfragen und Abstimmungen des nachnutzenden Teams verringern, wenn relevante Kontextinformationen selbstständig erschlossen werden können. Grundlage: Yoon (2017), Diskussion. Die Übertragung berichteter Datenreuse-Erfahrungen auf Koordinationsaufwand bleibt eine Annahme. Herstellungskosten und zusätzliche Abstimmungen neuer Anwendungen sind getrennt zu erfassen; eine Nettoersparnis wird nicht behauptet."
+      }
+    },
+    {
+      "_id": "conn-entscheidungsressourcen-001",
+      "from": "elem-Cp80iMCp",
+      "to": "elem-ressourcenEntscheidungsvorbereitung",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Eine unterstützende Führung kann Fachleute von anderen Aufgaben entlasten, damit sie Zeit für die Vorbereitung einer Entscheidung haben. Quelle: Clark & Urwin (2008), S. 18–20 (Manuskript). Annahme: Übertragung aus der Führung von Pensionsfonds. Zusagen allein reichen nicht."
+      }
+    },
+    {
+      "_id": "conn-entscheidungsressourcen-002",
+      "from": "elem-Q3uEEe5Q",
+      "to": "elem-ressourcenEntscheidungsvorbereitung",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Lassen sich Werkzeuge und Zugänge schnell bereitstellen, stehen sie rechtzeitig für die Entscheidungsvorbereitung zur Verfügung. Quellen: Sirmon et al. (2011), S. 1391–1393; Chen et al. (2018), Abstract. Annahme: Übertragung aus Ressourcenmanagement und Bauprojekten."
+      }
+    },
+    {
+      "_id": "conn-entscheidungsressourcen-003",
+      "from": "elem-ressourcenEntscheidungsvorbereitung",
+      "to": "elem-NmSn5Afu",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Stehen Fachleute für Rat zur Verfügung und wird ihr Rat auch eingeholt und berücksichtigt, werden Entscheidungen besser. Quelle: Yaniv (2004), S. 7, 10–12 und 15 (Autorenfassung 2005). Annahme: Die Studie untersucht Schätzaufgaben im Labor."
+      }
+    },
+    {
+      "_id": "conn-entscheidungsressourcen-004",
+      "from": "elem-1Y4HaQAF",
+      "to": "elem-ressourcenEntscheidungsvorbereitung",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "+-",
+        "description": "Sind die benötigten Fachleute oder Werkzeuge bereits voll ausgelastet, bleibt keine Kapazität, um kurzfristig eine Entscheidung vorzubereiten. Hopp & Spearman zeigen, dass bei hoher Auslastung zusätzliche Anfragen lange warten müssen. Quelle: Hopp & Spearman (2004), Manufacturing & Service Operations Management 6(2), 133–148, DOI: 10.1287/msom.1030.0028. Annahme: Übertragung aus der Fertigung. Prioritäten können das ausgleichen."
       }
     }
   ]
