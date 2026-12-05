@@ -5172,7 +5172,7 @@
       "_id": "elem-ressourcenEntscheidungsvorbereitung",
       "attributes": {
         "label": "Verfügbarkeit von Ressourcen zur Entscheidungsvorbereitung",
-        "description": "Ausmaß, in dem den benannten Beteiligten einer festgelegten Projektentscheidung die vorab als erforderlich bestimmten Fachpersonen mit nutzbarer Arbeitszeit und die benötigten technischen Arbeitsmittel im maßgeblichen Vorbereitungs- und Abwägungsfenster praktisch zugänglich und organisatorisch zur Nutzung freigegeben sind. Bloße Existenz, Beschaffbarkeit oder Zusagen genügen nicht. Tatsächliche Nutzung und Ressourcen für die spätere Umsetzung werden getrennt betrachtet. Informationen und Datenbestände sind nicht Bestandteil dieses Faktors.\n\nGrundlagen: Clark und Urwin (2008), DOI: 10.2139/ssrn.1133015; Todd und Benbasat (2000), DOI: 10.1002/(SICI)1099-0771(200001/03)13:1<91::AID-BDM345>3.0.CO;2-A. Eigener Messvorschlag: aufgabenbezogenes Ressourcenprofil mit getrennten Verfügbarkeits- und Klärungsstatus; keine Gesamtnote. Messbarkeit 0.5: Anforderungsbestimmung, fachliche Eignung und zeitliche Zugänglichkeit benötigen noch zu prüfende Kriterien. Beeinflussbarkeit 0.5: Projektleitung und zuständige Ressourcenverantwortliche können innerhalb ihres Mandats Zugänge und Zeitfenster teilweise sichern; externe Verpflichtungen und Freigaben begrenzen dies. Verfahren und Bewertungsanker sind zu pilotieren.",
+        "description": "Ob die Personen, die eine Projektentscheidung vorbereiten, rechtzeitig auf die nötigen Fachleute und technischen Hilfsmittel zugreifen können. Die Fachleute müssen tatsächlich Zeit haben, und die Nutzung muss organisatorisch erlaubt sein. Dass es die Ressourcen gibt oder dass sie zugesagt sind, reicht nicht. Informationen und Daten selbst gehören nicht zu diesem Element. Grundlagen: Clark & Urwin (2008), DOI: 10.2139/ssrn.1133015; Todd & Benbasat (2000), DOI: 10.1002/(SICI)1099-0771(200001/03)13:1<91::AID-BDM345>3.0.CO;2-A.",
         "element type": "Einflussfaktoren",
         "cluster": "Rahmenbedingungen (Kontext/Moderatoren)",
         "tags": [
@@ -14084,7 +14084,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Bedarfsbezogene, unterstützende Führung kann nutzbare Zeit und Fachkapazität für eine benannte Entscheidung bereitstellen, wenn zuständige Personen innerhalb ihres Mandats Prioritäten ändern und konkurrierende Verpflichtungen tatsächlich entlasten. Quelle: Clark und Urwin (2008), Manuskript S. 18–20. Die Übertragung von Pensionsfondsführung auf den gespeicherten Führungsfaktor und Projektentscheidungen bleibt Annahme; bloße Zusagen genügen nicht."
+        "description": "Eine unterstützende Führung kann Fachleute von anderen Aufgaben entlasten, damit sie Zeit für die Vorbereitung einer Entscheidung haben. Quelle: Clark & Urwin (2008), S. 18–20 (Manuskript). Annahme: Übertragung aus der Führung von Pensionsfonds. Zusagen allein reichen nicht."
       }
     },
     {
@@ -14095,7 +14095,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Kurze Bereitstellungszeiten können technische Vorbereitungslücken rechtzeitig schließen, wenn Beschaffung, Einrichtung und Zugangsfreigabe auf das Entscheidungsfenster abgestimmt und tatsächlich ausgeführt werden. Grundlagen: Sirmon et al. (2011), S. 1391–1393; Chen et al. (2018), Abstract. Die Übertragung von Ressourcenorchestrierung und Bauprojektplanung auf entscheidungsbezogenen Werkzeugzugang bleibt Annahme; bloße Beschaffbarkeit genügt nicht."
+        "description": "Lassen sich Werkzeuge und Zugänge schnell bereitstellen, stehen sie rechtzeitig für die Entscheidungsvorbereitung zur Verfügung. Quellen: Sirmon et al. (2011), S. 1391–1393; Chen et al. (2018), Abstract. Annahme: Übertragung aus Ressourcenmanagement und Bauprojekten."
       }
     },
     {
@@ -14106,7 +14106,18 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Verfügbare Fachkapazität kann informationsabhängige Projektentscheidungen verbessern, wenn geeignete Beratung tatsächlich eingeholt und sachgerecht berücksichtigt wird. Grundlage: Yaniv (2004), Autorenfassung 2005, S. 7, 10–12, 15. Die Übertragungen von bereitgestellten Schätzungen auf Fachpersonenverfügbarkeit und von Schätzgenauigkeit auf Projektentscheidungen bleiben Annahmen. Entscheidungsqualität wird unabhängig anhand vorab bestimmter Ziel- und Kostenkriterien beim damaligen Informationsstand beurteilt."
+        "description": "Stehen Fachleute für Rat zur Verfügung und wird ihr Rat auch eingeholt und berücksichtigt, werden Entscheidungen besser. Quelle: Yaniv (2004), S. 7, 10–12 und 15 (Autorenfassung 2005). Annahme: Die Studie untersucht Schätzaufgaben im Labor."
+      }
+    },
+    {
+      "_id": "conn-entscheidungsressourcen-004",
+      "from": "elem-1Y4HaQAF",
+      "to": "elem-ressourcenEntscheidungsvorbereitung",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "+-",
+        "description": "Sind die benötigten Fachleute oder Werkzeuge bereits voll ausgelastet, bleibt keine Kapazität, um kurzfristig eine Entscheidung vorzubereiten. Hopp & Spearman zeigen, dass bei hoher Auslastung zusätzliche Anfragen lange warten müssen. Quelle: Hopp & Spearman (2004), Manufacturing & Service Operations Management 6(2), 133–148, DOI: 10.1287/msom.1030.0028. Annahme: Übertragung aus der Fertigung. Prioritäten können das ausgleichen."
       }
     }
   ]
