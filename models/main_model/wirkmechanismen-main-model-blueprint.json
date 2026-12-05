@@ -4982,7 +4982,7 @@
           "Organisation",
           "operativ"
         ],
-        "description": "Methodische und organisatorische Beschaffenheit von Workshops zur gemeinsamen Bearbeitung disziplinärer Beiträge. Bewertet werden die Aufgabenpassung des Vorgehens, die fachlich angemessene Beteiligung, die explizite Bearbeitung fachlicher Schnittstellen und die Nachvollziehbarkeit dokumentierter Zwischenschritte. Der tatsächlich erreichte Integrationsgrad wird gesondert erfasst. Quelle: Lang et al. (2012), Transdisciplinary research in sustainability science: practice, principles, and challenges, DOI: 10.1007/s11625-011-0149-x. Beurteilung durch Beobachtung und Dokumentenprüfung als getrenntes Qualitätsprofil; Bewertungsanker sind zu pilotieren. Metrikgrundlage: measurability = 0.5 wegen fachlicher Bewertung; influenceability = 0.5 wegen gestaltbarer Durchführung bei begrenzter Kontrolle über Expertise, Beteiligung und Ressourcen.",
+        "description": "Wie gut Workshops gestaltet und durchgeführt werden, in denen Beteiligte verschiedener Disziplinen ihre Beiträge gemeinsam bearbeiten. Ein guter Synthese-Workshop passt im Vorgehen zur Aufgabe, bindet die fachlich richtigen Personen ein, behandelt die Schnittstellen zwischen den Fächern ausdrücklich und dokumentiert Zwischenergebnisse nachvollziehbar. Wie weit die Integration tatsächlich gelingt, ist ein eigenes Element. Quelle: Lang et al. (2012), Sustainability Science 7(S1), 25–43, DOI: 10.1007/s11625-011-0149-x.",
         "measurability": 0.5,
         "influenceability": 0.5
       }
@@ -13747,7 +13747,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Psychologische Sicherheit kann die Qualität der Workshopdurchführung unterstützen, indem Beteiligte fachliche Grenzen, Rückfragen und Widersprüche ohne befürchtete Sanktionen einbringen. Voraussetzung sind passende Expertise und nutzbare Beteiligungsmöglichkeiten. Quelle: Edmondson (1999), S. 353–355, 366–367, DOI: 10.2307/2666999. Die Übertragung von Teamlernverhalten auf Synthese-Workshopqualität bleibt eine Annahme; Aufgabenpassung und Dokumentation sind damit nicht gesichert."
+        "description": "Fühlen sich die Beteiligten sicher, sprechen sie im Workshop eher fachliche Grenzen, Rückfragen und Widersprüche an. Das macht die gemeinsame Arbeit gründlicher. Quelle: Edmondson (1999), S. 353–355 und 366–367, DOI: 10.2307/2666999. Annahme: Übertragung von Teamlernen auf Workshops. Passendes Vorgehen und Dokumentation sind damit nicht gesichert."
       }
     },
     {
@@ -13758,7 +13758,29 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Aufgabenpassende Moderation und die gezielte Bearbeitung fachlicher Schnittstellen können den Austausch disziplinären Wissens fördern, wenn Beteiligte ihre Beiträge erläutern und aufeinander beziehen. Quelle: Zimmermann und Curran (2023), S. 353–357, DOI: 10.1002/sdr.1743. Die qualitative Einzelfallanalyse belegt keinen allgemeinen Qualitätsgradienten; die Übertragung auf Synthese-Workshops bleibt eine Annahme. Bloße Anwesenheit genügt nicht."
+        "description": "Gut moderierte Workshops, die gezielt an den Schnittstellen der Fächer arbeiten, bringen die Beteiligten dazu, ihr Wissen zu erklären und aufeinander zu beziehen. Quelle: Zimmermann & Curran (2023), S. 353–357, DOI: 10.1002/sdr.1743. Annahme: qualitative Einzelfallstudie. Bloße Anwesenheit reicht nicht."
+      }
+    },
+    {
+      "_id": "conn-syntheseworkshops-003",
+      "from": "elem-verfuegbarkeitFachuebergreifenderVermittlungsrollen",
+      "to": "elem-qualitaetDisziplinuebergreifenderSyntheseWorkshops",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Synthese-Workshops brauchen Personen, die zwischen den Fächern vermitteln und die Diskussion an den Schnittstellen moderieren können. Lang et al. nennen eine geeignete Moderation und Vermittlung als Gestaltungsprinzip transdisziplinärer Zusammenarbeit. Quelle: Lang et al. (2012), Sustainability Science 7(S1), 25–43, DOI: 10.1007/s11625-011-0149-x. Annahme: konzeptioneller Rahmen; Übertragung auf Workshops in Entwicklungsprojekten."
+      }
+    },
+    {
+      "_id": "conn-syntheseworkshops-004",
+      "from": "elem-qualitaetDisziplinuebergreifenderSyntheseWorkshops",
+      "to": "elem-mentalModelle",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Wird in Workshops gemeinsam ein Modell des Problems erarbeitet, gleichen sich die Vorstellungen der Beteiligten an. Eine Übersichtsarbeit zu solchen moderierten Modellierungsworkshops („Group Model Building“) findet in vielen Studien ein gemeinsameres Problemverständnis und mehr Übereinstimmung danach. Quelle: Rouwette, Vennix & van Mullekom (2002), System Dynamics Review 18(1), 5–45, DOI: 10.1002/sdr.229. Annahme: Die Studien messen oft mit Selbstauskünften; Übertragung auf allgemeine Synthese-Workshops."
       }
     },
     {
