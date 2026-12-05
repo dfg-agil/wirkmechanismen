@@ -5167,6 +5167,22 @@
         "measurability": 0.5,
         "influenceability": 0.5
       }
+    },
+    {
+      "_id": "elem-sichtbarkeitLieferzyklen",
+      "attributes": {
+        "label": "Sichtbarkeit der Lieferzyklen von (Teil)Ergebnissen",
+        "element type": "Einflussfaktoren",
+        "cluster": "Informationsverteilung (Zugänglichkeit)",
+        "tags": [
+          "Organisation",
+          "operativ",
+          "taktisch"
+        ],
+        "description": "Wie gut die Beteiligten sehen können, wann welche Ergebnisse oder Teilergebnisse an wen geliefert werden sollen und wann das tatsächlich geschehen ist. Geplante, voraussichtliche und tatsächliche Lieferungen sowie Änderungen am Plan müssen klar unterscheidbar sein. Liefern heißt, dass die Empfänger das Ergebnis wirklich nutzen können. Intern fertig, geprüft oder freigegeben zu sein reicht nicht. Wie oft und wie pünktlich geliefert wird, wird getrennt betrachtet. Grundlagen: Scarbrough, Panourgias & Nandhakumar (2015), DOI: 10.1177/0170840614557213; Bolcer & Taylor (1998), Advanced Workflow Management Technologies, Abschn. 3.1.1.",
+        "measurability": 0.5,
+        "influenceability": 0.5
+      }
     }
   ],
   "connections": [
@@ -14056,6 +14072,50 @@
         "label": "[A]",
         "connection type": "+-",
         "description": "Bei tatsächlicher Nachnutzung kann höhere Nachnutzbarkeit spätere Rückfragen und Abstimmungen des nachnutzenden Teams verringern, wenn relevante Kontextinformationen selbstständig erschlossen werden können. Grundlage: Yoon (2017), Diskussion. Die Übertragung berichteter Datenreuse-Erfahrungen auf Koordinationsaufwand bleibt eine Annahme. Herstellungskosten und zusätzliche Abstimmungen neuer Anwendungen sind getrennt zu erfassen; eine Nettoersparnis wird nicht behauptet."
+      }
+    },
+    {
+      "_id": "conn-lieferzyklensichtbarkeit-001",
+      "from": "elem-kollabArtefaktInfra",
+      "to": "elem-sichtbarkeitLieferzyklen",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Ein gemeinsames Werkzeug, in dem Liefertermine und tatsächliche Lieferungen gepflegt werden, macht die Lieferzyklen für alle sichtbar. Quelle: Bolcer & Taylor (1998), Abschn. 3.1.1. Annahme: Das Werkzeug allein reicht nicht, die Angaben müssen gepflegt werden."
+      }
+    },
+    {
+      "_id": "conn-lieferzyklensichtbarkeit-002",
+      "from": "elem-sichtbarkeitLieferzyklen",
+      "to": "elem-gemeinsamVerstaendnis",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Sehen alle, was wann geliefert werden soll und wurde, entsteht ein gemeinsames Bild vom zeitlichen Ablauf, sofern abweichende Erwartungen auch geklärt werden. Quellen: Okhuysen & Bechky (2009), S. 488–489; Scarbrough et al. (2015), Tabelle 2. Annahme: Zugang allein bedeutet noch kein Verständnis."
+      }
+    },
+    {
+      "_id": "conn-lieferzyklensichtbarkeit-003",
+      "from": "elem-dCCyLXD0",
+      "to": "elem-sichtbarkeitLieferzyklen",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Ein Board, das den Arbeitsfluss bis zur Auslieferung zeigt, macht auch sichtbar, was wann geliefert wurde. Eine Literaturübersicht zu Kanban nennt die bessere Sichtbarkeit von Arbeit und Fortschritt als einen der wichtigsten berichteten Vorteile. Quelle: Ahmad, Markkula & Oivo (2013), Proc. 39th Euromicro SEAA, 9–16, DOI: 10.1109/SEAA.2013.28. Annahme: Gilt nur, wenn das Board die Lieferung an Empfänger abbildet und nicht nur interne Fertigstellung."
+      }
+    },
+    {
+      "_id": "conn-lieferzyklensichtbarkeit-004",
+      "from": "elem-sichtbarkeitLieferzyklen",
+      "to": "elem-selbstkoordinationEntwickler",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Wissen alle, wann was geliefert werden soll, kann jede Person ihre eigene Arbeit selbst danach ausrichten. Okhuysen & Bechky beschreiben Zeitpläne und Meilensteine als Koordinationsmechanismen, die Abläufe vorhersehbar machen und gegenseitige Abstimmung erleichtern. Quelle: Okhuysen & Bechky (2009), Academy of Management Annals 3(1), 463–502, DOI: 10.5465/19416520903047533. Annahme: Übersichtsarbeit; Sichtbarkeit allein garantiert keine Abstimmung."
       }
     }
   ]
