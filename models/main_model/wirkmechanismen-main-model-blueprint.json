@@ -5167,6 +5167,22 @@
         "measurability": 0.5,
         "influenceability": 0.5
       }
+    },
+    {
+      "_id": "elem-kompetenzpassungAufgabenverteilung",
+      "attributes": {
+        "label": "Anteil kompetenzpassend zugeordneter Aufgabenbeiträge",
+        "element type": "Einflussfaktoren",
+        "cluster": "Informationsnutzung (Entscheidung/Handlung)",
+        "tags": [
+          "Mensch",
+          "Organisation",
+          "operativ"
+        ],
+        "description": "Bei welchem Anteil der fachlichen Aufgaben die zugeordneten Teammitglieder die nötigen Kompetenzen tatsächlich mitbringen. Arbeiten mehrere Personen gemeinsam an einer Aufgabe, zählt, ob sie sich zusammen ergänzen. Nicht jede Person muss alles können. Betrachtet wird die tatsächliche Zuordnung, nicht ob man die Kompetenzen der anderen kennt, wie das Team zusammengesetzt ist oder wie stark es ausgelastet ist. Grundlagen: Brandon & Hollingshead (2004), DOI: 10.1287/orsc.1040.0069; Littlepage et al. (2008), DOI: 10.1037/1089-2699.12.3.223.",
+        "measurability": 0.5,
+        "influenceability": 0.5
+      }
     }
   ],
   "connections": [
@@ -14056,6 +14072,39 @@
         "label": "[A]",
         "connection type": "+-",
         "description": "Bei tatsächlicher Nachnutzung kann höhere Nachnutzbarkeit spätere Rückfragen und Abstimmungen des nachnutzenden Teams verringern, wenn relevante Kontextinformationen selbstständig erschlossen werden können. Grundlage: Yoon (2017), Diskussion. Die Übertragung berichteter Datenreuse-Erfahrungen auf Koordinationsaufwand bleibt eine Annahme. Herstellungskosten und zusätzliche Abstimmungen neuer Anwendungen sind getrennt zu erfassen; eine Nettoersparnis wird nicht behauptet."
+      }
+    },
+    {
+      "_id": "conn-aufgabenkompetenzpassung-001",
+      "from": "elem-transpFahig01",
+      "to": "elem-kompetenzpassungAufgabenverteilung",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Weiß das Team, wer was kann, und nutzt dieses Wissen bei der Verteilung, werden Aufgaben passender zugeordnet. Quellen: Brandon & Hollingshead (2004), Abstract; van der Kleij & Hoeppermans (2011), Ergebnisse. Annahme: Das Wissen allein ändert nichts, es muss auch Auswahlmöglichkeiten geben."
+      }
+    },
+    {
+      "_id": "conn-aufgabenkompetenzpassung-005",
+      "from": "elem-kompetenzpassungAufgabenverteilung",
+      "to": "elem-effektivitaetKollaboration",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Bearbeiten die Personen mit den passenden Kompetenzen die Aufgaben, wird die gemeinsame Arbeit wirksamer. Quellen: Littlepage et al. (2008), S. 9–10 (Autorenfassung); Faraj & Sproull (2000), Abstract. Annahme: Die Personen brauchen auch genug Zeit, und ihre Beiträge müssen zusammengeführt werden."
+      }
+    },
+    {
+      "_id": "conn-aufgabenkompetenzpassung-006",
+      "from": "elem-komplementaritaetDisziplinaererExpertise",
+      "to": "elem-kompetenzpassungAufgabenverteilung",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Ergänzen sich die Fachkompetenzen im Team, gibt es für mehr Aufgaben jemanden mit passendem Wissen, und Aufgaben lassen sich passender verteilen. Lewis beschreibt die Spezialisierung der Mitglieder auf unterschiedliches Wissen als einen Kernbestandteil eines funktionierenden „transaktiven Gedächtnisses“ im Team, also des gemeinsamen Wissens darüber, wer was weiß. Quelle: Lewis (2003), Measuring transactive memory systems in the field, Journal of Applied Psychology 88(4), 587–604, DOI: 10.1037/0021-9010.88.4.587. Annahme: Ergänzende Kompetenz im Team führt nur zu passender Zuordnung, wenn sie auch bekannt ist und genutzt wird."
       }
     }
   ]
