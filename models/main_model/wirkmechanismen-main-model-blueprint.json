@@ -147,18 +147,16 @@
     {
       "_id": "elem-1Y4HaQAF",
       "attributes": {
-        "label": "Ressourcenauslastung",
-        "description": "= Ressourcenallokation",
+        "label": "Zeitbezogener Gesamtauslastungsgrad einer projektbenötigten Ressource",
+        "description": "Welcher Anteil der verfügbaren Zeit einer bestimmten Person oder eines technischen Mittels in einem Zeitraum tatsächlich belegt ist. Mitgezählt wird alle Arbeit, auch die für andere Projekte. Der Anteil des betrachteten Projekts wird gesondert ausgewiesen. Eine Reservierung allein zählt nicht als Belegung. Eine höhere Auslastung ist kein Ziel an sich. Grundlagen: Hopp & Spearman (2004), DOI: 10.1287/msom.1030.0028; Jodlbauer (2005), DOI: 10.1080/00207540500137555.",
         "tags": [
           "Mensch",
           "Technik",
-         "operativ",
           "taktisch",
-          "strategisch",
-          "normativ"
+          "operativ"
         ],
         "element type": "Einflussfaktoren",
-        "cluster":"Informationsinput (Erzeugung)",
+        "cluster":"Informationsnutzung (Entscheidung/Handlung)",
         "closeness": 0.18205158730158721,
         "metrics::last": 0.6330977784961899,
         "degree": 3,
@@ -172,7 +170,7 @@
         "micmac influence": 0.7935827478813964,
         "micmac exposure": 0.6330977784961899,
         "measurability": 1,
-        "influenceability": 1
+        "influenceability": 0.5
       }
     },
     {
@@ -14056,6 +14054,39 @@
         "label": "[A]",
         "connection type": "+-",
         "description": "Bei tatsächlicher Nachnutzung kann höhere Nachnutzbarkeit spätere Rückfragen und Abstimmungen des nachnutzenden Teams verringern, wenn relevante Kontextinformationen selbstständig erschlossen werden können. Grundlage: Yoon (2017), Diskussion. Die Übertragung berichteter Datenreuse-Erfahrungen auf Koordinationsaufwand bleibt eine Annahme. Herstellungskosten und zusätzliche Abstimmungen neuer Anwendungen sind getrennt zu erfassen; eine Nettoersparnis wird nicht behauptet."
+      }
+    },
+    {
+      "_id": "conn-ressourcenauslastung-001",
+      "from": "elem-s2CSbNkg",
+      "to": "elem-1Y4HaQAF",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Wird mehr Arbeit gleichzeitig begonnen, ist eine Ressource stärker belegt, sofern sie vorher mangels Arbeit Leerlauf hatte. Quelle: Hopp & Spearman (2004), S. 136. Annahme: Übertragung aus der Fertigung. Wartende oder blockierte Aufgaben erhöhen die Auslastung nicht."
+      }
+    },
+    {
+      "_id": "conn-ressourcenauslastung-002",
+      "from": "elem-1Y4HaQAF",
+      "to": "elem-kQpp3aDS",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Je näher eine gemeinsam genutzte Ressource an ihrer Kapazitätsgrenze arbeitet, desto länger werden die Warteschlangen, und Aufgaben brauchen länger, bis sie fertig sind. Quelle: Boon et al. (2023), Abschnitte 1.2 und 6.2. Annahme: Übertragung aus der Warteschlangentheorie auf Projektarbeit."
+      }
+    },
+    {
+      "_id": "conn-ressourcenauslastung-003",
+      "from": "elem-1Y4HaQAF",
+      "to": "elem-GzVWvit5",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "+-",
+        "description": "Wer fast vollständig ausgelastet ist, hat kaum Zeit für Rückfragen, spontane Abstimmungen oder dringende Zusatzaufgaben. Nach der Warteschlangentheorie steigen Wartezeiten bei hoher Auslastung überproportional an. Quelle: Hopp & Spearman (2004), To Pull or Not to Pull: What Is the Question?, Manufacturing & Service Operations Management 6(2), 133–148, DOI: 10.1287/msom.1030.0028. Annahme: Übertragung von Maschinen auf Personen. Gilt nur für personelle Ressourcen."
       }
     }
   ]
