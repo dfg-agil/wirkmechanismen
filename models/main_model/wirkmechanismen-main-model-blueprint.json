@@ -5179,7 +5179,7 @@
           "Organisation",
           "operativ"
         ],
-        "description": "Anteil einer vorab festgelegten Menge fachlicher Aufgabenbeiträge, bei denen die tatsächlich zugeordneten Teammitglieder die vorab bestimmten Kompetenzanforderungen nachweislich abdecken. Bei gemeinsamer Bearbeitung wird die aufgabenbezogene Ergänzung der zugeordneten Kompetenzprofile berücksichtigt; nicht jedes Mitglied muss sämtliche Anforderungen erfüllen. Bewertet wird die tatsächliche Zuordnung, nicht die Kenntnis der Kompetenzen, die Teambesetzung, die Belastung, die Beteiligungsgerechtigkeit oder die Klarheit der Zuständigkeiten. Grundlagen: Brandon und Hollingshead (2004), DOI: 10.1287/orsc.1040.0069; Littlepage et al. (2008), DOI: 10.1037/1089-2699.12.3.223. Eigener kohortenbezogener Messvorschlag; fehlende Nachweise und unzugeordnete Beiträge werden gesondert ausgewiesen. Messbarkeit 0.5: Kompetenzkriterien, Prüfdeckung und Vergleichbarkeit sind zu pilotieren. Beeinflussbarkeit 0.5: Team und zuständige Zuordnungsberechtigte können Zuordnungen teilweise verändern; Kompetenzangebot, Kapazitäten und Mandate begrenzen dies.",
+        "description": "Bei welchem Anteil der fachlichen Aufgaben die zugeordneten Teammitglieder die nötigen Kompetenzen tatsächlich mitbringen. Arbeiten mehrere Personen gemeinsam an einer Aufgabe, zählt, ob sie sich zusammen ergänzen. Nicht jede Person muss alles können. Betrachtet wird die tatsächliche Zuordnung, nicht ob man die Kompetenzen der anderen kennt, wie das Team zusammengesetzt ist oder wie stark es ausgelastet ist. Grundlagen: Brandon & Hollingshead (2004), DOI: 10.1287/orsc.1040.0069; Littlepage et al. (2008), DOI: 10.1037/1089-2699.12.3.223.",
         "measurability": 0.5,
         "influenceability": 0.5
       }
@@ -14082,7 +14082,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Transparentes, zutreffendes Wissen über individuelle Kompetenzen kann kompetenzpassende Zuordnungen fördern, wenn zuständige Beteiligte es bei tatsächlichen Übernahmen oder Umverteilungen nutzen. Grundlage: Brandon und Hollingshead (2004), Abstract; van der Kleij und Hoeppermans (2011), Ergebnisse. Die Übertragung auf reale Aufgabenverteilung bleibt eine Annahme; Auswahlmöglichkeiten sind erforderlich. Bloße bessere Kenntnis verändert die Passung nicht."
+        "description": "Weiß das Team, wer was kann, und nutzt dieses Wissen bei der Verteilung, werden Aufgaben passender zugeordnet. Quellen: Brandon & Hollingshead (2004), Abstract; van der Kleij & Hoeppermans (2011), Ergebnisse. Annahme: Das Wissen allein ändert nichts, es muss auch Auswahlmöglichkeiten geben."
       }
     },
     {
@@ -14093,7 +14093,18 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Ein höherer Anteil kompetenzpassender Zuordnungen kann die Ergebniswirksamkeit gemeinsamer Arbeit erhöhen, wenn dadurch relevante Kompetenzlücken in der Bearbeitung geschlossen, Beiträge tatsächlich erbracht und integriert werden. Grundlage: Littlepage et al. (2008), Autorenfahne S. 9–10; Faraj und Sproull (2000), Abstract. Übertragung auf interdisziplinäre Entwicklungsaufgaben; ausreichende Kapazität und vergleichbarer Arbeitsumfang sind erforderlich."
+        "description": "Bearbeiten die Personen mit den passenden Kompetenzen die Aufgaben, wird die gemeinsame Arbeit wirksamer. Quellen: Littlepage et al. (2008), S. 9–10 (Autorenfassung); Faraj & Sproull (2000), Abstract. Annahme: Die Personen brauchen auch genug Zeit, und ihre Beiträge müssen zusammengeführt werden."
+      }
+    },
+    {
+      "_id": "conn-aufgabenkompetenzpassung-006",
+      "from": "elem-komplementaritaetDisziplinaererExpertise",
+      "to": "elem-kompetenzpassungAufgabenverteilung",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Ergänzen sich die Fachkompetenzen im Team, gibt es für mehr Aufgaben jemanden mit passendem Wissen, und Aufgaben lassen sich passender verteilen. Lewis beschreibt die Spezialisierung der Mitglieder auf unterschiedliches Wissen als einen Kernbestandteil eines funktionierenden „transaktiven Gedächtnisses“ im Team, also des gemeinsamen Wissens darüber, wer was weiß. Quelle: Lewis (2003), Measuring transactive memory systems in the field, Journal of Applied Psychology 88(4), 587–604, DOI: 10.1037/0021-9010.88.4.587. Annahme: Ergänzende Kompetenz im Team führt nur zu passender Zuordnung, wenn sie auch bekannt ist und genutzt wird."
       }
     }
   ]
