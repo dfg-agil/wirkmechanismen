@@ -5167,6 +5167,23 @@
         "measurability": 0.5,
         "influenceability": 0.5
       }
+    },
+    {
+      "_id": "elem-prioritaetskonformitaetUmsetzung",
+      "attributes": {
+        "label": "Prioritätskonformität der Umsetzung",
+        "element type": "Einflussfaktoren",
+        "cluster": "Informationsnutzung (Entscheidung/Handlung)",
+        "tags": [
+          "Mensch",
+          "Organisation",
+          "operativ",
+          "taktisch"
+        ],
+        "description": "Wie gut die tatsächliche Arbeit eines Teams den verbindlich festgelegten Prioritäten folgt. Betrachtet wird, welche Aufgaben begonnen oder fortgesetzt werden und wie Personen und Mittel verteilt werden. Maßgeblich sind die Prioritäten, die zum Zeitpunkt der Entscheidung galten, einschließlich erlaubter Ausnahmen. Eine nachträgliche Umpriorisierung macht eine frühere Abweichung nicht ungeschehen. Eine Abweichung, die fachlich sinnvoll, aber nicht abgestimmt ist, wird gesondert erfasst. Ob die Prioritäten selbst sinnvoll sind, wird getrennt betrachtet: Auch ungeeignete Prioritäten können konform umgesetzt werden. Grundlage: Lewis, Gutzwiller & Johnson (2024), DOI: 10.1016/j.apergo.2024.104317.",
+        "measurability": 0.5,
+        "influenceability": 0.5
+      }
     }
   ],
   "connections": [
@@ -14056,6 +14073,32 @@
         "label": "[A]",
         "connection type": "+-",
         "description": "Bei tatsächlicher Nachnutzung kann höhere Nachnutzbarkeit spätere Rückfragen und Abstimmungen des nachnutzenden Teams verringern, wenn relevante Kontextinformationen selbstständig erschlossen werden können. Grundlage: Yoon (2017), Diskussion. Die Übertragung berichteter Datenreuse-Erfahrungen auf Koordinationsaufwand bleibt eine Annahme. Herstellungskosten und zusätzliche Abstimmungen neuer Anwendungen sind getrennt zu erfassen; eine Nettoersparnis wird nicht behauptet."
+      }
+    },
+    {
+      "_id": "conn-prioritaetskonformitaet-001",
+      "from": "elem-bh4G3Yqp",
+      "to": "elem-prioritaetskonformitaetUmsetzung",
+      "direction": "directed",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Werden die geltenden Prioritäten klar und verständlich mitgeteilt, richten die Beteiligten ihre Aufgabenwahl eher danach aus. Quelle: Lewis et al. (2024), DOI: 10.1016/j.apergo.2024.104317. Annahme: In der Studie führten klare Prioritätsvorgaben zu prioritätsgerechter Aufgabenwahl. Allgemeine Kommunikationsqualität wurde nicht untersucht."
+      }
+    },
+    {
+      "_id": "conn-prioritaetskonformitaet-005",
+      "from": "elem-prioritaetskonformitaetUmsetzung",
+      "to": "elem-1qjjXjCN",
+      "direction": "directed",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Erleben Teammitglieder, dass vereinbarte Prioritäten auch umgesetzt werden, halten sie einander für verlässlicher. Quelle: Palanski et al. (2011), Study 1. Annahme: Die Studie misst, wie integer das Team wahrgenommen wird, nicht die Prioritätskonformität direkt."
       }
     }
   ]
