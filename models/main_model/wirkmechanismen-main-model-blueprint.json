@@ -5167,6 +5167,23 @@
         "measurability": 0.5,
         "influenceability": 0.5
       }
+    },
+    {
+      "_id": "elem-transparenzArbeitsablauf",
+      "attributes": {
+        "label": "Transparenz des Arbeitsablaufs",
+        "element type": "Einflussfaktoren",
+        "cluster": "Informationsverteilung (Zugänglichkeit)",
+        "tags": [
+          "Mensch",
+          "Organisation",
+          "operativ",
+          "taktisch"
+        ],
+        "measurability": 0.5,
+        "influenceability": 0.5,
+        "description": "Wie gut die Beteiligten finden und einsehen können, wie die Arbeitsschritte, Übergänge, Zuständigkeiten und Abhängigkeiten in ihrem Arbeitsbereich zusammenhängen und wo die einzelnen Aufgaben gerade stehen. Was vereinbart ist und was tatsächlich passiert, muss unterscheidbar sein. Bekannte Abweichungen und offene Punkte werden kenntlich gemacht. Das muss nicht visuell geschehen, auch Listen oder Systeme zählen. Ob die Informationen verstanden und genutzt werden, wird getrennt betrachtet. Grundlagen: Bolcer & Taylor (1998), Abschn. 3.1.1 und 3.1.8; Kinnaird et al. (2012), DOI: 10.1145/2389176.2389219."
+      }
     }
   ],
   "connections": [
@@ -14056,6 +14073,61 @@
         "label": "[A]",
         "connection type": "+-",
         "description": "Bei tatsächlicher Nachnutzung kann höhere Nachnutzbarkeit spätere Rückfragen und Abstimmungen des nachnutzenden Teams verringern, wenn relevante Kontextinformationen selbstständig erschlossen werden können. Grundlage: Yoon (2017), Diskussion. Die Übertragung berichteter Datenreuse-Erfahrungen auf Koordinationsaufwand bleibt eine Annahme. Herstellungskosten und zusätzliche Abstimmungen neuer Anwendungen sind getrennt zu erfassen; eine Nettoersparnis wird nicht behauptet."
+      }
+    },
+    {
+      "_id": "conn-arbeitsablauftransparenz-001",
+      "from": "elem-kollabArtefaktInfra",
+      "to": "elem-transparenzArbeitsablauf",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Werden Prozessinformationen in einem gemeinsamen Werkzeug zusammengeführt, gepflegt und für alle Beteiligten freigeschaltet, wird der Ablauf nachvollziehbar. Quelle: Bolcer & Taylor (1998), Abschn. 3.1.1 und 3.1.8. Annahme: Ein Werkzeug allein schafft keine Transparenz."
+      }
+    },
+    {
+      "_id": "conn-arbeitsablauftransparenz-004",
+      "from": "elem-transparenzArbeitsablauf",
+      "to": "elem-gemeinsamVerstaendnis",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Sind Abläufe nachvollziehbar, entwickelt das Team eher ein gemeinsames Bild der Aufgaben und Zusammenhänge, sofern es die Informationen nutzt und Missverständnisse klärt. Quelle: Hane Hagström et al. (2025), Abschn. 4–5. Annahme: Die Studie untersucht digitale visuelle Planung."
+      }
+    },
+    {
+      "_id": "conn-arbeitsablauftransparenz-005",
+      "from": "elem-transparenzArbeitsablauf",
+      "to": "elem-jz5ga33J",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Sieht man rechtzeitig, wenn sich etwas ändert oder eine Übergabe gefährdet ist, kann man gegensteuern, sofern jemand zuständig ist und handeln kann. Quelle: Dabbish et al. (2012), S. 1282–1283, DOI: 10.1145/2145204.2145396. Annahme: qualitative Befunde aus der Softwareentwicklung."
+      }
+    },
+    {
+      "_id": "conn-arbeitsablauftransparenz-006",
+      "from": "elem-dCCyLXD0",
+      "to": "elem-transparenzArbeitsablauf",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Ein gut gepflegtes Board ist ein wichtiger Weg, den Arbeitsablauf für alle nachvollziehbar zu machen. Kanban-Literaturübersichten nennen die bessere Sichtbarkeit des Arbeitsflusses als zentralen Nutzen der Visualisierung. Quelle: Ahmad, Markkula & Oivo (2013), Kanban in software development: A systematic literature review, Proc. 39th Euromicro SEAA, 9–16, DOI: 10.1109/SEAA.2013.28. Annahme: Die Visualisierung ist nur ein Weg zur Transparenz. Auch nicht-visuelle Quellen zählen."
+      }
+    },
+    {
+      "_id": "conn-arbeitsablauftransparenz-007",
+      "from": "elem-transparenzArbeitsablauf",
+      "to": "elem-selbstkoordinationEntwickler",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Sehen Entwickler, woran andere gerade arbeiten und was sich geändert hat, können sie ihre eigene Arbeit danach ausrichten, ohne ständig nachfragen zu müssen. Dabbish et al. zeigen auf GitHub, dass Entwickler sichtbare Aktivitäten anderer nutzen, um ihre Arbeit abzustimmen. Quelle: Dabbish, Stuart, Tsay & Herbsleb (2012), Social coding in GitHub, Proc. CSCW 2012, 1277–1286, DOI: 10.1145/2145204.2145396. Annahme: qualitative Interviewstudie im Open-Source-Umfeld."
       }
     }
   ]
