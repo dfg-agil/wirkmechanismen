@@ -4913,7 +4913,7 @@
       "attributes": {
         "label": "Ausmaß disziplinärer Sprachbarrieren",
         "element type": "Einflussfaktoren",
-        "description": "Fachsprachlich bedingte Verständigungsschwierigkeiten bei der gemeinsamen Forschungs- oder Entwicklungsarbeit. Dazu zählen Hürden durch unbekannte Fachausdrücke, abweichende Bedeutungen gleicher Begriffe und disziplinspezifische Ausdrucksweisen. Bewertet werden Häufigkeit und Schwere der daraus entstehenden Verständnisprobleme bei aufgabenrelevanten Beiträgen. Quellen: National Academies (2005), DOI: 10.17226/11153; Carlile (2002), DOI: 10.1287/orsc.13.4.442.2953. Messbarkeit 0.5: Verständnisprobleme sind strukturiert beobachtbar; verdeckte Fehlinterpretationen und unsichere Ursachenzuordnung begrenzen die Erfassung. Beeinflussbarkeit 0.5: durch Erläuterung und Anpassung fachlicher Darstellungen mittelbar veränderbar, abhängig von Vorwissen und Spezialisierung. Häufigkeit und Schwere werden getrennt beurteilt.",
+        "description": "Wie stark Fachsprache die Verständigung in der gemeinsamen Forschungs- oder Entwicklungsarbeit erschwert. Typische Ursachen sind unbekannte Fachbegriffe, gleiche Begriffe mit unterschiedlicher Bedeutung (z. B. „Modell“ oder „Validierung“) und disziplintypische Ausdrucksweisen. Gemeint sind Verständnisprobleme bei Beiträgen, die für die Aufgabe wichtig sind. Quellen: National Academies (2005), Facilitating Interdisciplinary Research, DOI: 10.17226/11153; Carlile (2002), DOI: 10.1287/orsc.13.4.442.2953.",
         "cluster": "Informationsverarbeitung (Verstehen/Bewerten)",
         "tags": [
           "Mensch",
@@ -13648,7 +13648,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "+-",
-        "description": "Aufgabenbezogener Wissensaustausch kann disziplinäre Sprachbarrieren verringern, wenn Beteiligte Bedeutungen anhand gemeinsamer Beispiele und Rückfragen tatsächlich abstimmen. Quelle: Bechky (2003), S. 324–325, DOI: 10.1287/orsc.14.3.312.15162. Übertragung von Berufsgruppen auf Disziplinen; mehr Austausch oder bloß häufiger erkannte Missverständnisse belegen keine Verringerung."
+        "description": "Tauschen sich Beteiligte aufgabenbezogen aus und klären Begriffe an gemeinsamen Beispielen und durch Rückfragen, verstehen sie die Fachsprache der anderen besser. Quelle: Bechky (2003), S. 324–325, DOI: 10.1287/orsc.14.3.312.15162. Annahme: Die Studie betrachtet Berufsgruppen in einem Unternehmen, nicht Disziplinen. Mehr Austausch allein heißt nicht, dass Missverständnisse auch geklärt werden."
       }
     },
     {
@@ -13659,7 +13659,51 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Disziplinäre Sprachbarrieren können den Koordinationsaufwand erhöhen, wenn fachsprachliche Fehlinterpretationen zusätzliche Rückfragen, Erläuterungen oder erneute Abstimmungen erfordern. Quelle: Bechky (2003), S. 324, DOI: 10.1287/orsc.14.3.312.15162. Die Übertragung beobachteter Klärungssequenzen auf den gesamten Koordinationsaufwand bleibt eine Annahme; unbemerkte Probleme erzeugen nicht zwangsläufig sofortigen Mehraufwand."
+        "description": "Werden Fachbegriffe falsch verstanden, sind zusätzliche Rückfragen, Erklärungen und Abstimmungen nötig. Quelle: Bechky (2003), S. 324, DOI: 10.1287/orsc.14.3.312.15162. Annahme: Unbemerkte Missverständnisse verursachen nicht sofort Mehraufwand, sondern oft erst später."
+      }
+    },
+    {
+      "_id": "conn-sprachbarrieren-004",
+      "from": "elem-verfuegbarkeitFachuebergreifenderVermittlungsrollen",
+      "to": "elem-ausmassDisziplinaererSprachbarrieren",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "+-",
+        "description": "Personen, die die Sprache mehrerer Disziplinen sprechen, können zwischen den Fächern übersetzen. Collins et al. nennen diese Fähigkeit „interactional expertise“: Man beherrscht die Fachsprache einer Disziplin gut genug, um sich darin zu verständigen, ohne selbst in ihr zu arbeiten. Quelle: Collins, Evans & Gorman (2007), Trading zones and interactional expertise, Studies in History and Philosophy of Science A 38(4), 657–666, DOI: 10.1016/j.shpsa.2007.09.003. Annahme: konzeptioneller Beitrag. Die Wirkung setzt voraus, dass die Vermittelnden tatsächlich einbezogen werden."
+      }
+    },
+    {
+      "_id": "conn-sprachbarrieren-005",
+      "from": "elem-standardisierungsgradMetadatenTerminologie",
+      "to": "elem-ausmassDisziplinaererSprachbarrieren",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "+-",
+        "description": "Gemeinsam festgelegte Begriffe und standardisierte Formulare erlauben Gruppen mit unterschiedlichem Hintergrund, dieselben Informationen einheitlich zu beschreiben. Star & Griesemer zeigen, wie solche standardisierten „Boundary Objects“ die Zusammenarbeit zwischen sehr unterschiedlichen Gruppen ermöglichen. Quelle: Star & Griesemer (1989), Social Studies of Science 19(3), 387–420, DOI: 10.1177/030631289019003001. Annahme: historische Fallstudie (Naturkundemuseum). Standards helfen bei dokumentierten Begriffen, nicht im freien Gespräch."
+      }
+    },
+    {
+      "_id": "conn-sprachbarrieren-006",
+      "from": "elem-ausmassDisziplinaererSprachbarrieren",
+      "to": "elem-disziplinuebergreifendeWissensintegration",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "+-",
+        "description": "Verstehen sich die Beteiligten sprachlich nicht, können sie ihr Wissen kaum zusammenführen. Bracken & Oughton zeigen an interdisziplinären Projekten, dass ungeklärte Begriffsunterschiede die gemeinsame Arbeit behindern und dass ein bewusster Umgang mit Sprache Voraussetzung für Integration ist. Quelle: Bracken & Oughton (2006), „What do you mean?“ The importance of language in developing interdisciplinary research, Transactions of the Institute of British Geographers 31(3), 371–382, DOI: 10.1111/j.1475-5661.2006.00218.x. Annahme: qualitative Erfahrungsberichte."
+      }
+    },
+    {
+      "_id": "conn-sprachbarrieren-007",
+      "from": "elem-ausmassDisziplinaererSprachbarrieren",
+      "to": "elem-gemeinsamVerstaendnis",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "+-",
+        "description": "Wer dieselben Wörter anders versteht, glaubt sich oft einig, obwohl er etwas anderes meint. Solche unbemerkten Bedeutungsunterschiede verhindern ein gemeinsames Verständnis von Zielen und Aufgaben. Quelle: Bracken & Oughton (2006), DOI: 10.1111/j.1475-5661.2006.00218.x. Annahme: qualitative Erfahrungsberichte aus der Forschung."
       }
     },
     {
