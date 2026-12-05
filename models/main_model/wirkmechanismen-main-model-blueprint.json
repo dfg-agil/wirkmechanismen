@@ -4943,7 +4943,7 @@
       "attributes": {
         "label": "Grad der disziplinübergreifenden Wissensintegration",
         "element type": "Einflussfaktoren",
-        "description": "Verknüpfung aufgabenrelevanter Theorien, Konzepte, Methoden und Befunde verschiedener Disziplinen zu einem fachübergreifenden Erklärungs-, Untersuchungs- oder Lösungszusammenhang. Bewertet wird, in welchem Umfang die Beiträge aufeinander bezogen werden und gemeinsam zur Bearbeitung der Aufgabe beitragen. Ein bloßes Nebeneinander disziplinärer Teilergebnisse stellt noch keine Integration dar. Quellen: National Academies (2005), DOI: 10.17226/11153; Klein (2008), DOI: 10.1016/j.amepre.2008.05.010. Messbarkeit 0.5: Arbeitsergebnisse sind fachlich beurteilbar; erforderlich ist ein aufgabenbezogenes Bewertungsraster. Beeinflussbarkeit 0.5: Zusammenarbeit und Methoden sind gestaltbar, fachliche Vereinbarkeit und vorhandene Expertise begrenzen die Steuerbarkeit. Integrationsgrad und Ergebnisqualität werden getrennt beurteilt.",
+        "description": "Wie gut Theorien, Methoden und Ergebnisse verschiedener Disziplinen zu einer gemeinsamen Erklärung oder Lösung verbunden werden. Integration bedeutet, dass die Beiträge aufeinander Bezug nehmen und gemeinsam die Aufgabe voranbringen. Stehen die Ergebnisse der einzelnen Fächer nur nebeneinander, ist das noch keine Integration. Quellen: National Academies (2005), Facilitating Interdisciplinary Research, DOI: 10.17226/11153; Klein (2008), DOI: 10.1016/j.amepre.2008.05.010.",
         "cluster": "Informationsverarbeitung (Verstehen/Bewerten)",
         "tags": [
           "Mensch",
@@ -13692,7 +13692,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Team-Reflexion kann disziplinübergreifende Wissensintegration fördern, wenn erkannte Verknüpfungslücken zu Änderungen des Vorgehens und anschließend zu nachweisbaren fachlichen Verbindungen führen. Quelle: Schippers et al. (2014), Autorenmanuskript S. 14–19, DOI: 10.1177/1046496414553473. Übertragung eines theoretischen Informationsverarbeitungsmodells; regelmäßige Retrospektiven allein genügen nicht."
+        "description": "Denkt ein Team regelmäßig darüber nach, wo die Beiträge der Disziplinen noch nicht zusammenpassen, und ändert daraufhin sein Vorgehen, gelingt die Verbindung besser. Quelle: Schippers et al. (2014), Autorenmanuskript S. 14–19, DOI: 10.1177/1046496414553473. Annahme: theoretisches Modell. Regelmäßige Retrospektiven allein reichen nicht."
       }
     },
     {
@@ -13703,7 +13703,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Gemeinsame, aufgabenangemessene mentale Modelle können die Verknüpfung disziplinärer Beiträge erleichtern, indem sie deren Einordnung unterstützen. Quelle: Robert et al. (2008), S. 324–327, DOI: 10.1287/isre.1080.0177. Übertragung von Modellähnlichkeit und Informationsnutzung auf disziplinäre Wissensintegration; Einigkeit allein genügt nicht."
+        "description": "Hat das Team ein gemeinsames Bild der Aufgabe, kann es die Beiträge der einzelnen Fächer leichter einordnen und verbinden. Quelle: Robert et al. (2008), S. 324–327, DOI: 10.1287/isre.1080.0177. Annahme: Übertragung auf disziplinäre Integration. Einigkeit allein reicht nicht, das gemeinsame Bild muss auch zur Aufgabe passen."
       }
     },
     {
@@ -13714,7 +13714,62 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Disziplinübergreifende Wissensintegration kann Entscheidungen verbessern, wenn die Aufgabe verknüpfte Beiträge erfordert und deren fachliche Tragfähigkeit geprüft wird. Entscheidungsgüte wird unabhängig anhand vorab festgelegter Fachkriterien beurteilt. Quelle: Robert et al. (2008), S. 325–327, DOI: 10.1287/isre.1080.0177. Übertragung von Informationsnutzung auf disziplinäre Synthese bleibt Annahme; mehr Integration garantiert keine bessere Entscheidung."
+        "description": "Werden die Beiträge verschiedener Fächer verbunden und geprüft, berücksichtigen Entscheidungen mehr relevante Gesichtspunkte. Quelle: Robert et al. (2008), S. 325–327, DOI: 10.1287/isre.1080.0177. Annahme: Mehr Integration garantiert keine bessere Entscheidung."
+      }
+    },
+    {
+      "_id": "conn-wissensintegration-004",
+      "from": "elem-methodischeIntegrationshindernisse",
+      "to": "elem-disziplinuebergreifendeWissensintegration",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "+-",
+        "description": "Passen die Methoden, Begriffe oder Gütekriterien der Disziplinen nicht zusammen, lassen sich ihre Ergebnisse nur schwer verbinden. MacLeod zeigt an Fallstudien, dass gerade diese fachspezifischen Arbeitsweisen interdisziplinäre Zusammenarbeit erschweren. Quelle: MacLeod (2018), What makes interdisciplinarity difficult?, Synthese 195(2), 697–720, DOI: 10.1007/s11229-016-1236-4. Annahme: philosophische Fallanalyse, keine Wirkungsmessung."
+      }
+    },
+    {
+      "_id": "conn-wissensintegration-005",
+      "from": "elem-verfuegbarkeitFachuebergreifenderVermittlungsrollen",
+      "to": "elem-disziplinuebergreifendeWissensintegration",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Personen, die mehrere Fachsprachen und Arbeitsweisen verstehen, können Beiträge verschiedener Disziplinen in Beziehung setzen und so ihre Verbindung erleichtern. Quelle: Collins, Evans & Gorman (2007), Studies in History and Philosophy of Science A 38(4), 657–666, DOI: 10.1016/j.shpsa.2007.09.003. Annahme: konzeptioneller Beitrag."
+      }
+    },
+    {
+      "_id": "conn-wissensintegration-006",
+      "from": "elem-qualitaetDisziplinuebergreifenderSyntheseWorkshops",
+      "to": "elem-disziplinuebergreifendeWissensintegration",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "In gezielten Synthese-Arbeitsgruppen führen Forschende Daten und Ansätze verschiedener Fächer zusammen. Hampton & Parker zeigen an solchen Arbeitsgruppen, dass intensive gemeinsame Präsenztreffen mit mehr gemeinsamen Ergebnissen zusammenhängen. Quelle: Hampton & Parker (2011), Collaboration and Productivity in Scientific Synthesis, BioScience 61(11), 900–910, DOI: 10.1525/bio.2011.61.11.9. Annahme: Gemeinsame Ergebnisse dienen als Annäherung an Integration."
+      }
+    },
+    {
+      "_id": "conn-wissensintegration-007",
+      "from": "elem-disziplinuebergreifendeWissensintegration",
+      "to": "elem-neuartigkeitGemeinsamerForschungsergebnisse",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Neue Lösungen entstehen oft dadurch, dass Wissen kombiniert wird, das bisher getrennt war. Fleming zeigt an Patenten, dass ungewöhnliche Kombinationen zwar riskanter sind, aber eher zu Durchbrüchen führen. Quelle: Fleming (2001), Recombinant Uncertainty in Technological Search, Management Science 47(1), 117–132, DOI: 10.1287/mnsc.47.1.117.10671. Annahme: Übertragung von technischen Komponenten auf disziplinäres Wissen. Neue Kombinationen erhöhen auch das Risiko, dass ein Ergebnis scheitert."
+      }
+    },
+    {
+      "_id": "conn-wissensintegration-008",
+      "from": "elem-disziplinuebergreifendeWissensintegration",
+      "to": "elem-transferForschungsergebnisseAnwendungskontexte",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Praxisprobleme halten sich nicht an Fachgrenzen. Ergebnisse, die das Wissen mehrerer Disziplinen verbinden, passen deshalb oft besser zu realen Anwendungen. Lang et al. beschreiben die Integration verschiedener Wissensbestände als Kernschritt, damit Forschungsergebnisse in der Praxis ankommen. Quelle: Lang et al. (2012), Transdisciplinary research in sustainability science, Sustainability Science 7(S1), 25–43, DOI: 10.1007/s11625-011-0149-x. Annahme: konzeptioneller Rahmen aus der Nachhaltigkeitsforschung."
       }
     },
     {
