@@ -4769,15 +4769,14 @@
       "attributes": {
         "label": "Häufigkeit von Anforderungsänderungen pro Sprint",
         "element type": "Einflussfaktoren",
-        "cluster":"Informationsinput (Erzeugung)",
+        "cluster":"Rahmenbedingungen (Kontext/Moderatoren)",
         "tags": [
           "Organisation",
-          "Technik",
-          "taktisch",
-          "operativ"
+          "operativ",
+          "taktisch"
         ],
-        "description": "Wie oft Anforderungen während eines Sprints hinzukommen oder sich ändern (Scope Creep Rate). Direkter Indikator für Anforderungsvolatilität und Vorhersehbarkeit. Umfasst neue Features, geänderte Akzeptanzkriterien, technische Umplanungen und externe Stakeholder-Anfragen mid-sprint. Eine hohe Volatilität destabilisiert Planung, erhöht Koordinationsaufwand und beeinträchtigt gemeinsame mentale Modelle.",
-        "measurability": 1.0,
+        "description": "Wie oft sich während eines Sprints die fachlichen Anforderungen an das Sprint-Ergebnis tatsächlich ändern. Dazu zählen inhaltliche Änderungen, auch an Akzeptanzkriterien, sowie neu hinzugekommene, gestrichene oder ersetzte Anforderungen. Nicht dazu zählen reine Präzisierungen, Korrekturen an Dokumenten, das Aufteilen von Tickets, Umbenennungen, interne Umpriorisierungen oder Änderungen am Umsetzungsplan. Wie groß eine Änderung ist und ob sich das Sprintziel ändert, wird getrennt betrachtet. Häufige Änderungen sind nicht automatisch schlecht. Grundlagen: McGee & Greer (2012), DOI: 10.1007/s00766-012-0149-0; Nurmuliani, Zowghi & Williams (2006), Requirements Volatility and Its Impact on Change Effort; Scrum Guide (2020) als Begriffsgrundlage.",
+        "measurability": 0.5,
         "influenceability": 0.5,
         "indegree": 3,
         "outdegree": 6,
@@ -13310,7 +13309,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Anforderungsänderungen während des Sprints erhöhen die Aufgabenbelastung durch zusätzliche Umplanungen, Neubewertungen und Rework-Aktivitäten."
+        "description": "Ändern sich Anforderungen im laufenden Sprint, muss bereits erledigte Arbeit angepasst werden. Das erhöht die Belastung, solange nicht im gleichen Maß Arbeit wegfällt. Quelle: Nurmuliani et al. (2006), Abschn. 3 und 5. Annahme: Die Studie betrachtet den Änderungsaufwand im ganzen Projekt, nicht im einzelnen Sprint."
       }
     },
     {
@@ -14056,6 +14055,17 @@
         "label": "[A]",
         "connection type": "+-",
         "description": "Bei tatsächlicher Nachnutzung kann höhere Nachnutzbarkeit spätere Rückfragen und Abstimmungen des nachnutzenden Teams verringern, wenn relevante Kontextinformationen selbstständig erschlossen werden können. Grundlage: Yoon (2017), Diskussion. Die Übertragung berichteter Datenreuse-Erfahrungen auf Koordinationsaufwand bleibt eine Annahme. Herstellungskosten und zusätzliche Abstimmungen neuer Anwendungen sind getrennt zu erfassen; eine Nettoersparnis wird nicht behauptet."
+      }
+    },
+    {
+      "_id": "conn-sprintanforderungsdynamik-001",
+      "from": "elem-yvMeM1BT",
+      "to": "elem-reqVolatilitaet",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Ändern sich äußere Vorgaben, z. B. organisatorische oder rechtliche, müssen oft auch laufende Sprint-Anforderungen angepasst werden. Quelle: McGee & Greer (2012), Abschn. 4–5, DOI: 10.1007/s00766-012-0149-0. Annahme: Die Studie betrachtet ganze Projekte."
       }
     }
   ]
