@@ -4928,7 +4928,7 @@
       "attributes": {
         "label": "Grad der Offenlegung fachlicher Unsicherheiten",
         "element type": "Einflussfaktoren",
-        "description": "Sichtbarkeit der den Beteiligten bekannten offenen Fragen, Evidenzgrenzen und methodischen Unsicherheiten in der fachübergreifenden Kommunikation. Bewertet wird, ob diese Einschränkungen gegenüber den betroffenen Disziplinen ausdrücklich benannt und den zugehörigen Aussagen oder Ergebnissen zugeordnet sind. Quelle: Edmondson (1999), DOI: 10.2307/2666999. Messbarkeit 0.5: Offenlegungen sind beobachtbar; bekannte, aber verschwiegene Unsicherheiten bleiben schwer erfassbar. Beeinflussbarkeit 0.5: durch Kommunikationsroutinen und Verhalten mittelbar veränderbar, abhängig von sozialen Risiken und individueller Zurückhaltung.",
+        "description": "Wie offen die Beteiligten gegenüber den anderen Disziplinen sagen, was sie fachlich (noch) nicht sicher wissen. Dazu gehören offene Fragen, Grenzen der vorhandenen Belege und methodische Unsicherheiten. Offengelegt ist eine Unsicherheit, wenn sie ausdrücklich genannt und der betroffenen Aussage oder dem betroffenen Ergebnis zugeordnet ist. Quelle: Edmondson (1999), DOI: 10.2307/2666999.",
         "cluster": "Informationsverteilung (Zugänglichkeit)",
         "tags": [
           "Mensch",
@@ -13670,7 +13670,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Psychologische Sicherheit kann die Offenlegung bekannter fachlicher Unsicherheiten erleichtern, wenn Beteiligte auch gegenüber den betroffenen Disziplinen geringe soziale Risiken erwarten und eine Kommunikationsgelegenheit nutzen. Quelle: Edmondson (1999), S. 354–355, 366–367, DOI: 10.2307/2666999. Übertragung allgemeinen Lernverhaltens auf aussagebezogene Unsicherheitsoffenlegung; ein unterstützendes Klima garantiert keine Offenlegung."
+        "description": "Wer keine Bloßstellung befürchtet, gibt eher zu, dass er sich bei einer Aussage nicht sicher ist. Quelle: Edmondson (1999), S. 354–355 und 366–367, DOI: 10.2307/2666999. Annahme: Die Studie untersucht Lernverhalten allgemein. Ein gutes Klima garantiert noch keine Offenlegung."
       }
     },
     {
@@ -13681,7 +13681,40 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Offenlegung fachlicher Unsicherheiten kann Entscheidungen nach vorab festgelegten Ziel- und Kostenkriterien verbessern, wenn relevante Einschränkungen verstanden und handlungswirksam genutzt werden. Bewertet wird die Handlungswahl anhand der zum Entscheidungszeitpunkt verfügbaren Informationen, nicht des späteren Zufallsergebnisses. Quelle: Joslyn und LeClerc (2012), S. 128, 135, DOI: 10.1037/a0025185. Übertragung numerischer Prognosen auf fachübergreifende Entscheidungen bleibt Annahme."
+        "description": "Kennen Entscheidende die Unsicherheiten einer Information, können sie Risiken besser abwägen und vorsichtiger oder gezielter entscheiden. Bewertet wird die Entscheidung anhand der Informationen, die damals vorlagen, nicht anhand des späteren Zufallsergebnisses. Quelle: Joslyn & LeClerc (2012), S. 128 und 135, DOI: 10.1037/a0025185. Annahme: Die Studie untersucht Wetterprognosen mit Zahlenangaben. Die Übertragung auf fachübergreifende Entscheidungen ist nicht direkt belegt."
+      }
+    },
+    {
+      "_id": "conn-unsicherheitsoffenlegung-003",
+      "from": "elem-8DovrrfU",
+      "to": "elem-offenlegungFachlicherUnsicherheiten",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "In Organisationen mit einer offenen Fehlerkultur wird über Fehler und Unklarheiten gesprochen statt sie zu verbergen. Van Dyck et al. zeigen, dass eine solche Fehlermanagementkultur mit offener Kommunikation über Fehler einhergeht und mit besserer Unternehmensleistung zusammenhängt. Quelle: van Dyck, Frese, Baer & Sonnentag (2005), Journal of Applied Psychology 90(6), 1228–1240, DOI: 10.1037/0021-9010.90.6.1228. Annahme: Übertragung von Fehlern auf fachliche Unsicherheiten."
+      }
+    },
+    {
+      "_id": "conn-unsicherheitsoffenlegung-004",
+      "from": "elem-offenlegungFachlicherUnsicherheiten",
+      "to": "elem-Y1OtCeB9",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Ein Projektrisiko lässt sich nur einschätzen, wenn bekannt ist, wo das Wissen unsicher ist. Fischhoff & Davis zeigen, dass offen kommunizierte wissenschaftliche Unsicherheit Entscheidenden hilft, Risiken realistischer einzuschätzen, sofern sie verständlich dargestellt wird. Quelle: Fischhoff & Davis (2014), Communicating scientific uncertainty, PNAS 111(Suppl. 4), 13664–13671, DOI: 10.1073/pnas.1317504111. Annahme: Übersichtsarbeit zur Wissenschaftskommunikation; Übertragung auf Projektrisiken."
+      }
+    },
+    {
+      "_id": "conn-unsicherheitsoffenlegung-005",
+      "from": "elem-offenlegungFachlicherUnsicherheiten",
+      "to": "elem-nachnutzbarkeitGemeinsamerForschungsergebnisse",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Wer Ergebnisse weiterverwenden will, muss wissen, wo deren Grenzen liegen. Faniel & Jacobsen zeigen, dass Forschende vor einer Nachnutzung prüfen, unter welchen Bedingungen Daten entstanden sind und welche Einschränkungen bestehen. Quelle: Faniel & Jacobsen (2010), Computer Supported Cooperative Work 19(3–4), 355–375, DOI: 10.1007/s10606-010-9117-8. Annahme: qualitative Studie aus einem Fachgebiet."
       }
     },
     {
