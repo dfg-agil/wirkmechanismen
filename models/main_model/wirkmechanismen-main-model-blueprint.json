@@ -5172,7 +5172,7 @@
       "_id": "elem-zielbezugEntscheidungen",
       "attributes": {
         "label": "Zielbezug von Entscheidungen",
-        "description": "Ausmaß, in dem die für eine benannte Projekt-, Team- oder Aufgabenentscheidung legitimierten und zum Auswahlzeitpunkt geltenden Ziele tatsächlich zur Bewertung von Handlungsalternativen und zur Auswahl herangezogen werden. Betrachtet werden entscheidungsrelevante Ziele, erwartete Beiträge und Beeinträchtigungen sowie die Verwendung legitimierter Prioritäten bei Zielkonflikten. Verbindliche Randbedingungen werden gesondert berücksichtigt. Maßgeblich sind benannte Entscheidende innerhalb ihres Mandats, die konkrete Entscheidungsepisode und der damalige Ziel- und Informationsstand. Bloße Zielnennung, nachträgliche Rechtfertigung oder Übereinstimmung des Ergebnisses mit Zielen belegen keine tatsächliche Zielverwendung. Dokumentation, Verständlichkeit der Ziele, fachliche Güte der Erwartungen, Umsetzung und Zielerreichung werden getrennt beurteilt. Grundlagen: Keeney (1996), DOI: 10.1016/0377-2217(96)00004-5; Keeney und McDaniels (1992), DOI: 10.1287/inte.22.6.94. Messvorschlag: vorab abgegrenzte Entscheidungsepisoden anhand prozessnaher Beobachtungen, zeitlich zuordenbarer Unterlagen und ergänzender Befragungen prüfen. Tatsächliche Verwendung relevanter Ziele, Bewertung erwarteter Beiträge und Verwendung begründeter Prioritäten getrennt ausweisen; keine unbegründete Gesamtnote. Fehlende Belege von belegter Nichtverwendung unterscheiden. Vergleiche nur bei vergleichbarem Entscheidungs- und Zielrahmen; gegenläufige Profile können unvergleichbar bleiben. Verfahren und Bewertungsanker sind zu pilotieren. Metrikgrundlage: measurability = 0.5 wegen erforderlicher Rekonstruktion tatsächlicher Zielverwendung und noch ungeprüfter Bewertungsanker; influenceability = 0.5 für zuständige Entscheidende vor der Auswahl, begrenzt durch Mandat, verbindliche Vorgaben und verfügbare Informationen.",
+        "description": "Wie stark die geltenden Ziele tatsächlich genutzt werden, wenn bei einer Projekt-, Team- oder Aufgabenentscheidung zwischen Alternativen gewählt wird. Es geht darum, ob die Entscheidenden prüfen, was jede Alternative zu den Zielen beiträgt oder ihnen schadet, und ob sie bei Zielkonflikten die vereinbarten Prioritäten anwenden. Ziele nur zu nennen, eine Entscheidung nachträglich mit Zielen zu rechtfertigen oder zufällig zielkonform zu entscheiden, reicht nicht. Wie klar die Ziele sind, wie gut die Entscheidung umgesetzt wird und ob die Ziele erreicht werden, wird getrennt betrachtet. Grundlagen: Keeney (1996), DOI: 10.1016/0377-2217(96)00004-5; Keeney & McDaniels (1992), DOI: 10.1287/inte.22.6.94.",
         "element type": "Einflussfaktoren",
         "cluster": "Informationsnutzung (Entscheidung/Handlung)",
         "tags": [
@@ -14085,7 +14085,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Klare, verständliche Ziele können ihre tatsächliche Verwendung bei der Auswahl erleichtern, indem Entscheidende daraus relevante Bewertungskriterien ableiten. Voraussetzung sind geltende, legitimierte Ziele und nutzbare Auswahlspielräume. Grundlage: Keeney und McDaniels (1992), Abstract. Der strategische Anwendungsfall trägt die Übertragung auf Projektentscheidungen nur theoretisch; Klarheit garantiert keine Zielverwendung."
+        "description": "Sind Ziele klar und verständlich, können Entscheidende daraus leichter Kriterien ableiten, um Alternativen zu bewerten. Quelle: Keeney & McDaniels (1992), DOI: 10.1287/inte.22.6.94. Annahme: Klare Ziele garantieren nicht, dass sie auch genutzt werden."
       }
     },
     {
@@ -14098,7 +14098,18 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Tatsächlich verwendete Zielabwägungen können gemeinsames Verständnis über Ziele und Aufgaben fördern, wenn sie den betroffenen Teammitgliedern zutreffend erläutert und gemeinsam geklärt werden. Grundlagen: Lee (1997), S. 79–81; Glinz und Fricker (2015), Abschn. 6 und 8. Die Übertragung von Entwurfsbegründungen auf tatsächlichen Zielbezug bleibt theoretisch; private Zielverwendung allein genügt nicht. Verständnis ist unabhängig zu prüfen."
+        "description": "Werden Entscheidungen mit Bezug auf die Ziele begründet und dem Team erklärt, versteht das Team Ziele und Aufgaben besser. Quellen: Lee (1997), S. 79–81; Glinz & Fricker (2015), Abschn. 6 und 8. Annahme: Wenn die Begründung nicht geteilt wird, entsteht kein gemeinsames Verständnis."
+      }
+    },
+    {
+      "_id": "conn-zielbezug-003",
+      "from": "elem-zielbezugEntscheidungen",
+      "to": "elem-NmSn5Afu",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Wer Alternativen konsequent an den eigentlichen Zielen misst, wählt eher die Alternative, die am meisten zu diesen Zielen beiträgt. Außerdem erkennt er oft bessere Alternativen, die er sonst übersehen hätte. Keeney beschreibt dieses „wertorientierte Denken“ als Weg zu besseren Entscheidungen. Quelle: Keeney (1996), Value-focused thinking: Identifying decision opportunities and creating alternatives, European Journal of Operational Research 92(3), 537–549, DOI: 10.1016/0377-2217(96)00004-5. Annahme: konzeptioneller Beitrag mit Praxisbeispielen, keine kontrollierte Studie."
       }
     }
   ]
