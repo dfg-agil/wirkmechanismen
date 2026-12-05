@@ -5172,7 +5172,7 @@
       "_id": "elem-transparenzWorkflowdefinition",
       "attributes": {
         "label": "Transparenz der Workflowdefinition",
-        "description": "Ausmaß, in dem betroffene Teammitglieder die aktuell geltenden Festlegungen zu Arbeitsschritten, Übergangsregeln und Arbeitsvereinbarungen auffinden und einsehen können. Dabei sind die maßgebliche Fassung und ihr verbindlicher Geltungsstatus identifizierbar. Inhaltliches Verständnis, Kenntnisnahme und Einhaltung werden gesondert betrachtet.\n\nGrundlagen: Bolcer und Taylor (1998), Advanced Workflow Management Technologies, Abschn. 3.1.1 „Accessibility“; ergänzend Kanban Guide für Scrum Teams, Januar 2021, S. 5. Eigene Eingrenzung auf geltende Workflowregeln.\n\nBeurteilung durch personenbezogene Zugriffsszenarien gegen einen festgelegten Regelbestand; Verfahren zu pilotieren. Messbarkeit 0.5: Geltungsmaßstab und Szenarienvergleich sind noch abzustimmen. Beeinflussbarkeit 0.5: Bereitstellung und Zugriffswege sind teilweise gestaltbar; externe Rechte und Systeme begrenzen den Einfluss.",
+        "description": "Wie leicht die betroffenen Teammitglieder die aktuell geltenden Regeln ihres Workflows finden und einsehen können: Arbeitsschritte, Übergangsregeln und Arbeitsvereinbarungen. Dabei muss erkennbar sein, welche Fassung gilt und dass sie verbindlich ist. Ob die Regeln verstanden und eingehalten werden, ist nicht Teil dieses Elements. Quellen: Bolcer & Taylor (1998), Advanced Workflow Management Technologies, Abschn. 3.1.1 „Accessibility“; Kanban Guide für Scrum Teams (2021), S. 5.",
         "element type": "Einflussfaktoren",
         "cluster": "Informationsverteilung (Zugänglichkeit)",
         "tags": [
@@ -14082,7 +14082,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Verfügbare kollaborative Infrastruktur kann die Zugänglichkeit geltender Workflowregeln erhöhen, wenn diese dort tatsächlich bereitgestellt, eindeutig referenziert und für die betroffenen Rollen freigeschaltet werden. Grundlage: Bolcer und Taylor (1998), Abschn. 3.1.1 „Accessibility“. Die Übertragung technischer Gestaltungsanforderungen auf den allgemeinen Infrastrukturfaktor bleibt eine Annahme; Toolverfügbarkeit allein genügt nicht."
+        "description": "Gibt es ein gemeinsames Werkzeug, in dem die geltenden Workflowregeln abgelegt und für alle freigeschaltet sind, findet man sie leichter. Quelle: Bolcer & Taylor (1998), Abschn. 3.1.1. Annahme: Das Werkzeug allein reicht nicht, die Regeln müssen auch dort gepflegt werden."
       }
     },
     {
@@ -14093,7 +14093,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Zugängliche geltende Workflowregeln können die Prozessklarheit erhöhen, wenn Beteiligte sie tatsächlich heranziehen und mit den betroffenen Arbeitsschritten verknüpfen können. Grundlage: Wang et al. (2017), Abschn. 4–6. Untersucht wurde Regelverknüpfung gegenüber getrennter Darstellung, kein isolierter Zugänglichkeitseffekt; die Übertragung auf alltägliche Workflowregeln bleibt eine Annahme."
+        "description": "Sind die geltenden Regeln leicht zugänglich und mit den Arbeitsschritten verknüpft, verstehen die Beteiligten den Prozess besser. Quelle: Wang et al. (2017), Abschn. 4–6. Annahme: Die Studie vergleicht verknüpfte und getrennte Darstellungen von Regeln."
       }
     },
     {
@@ -14104,7 +14104,29 @@
       "attributes": {
         "label": "[A]",
         "connection type": "+-",
-        "description": "Zugängliche Workflowregeln können spätere regelbezogene Rückfragen verringern, wenn Beteiligte wiederkehrende Auskunftsfragen damit selbstständig korrekt beantworten. Grundlage: Dabbish et al. (2014), S. 3. Die Übertragung interaktionsfreier Wissensgewinnung aus Arbeitsspuren auf explizite Regeln bleibt eine Annahme. Erfasst wird nur dieser Abstimmungsanteil; Bereitstellungsaufwand und neue Klärungsbedarfe bleiben getrennt."
+        "description": "Kann jeder die Regeln selbst nachschlagen, sind weniger Rückfragen nötig. Quelle: Dabbish et al. (2014), S. 3. Annahme: Die Regeln bereitzustellen kostet selbst Aufwand. Betrachtet werden nur die eingesparten Rückfragen."
+      }
+    },
+    {
+      "_id": "conn-workflowtransparenz-005",
+      "from": "elem-dCCyLXD0",
+      "to": "elem-transparenzWorkflowdefinition",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Werden die Arbeitsregeln direkt am Board sichtbar gemacht, z. B. als Spaltenregeln oder WIP-Limits, sind sie für alle jederzeit einsehbar. Eine systematische Literaturübersicht zu Kanban nennt bessere Sichtbarkeit von Arbeit und Prozess als einen der wichtigsten berichteten Vorteile. Quelle: Ahmad, Markkula & Oivo (2013), Kanban in software development: A systematic literature review, Proc. 39th Euromicro SEAA, 9–16, DOI: 10.1109/SEAA.2013.28. Annahme: Die Übersicht fasst vor allem Erfahrungsberichte zusammen."
+      }
+    },
+    {
+      "_id": "conn-workflowtransparenz-006",
+      "from": "elem-transparenzWorkflowdefinition",
+      "to": "elem-selbstkoordinationEntwickler",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Kennen alle die geltenden Regeln, kann jeder seine Arbeit selbst darauf abstimmen, ohne ständig nachzufragen. Okhuysen & Bechky beschreiben Regeln und Pläne als Koordinationsmechanismen, die Verantwortlichkeiten klären und Abläufe vorhersehbar machen. Quelle: Okhuysen & Bechky (2009), Coordination in Organizations: An Integrative Perspective, Academy of Management Annals 3(1), 463–502, DOI: 10.5465/19416520903047533. Annahme: Übersichtsarbeit; die Regeln müssen auch tatsächlich gelesen werden."
       }
     }
   ]
