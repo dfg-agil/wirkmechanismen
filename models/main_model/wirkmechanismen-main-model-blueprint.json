@@ -1846,7 +1846,7 @@
           "operativ",
           "taktisch"
         ],
-        "description": "Ausmaß der zutreffenden visuellen Abbildung der Ablaufstruktur und der aktuellen Arbeit eines benannten Teams innerhalb einer festgelegten Prozessgrenze und eines benannten Betrachtungszeitraums. Das Prüfprofil unterscheidet die Darstellung relevanter Arbeitsschritte, Übergänge und Abhängigkeiten von der Zuordnung konkreter Arbeitsgegenstände zu ihren zum Bewertungszeitpunkt geltenden Zuständen. Maßgeblicher Prozessstand, Plan- und Istangaben sowie verwendete Zustandskennzeichnungen müssen unterscheidbar sein. Analoge und digitale Darstellungen sind gleichermaßen zulässig. Darstellungsabdeckung, Richtigkeit und Aktualität werden getrennt ausgewiesen; mehr Boards, Spalten oder Details bedeuten nicht automatisch höhere Ausprägung. Auffindbarkeit, Zugänglichkeit, tatsächliches Verständnis, Nutzung zur Steuerung sowie Fortschritts- und Ergebniswirkung werden separat beurteilt. Regeln gehören insoweit zum Prüfgegenstand, wie sie die dargestellten Übergänge und Zustände erläutern; vollständige Regeldokumentation und Einhaltung werden nicht vorausgesetzt. Grundlagen: Kanban Guide for Scrum Teams (Januar 2021), Abschnitt Visualization of the Workflow; Karras et al. (2017), DOI: 10.1007/978-3-319-69926-4_1. Eigener Messvorschlag: getrennte Abdeckungs- und Zustandsprüfungen gegen unabhängig bestimmte Prozess- und Arbeitsgegenstandsmengen; Richtigkeit, Aktualität, Prüfdeckung und ungeklärte Fälle gemeinsam berichten. Keine gewichtete Gesamtnote; Profilverbesserung nur ohne Verschlechterung anderer Kriterien unter vergleichbaren Bezugsbedingungen. Messbarkeit 0.5: Referenzabgrenzung und Prüfkriterien sind zu pilotieren. Beeinflussbarkeit 0.5: Team und zuständige Prozessverantwortliche können Darstellung und Pflege im betrachteten Arbeitsabschnitt gestalten; externe Statusnachweise und Zugriffsrechte begrenzen die Kontrolle.",
+        "description": "Wie genau und aktuell ein Team seinen Arbeitsablauf sichtbar darstellt, z. B. auf einem Kanban-Board. Das umfasst zwei Dinge: die Arbeitsschritte mit ihren Übergängen und Abhängigkeiten sowie die einzelnen Aufgaben mit ihrem aktuellen Stand. Die Darstellung kann analog oder digital sein. Mehr Boards, Spalten oder Details bedeuten nicht automatisch eine bessere Visualisierung. Ob die Darstellung zugänglich ist, verstanden und zur Steuerung genutzt wird, wird getrennt betrachtet. Grundlagen: Kanban Guide for Scrum Teams (2021), Abschnitt „Visualization of the Workflow“; Karras et al. (2017), DOI: 10.1007/978-3-319-69926-4_1.",
         "closeness": 0,
         "metrics::last": 0.7720321188028204,
         "degree": 2,
@@ -14067,7 +14067,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Verfügbare kollaborative Infrastruktur kann die Arbeitsablaufvisualisierung ermöglichen, wenn geeignete Darstellungen eingerichtet und mit belastbaren Prozess- und Statusangaben gepflegt werden. Quelle: Hane Hagström et al. (2025), Abschn. 3–5. Die Übertragung ihres digitalen Einführungsfalls auf Infrastrukturverfügbarkeit bleibt eine Annahme; Toolbesitz allein genügt nicht."
+        "description": "Gemeinsame digitale Werkzeuge ermöglichen ein Board, das alle sehen. Es muss aber eingerichtet und laufend gepflegt werden. Quelle: Hane Hagström et al. (2025), Abschn. 3–5. Annahme: Ein Werkzeug zu besitzen reicht nicht."
       }
     },
     {
@@ -14078,7 +14078,18 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Zutreffende Arbeitsablaufvisualisierung kann gemeinsames Verständnis von Aufgaben und Ablaufzusammenhängen fördern, wenn Beteiligte sie nutzen, Kennzeichnungen angemessen interpretieren und unterschiedliche Deutungen gemeinsam klären. Quelle: Hane Hagström et al. (2025), Abschn. 4–5. Die Übertragung berichteter Übersicht und Klarheit auf unabhängig geprüftes Teamverständnis bleibt eine Annahme; bloße Darstellung belegt kein Verständnis."
+        "description": "Ein zutreffendes Board hilft dem Team, ein gemeinsames Bild von Aufgaben und Abläufen zu entwickeln, sofern es genutzt wird und unterschiedliche Deutungen geklärt werden. Quelle: Hane Hagström et al. (2025), Abschn. 4–5. Annahme: Eine Darstellung allein belegt kein Verständnis."
+      }
+    },
+    {
+      "_id": "conn-arbeitsablaufvisualisierung-003",
+      "from": "elem-dCCyLXD0",
+      "to": "elem-mzeWXZfS",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Zeigt das Board jede Aufgabe mit ihrem aktuellen Stand, sieht jeder, woran gearbeitet wird und was fertig ist. Zwei Literaturübersichten zu Kanban in der Softwareentwicklung nennen bessere Sichtbarkeit von Arbeit und Fortschritt als häufigsten berichteten Nutzen. Quellen: Ahmad, Markkula & Oivo (2013), Kanban in software development: A systematic literature review, Proc. 39th Euromicro SEAA, 9–16, DOI: 10.1109/SEAA.2013.28; Ahmad, Dennehy, Conboy & Oivo (2018), Kanban in software engineering: A systematic mapping study, Journal of Systems and Software 137, 96–113, DOI: 10.1016/j.jss.2017.11.045. Annahme: Das Board muss aktuell gehalten werden."
       }
     }
   ]
