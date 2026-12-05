@@ -5167,6 +5167,21 @@
         "measurability": 0.5,
         "influenceability": 0.5
       }
+    },
+    {
+      "_id": "elem-anpassungsfaehigkeitFuehrungsverhalten",
+      "attributes": {
+        "label": "Fähigkeit zur Anpassung des Führungsverhaltens",
+        "description": "Wie gut eine Führungsperson erkennt, dass sich Aufgaben oder der Unterstützungsbedarf im Team verändert haben, und ihr Führungsverhalten dann begründet anpasst. Gemeint ist die Fähigkeit, aus verschiedenen Führungsweisen die passende auszuwählen und gut umzusetzen. Ob sie das tatsächlich tut, welchen Spielraum die Institution lässt und wie das Team darauf reagiert, wird getrennt betrachtet. Quelle: Yukl & Mahsud (2010), Why flexible and adaptive leadership is essential, Consulting Psychology Journal 62(2), 81–93, DOI: 10.1037/a0019835.",
+        "element type": "Einflussfaktoren",
+        "cluster": "Rahmenbedingungen (Kontext/Moderatoren)",
+        "tags": [
+          "Mensch",
+          "taktisch"
+        ],
+        "measurability": 0.5,
+        "influenceability": 0.5
+      }
     }
   ],
   "connections": [
@@ -14056,6 +14071,61 @@
         "label": "[A]",
         "connection type": "+-",
         "description": "Bei tatsächlicher Nachnutzung kann höhere Nachnutzbarkeit spätere Rückfragen und Abstimmungen des nachnutzenden Teams verringern, wenn relevante Kontextinformationen selbstständig erschlossen werden können. Grundlage: Yoon (2017), Diskussion. Die Übertragung berichteter Datenreuse-Erfahrungen auf Koordinationsaufwand bleibt eine Annahme. Herstellungskosten und zusätzliche Abstimmungen neuer Anwendungen sind getrennt zu erfassen; eine Nettoersparnis wird nicht behauptet."
+      }
+    },
+    {
+      "_id": "conn-fuehrungsanpassung-001",
+      "from": "elem-NmRVFhyA",
+      "to": "elem-anpassungsfaehigkeitFuehrungsverhalten",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Führungstrainings, in denen man übt, Situationen einzuschätzen und das passende Verhalten zu wählen, verbessern die Anpassungsfähigkeit. Quellen: Lacerenza et al. (2017), Tabellen 3–4; Yukl & Mahsud (2010), S. 87–88. Annahme: Teilnahme oder Zufriedenheit mit dem Training allein reichen nicht."
+      }
+    },
+    {
+      "_id": "conn-fuehrungsanpassung-002",
+      "from": "elem-KOUdbt3n",
+      "to": "elem-anpassungsfaehigkeitFuehrungsverhalten",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Spricht das Team ausdrücklich darüber, wie Führung funktioniert hat, und probiert Alternativen aus, lernt auch die Führungsperson dazu. Quelle: Thommes et al. (2024), Abschnitt „Reflecting on the leadership transition process“. Annahme: theoretisches Modell. Ein Retrospektiventermin allein reicht nicht."
+      }
+    },
+    {
+      "_id": "conn-fuehrungsanpassung-004",
+      "from": "elem-anpassungsfaehigkeitFuehrungsverhalten",
+      "to": "elem-effektivitaetKollaboration",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Kann eine Führungsperson ihr Verhalten an veränderte Aufgaben anpassen, arbeitet das Team wirksamer zusammen, sofern der Wechsel mit dem Team abgestimmt wird. Quelle: Thommes et al. (2024), Prozessmodell der Führungsübergänge. Annahme: theoretisches Modell. Wechsel können auch Reibung verursachen."
+      }
+    },
+    {
+      "_id": "conn-fuehrungsanpassung-005",
+      "from": "elem-cHlGVpZ5",
+      "to": "elem-anpassungsfaehigkeitFuehrungsverhalten",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Erhalten Führungskräfte strukturierte Rückmeldungen von Mitarbeitenden, Kolleginnen und Kollegen sowie Vorgesetzten, können sie ihr Verhalten gezielt verbessern. Eine Metaanalyse zu solchem Rundum-Feedback findet kleine, aber messbare Verbesserungen, vor allem wenn die Führungskräfte das Feedback annehmen und Ziele daraus ableiten. Quelle: Smither, London & Reilly (2005), Personnel Psychology 58(1), 33–66, DOI: 10.1111/j.1744-6570.2005.514_1.x. Annahme: Der Effekt ist klein und hängt von der Person ab."
+      }
+    },
+    {
+      "_id": "conn-fuehrungsanpassung-006",
+      "from": "elem-anpassungsfaehigkeitFuehrungsverhalten",
+      "to": "elem-Cp80iMCp",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Die Fähigkeit einer Person ist die Voraussetzung dafür, dass im Unternehmen tatsächlich flexibel und mitarbeiterorientiert geführt wird. Yukl & Mahsud beschreiben, welche Fähigkeiten Führungskräfte brauchen, um ihr Verhalten an die Lage anzupassen. Quelle: Yukl & Mahsud (2010), Consulting Psychology Journal 62(2), 81–93, DOI: 10.1037/a0019835. Annahme: Ob die Fähigkeit genutzt wird, hängt auch von Spielraum und Unternehmenskultur ab."
       }
     }
   ]
