@@ -5167,6 +5167,23 @@
         "measurability": 0.5,
         "influenceability": 0.5
       }
+    },
+    {
+      "_id": "elem-konfliktregelungTeam",
+      "attributes": {
+        "label": "Grad der erreichten Konfliktregelung im Team",
+        "description": "Wie weit ein konkreter Konflikt zwischen Teammitgliedern geklärt ist. Geklärt heißt: Man hat sich inhaltlich geeinigt oder nachvollziehbar und verbindlich vereinbart, wie es weitergeht. Ein Konflikt liegt vor, wenn Beteiligte ihre Positionen oder Anforderungen als unvereinbar erleben. Bloß unterschiedliche Vorschläge reichen nicht. Sach-, Prozess- und Beziehungskonflikte werden getrennt betrachtet. Es darf eine Meinungsverschiedenheit bleiben, solange klar ist, wer zuständig ist und wie es weitergeht. Schweigen, erzwungene Zustimmung oder bloßes Vertagen zählen nicht als Regelung. Ob die Regelung umgesetzt wird und dauerhaft hält, wird getrennt betrachtet. Grundlagen: Behfar et al. (2008), DOI: 10.1037/0021-9010.93.1.170; Greer et al. (2008), DOI: 10.1177/1046496408317793.",
+        "element type": "Einflussfaktoren",
+        "cluster": "Ergebnisgrößen (Outcomes)",
+        "tags": [
+          "Mensch",
+          "Organisation",
+          "operativ",
+          "taktisch"
+        ],
+        "measurability": 0.5,
+        "influenceability": 0.5
+      }
     }
   ],
   "connections": [
@@ -14056,6 +14073,43 @@
         "label": "[A]",
         "connection type": "+-",
         "description": "Bei tatsächlicher Nachnutzung kann höhere Nachnutzbarkeit spätere Rückfragen und Abstimmungen des nachnutzenden Teams verringern, wenn relevante Kontextinformationen selbstständig erschlossen werden können. Grundlage: Yoon (2017), Diskussion. Die Übertragung berichteter Datenreuse-Erfahrungen auf Koordinationsaufwand bleibt eine Annahme. Herstellungskosten und zusätzliche Abstimmungen neuer Anwendungen sind getrennt zu erfassen; eine Nettoersparnis wird nicht behauptet."
+      }
+    },
+    {
+      "_id": "conn-konfliktregelung-001",
+      "direction": "directed",
+      "delayed": false,
+      "reversed": false,
+      "from": "elem-bh4G3Yqp",
+      "to": "elem-konfliktregelungTeam",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Sprechen die Beteiligten sachlich und respektvoll miteinander, können sie strittige Punkte und mögliche Lösungen besser klären. Quelle: Behfar et al. (2008), S. 177 und 182–183, DOI: 10.1037/0021-9010.93.1.170. Annahme: Ein offenes Gespräch garantiert keine Regelung."
+      }
+    },
+    {
+      "_id": "conn-konfliktregelung-005",
+      "direction": "directed",
+      "delayed": false,
+      "reversed": false,
+      "from": "elem-konfliktregelungTeam",
+      "to": "elem-psychSicherheit",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Erleben Teammitglieder, dass angesprochene Probleme verlässlich geklärt werden, trauen sie sich später eher, Probleme offen anzusprechen. Quelle: Huerta et al. (2024), Abschn. 4.3 und 5.3. Annahme: Die Studie beruht auf Erfahrungsberichten von Studierenden."
+      }
+    },
+    {
+      "_id": "conn-konfliktregelung-006",
+      "from": "elem-konfliktregelungTeam",
+      "to": "elem-AEqctl8J",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Teams, die ihre Konflikte tatsächlich klären, statt sie liegen zu lassen, erbringen bessere Leistungen. Behfar et al. zeigen in einer Längsschnittstudie mit 57 Teams, dass leistungsstarke Teams Konflikte gezielt und gemeinsam lösen, mit klaren Regeln und offener Diskussion. Quelle: Behfar, Peterson, Mannix & Trochim (2008), The critical role of conflict resolution in teams, Journal of Applied Psychology 93(1), 170–188, DOI: 10.1037/0021-9010.93.1.170. Annahme: Die Studie untersucht studentische Projektteams und vor allem die Strategien, mit denen Konflikte bearbeitet werden."
       }
     }
   ]
