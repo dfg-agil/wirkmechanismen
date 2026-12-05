@@ -5180,7 +5180,7 @@
         ],
         "measurability": 0.5,
         "influenceability": 0.5,
-        "description": "Ausmaß, in dem sich eine benannte entwickelnde Person für die Bearbeitung und Ergebnisse ihrer eigenen, vorab abgegrenzten Arbeitsbeiträge innerhalb ihres geklärten Aufgaben- und Befugnisbereichs während eines festgelegten Projektabschnitts persönlich verantwortlich fühlt. Erfasst wird ein subjektiver psychologischer Zustand; zugewiesene Verantwortung, Entscheidungsrechte, Handlungsbereitschaft, tatsächliches Verhalten und Ergebnisqualität werden getrennt beurteilt. Externe Einflüsse begründen keine alleinige persönliche Verantwortlichkeit. Grundlage: Hackman und Oldham (1975), Development of the Job Diagnostic Survey, S. 162–164, DOI: 10.1037/h0076546. Messvorschlag: kontextbezogene individuelle Selbstauskunft in Anlehnung an die JDS-Dimension experienced responsibility; keine Teamaggregation. Messbarkeit 0.5 wegen noch zu prüfender Sprachfassung, Aufgabenabgrenzung und Vergleichbarkeit. Beeinflussbarkeit 0.5 für die Person und die zuständige Projektleitung innerhalb eines vereinbarten Projektabschnitts: Arbeitsgestaltung und Reflexion können den Zustand beeinflussen, seine Ausprägung lässt sich nicht verbindlich herstellen. Anpassung und Messverfahren sind zu pilotieren."
+        "description": "Wie stark sich eine Entwicklerin oder ein Entwickler persönlich verantwortlich fühlt für die eigene Arbeit und ihre Ergebnisse, innerhalb des eigenen Aufgaben- und Entscheidungsbereichs. Es geht um ein persönliches Empfinden. Wofür jemand offiziell zuständig ist, wie er tatsächlich handelt und wie gut das Ergebnis wird, ist nicht Teil dieses Elements. Quelle: Hackman & Oldham (1975), Development of the Job Diagnostic Survey, S. 162–164, DOI: 10.1037/h0076546."
       }
     }
   ],
@@ -14081,7 +14081,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Individuell nutzbarer Entscheidungsfreiraum kann das Verantwortungsgefühl für eigene Beiträge stärken, wenn die Person ihren Einfluss tatsächlich erlebt. Quelle: Hackman und Oldham (1976), S. 256–258, 267–269, DOI: 10.1016/0030-5073(76)90016-7. Die Übertragung von Arbeitsautonomie auf den individuellen Anteil des gemischten Bestandsfaktors bleibt eine Annahme; bloße Teamfreiheit oder formale Rechte genügen nicht."
+        "description": "Wer selbst entscheiden kann, wie er arbeitet, fühlt sich für das Ergebnis eher persönlich verantwortlich. Quelle: Hackman & Oldham (1976), S. 256–258 und 267–269, DOI: 10.1016/0030-5073(76)90016-7. Annahme: Formale Rechte reichen nicht, die Person muss ihren Einfluss auch erleben."
       }
     },
     {
@@ -14092,7 +14092,29 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Verantwortungsgefühl für eigene Beiträge kann die Bereitschaft stärken, dafür zu handeln und Wissen einzusetzen, wenn die Person Handlungsmöglichkeiten und ausreichende Kompetenz wahrnimmt. Quelle: Jønsson und Fasano (2025), Abschnitt Motivation, DOI: 10.3389/fpsyg.2025.1548931. Die Übertragung des theoretischen Motivationsmechanismus auf die gespeicherte Handlungsbereitschaft bleibt eine Annahme; Überforderung oder bloßer Rechenschaftsdruck begründen keine allgemein positive Wirkung."
+        "description": "Wer sich verantwortlich fühlt, ist eher bereit, sich einzusetzen und sein Wissen einzubringen, sofern er die Möglichkeit und die Kompetenz dazu hat. Quelle: Jønsson & Fasano (2025), Abschnitt „Motivation“, DOI: 10.3389/fpsyg.2025.1548931. Annahme: Zu viel Druck kann das Gegenteil bewirken."
+      }
+    },
+    {
+      "_id": "conn-verantwortungsgefuehl-003",
+      "from": "elem-6tHZ4FNz",
+      "to": "elem-verantwortungsgefuehlEntwickler",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Ist klar, wer wofür zuständig ist, ist der eigene Beitrag erkennbar, und man fühlt sich dafür verantwortlich. Eine Metaanalyse zum „sozialen Faulenzen“ zeigt: Menschen strengen sich in Gruppen weniger an, wenn ihr eigener Beitrag nicht erkennbar ist, und mehr, wenn er sichtbar und bewertbar ist. Quelle: Karau & Williams (1993), Social loafing: A meta-analytic review and theoretical integration, Journal of Personality and Social Psychology 65(4), 681–706, DOI: 10.1037/0022-3514.65.4.681. Annahme: Die Metaanalyse misst Anstrengung, nicht das Verantwortungsgefühl direkt."
+      }
+    },
+    {
+      "_id": "conn-verantwortungsgefuehl-004",
+      "from": "elem-verantwortungsgefuehlEntwickler",
+      "to": "elem-lcDSwFU2",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Wer sich für seine Arbeit verantwortlich fühlt, ist stärker von innen motiviert und liefert eher gute Arbeit ab. Hackman & Oldham beschreiben das empfundene Verantwortungsgefühl als einen von drei psychologischen Zuständen, die zu hoher Arbeitsqualität führen. Quelle: Hackman & Oldham (1976), Motivation through the design of work, Organizational Behavior and Human Performance 16(2), 250–279, DOI: 10.1016/0030-5073(76)90016-7. Annahme: Der Zusammenhang mit der Arbeitsqualität war in der Studie schwächer als der mit der Motivation."
       }
     }
   ]
