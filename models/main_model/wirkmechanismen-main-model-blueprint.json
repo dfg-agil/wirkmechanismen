@@ -5140,7 +5140,7 @@
       "_id": "elem-zufriedenheitZusammenarbeitTeam",
       "attributes": {
         "label": "Zufriedenheit mit der Zusammenarbeit im Team",
-        "description": "Subjektive Gesamtbewertung der bisherigen Zusammenarbeit durch die Teammitglieder im festgelegten Projektzeitraum. Erfasst wird, wie zufrieden die Beteiligten mit ihrem Zusammenarbeitserleben sind. Individuelle Bewertungen und ihre Unterschiede bleiben sichtbar; eine gemeinsame Teamzufriedenheit wird nicht vorausgesetzt. Quelle: Behfar et al. (2008), DOI: 10.1037/0021-9010.93.1.170. Messvorschlag: anonyme, zeitraumbezogene Einzelbefragung mit getrennt ausgewiesenen Urteilsverteilungen; angepasste Items sind zu pilotieren. Messbarkeit 0.5: Operationalisierung, Sprachfassung und Vergleichbarkeit benötigen Prüfung. Beeinflussbarkeit 0.5: Team und zuständige Leitung können Arbeitsbedingungen und Konfliktbearbeitung gestalten, subjektive Bewertungen jedoch nicht garantieren.",
+        "description": "Wie zufrieden die Teammitglieder mit der bisherigen Zusammenarbeit sind. Es geht um die persönliche Einschätzung jedes Einzelnen über einen festgelegten Zeitraum. Die Einschätzungen können sich unterscheiden. Eine einheitliche Teamzufriedenheit wird nicht vorausgesetzt. Quelle: Behfar et al. (2008), Journal of Applied Psychology 93(1), 170–188, DOI: 10.1037/0021-9010.93.1.170.",
         "element type": "Einflussfaktoren",
         "cluster": "Ergebnisgrößen (Outcomes)",
         "tags": [
@@ -13989,7 +13989,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Eine konstruktive Konfliktkultur kann die Zufriedenheit mit der Zusammenarbeit erhöhen, wenn Auseinandersetzungen fair bearbeitet und Interessen der Beteiligten berücksichtigt werden. Grundlage: Behfar et al. (2008), S. 178–185. Die Übertragung untersuchter Konfliktbearbeitungsmuster auf die bestehende Konfliktkultur bleibt eine Annahme; bloße Konfliktunterdrückung oder schnelle Einigung genügt nicht."
+        "description": "Werden Konflikte fair ausgetragen und die Interessen aller berücksichtigt, sind die Beteiligten zufriedener mit der Zusammenarbeit. Quelle: Behfar et al. (2008), S. 178–185. Annahme: Konflikte zu unterdrücken oder sich schnell zu einigen reicht nicht."
       }
     },
     {
@@ -14000,7 +14000,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Klare, respektvolle und adressatengerechte Kommunikation kann zufriedenstellendes Zusammenarbeitserleben begünstigen, wenn Anliegen verstanden und Beiträge ernst genommen werden. Grundlage: Espinoza et al. (2018), qualitative Ergebnisse und Diskussion. Die Studie belegt keine kausale Einzelwirkung allgemeiner Kommunikationsqualität; die Übertragung aus interprofessionellen Krankenhausgruppen auf Projektteams bleibt eine Annahme."
+        "description": "Wird klar und respektvoll kommuniziert und werden Anliegen ernst genommen, erleben die Beteiligten die Zusammenarbeit positiver. Quelle: Espinoza et al. (2018), qualitative Ergebnisse und Diskussion. Annahme: Die Studie stammt aus dem Krankenhaus und belegt keine eindeutige Ursache-Wirkung."
       }
     },
     {
@@ -14011,7 +14011,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Eine als angemessen erlebte Beitragsverteilung kann die Zufriedenheit mit der Zusammenarbeit erhöhen, wenn individuelle Möglichkeiten berücksichtigt und Absprachen nachvollziehbar sind. Grundlage: Behfar et al. (2008), S. 182–183. Angemessenheit bedeutet nicht gleiche Arbeitsmengen. Die Übertragung qualitativer Muster auf das bestehende Verteilungsattribut bleibt eine Annahme."
+        "description": "Wird die Arbeit so verteilt, dass es als fair empfunden wird, steigt die Zufriedenheit. Fair heißt nicht, dass alle gleich viel machen. Quelle: Behfar et al. (2008), S. 182–183. Annahme: qualitative Muster."
       }
     },
     {
@@ -14022,7 +14022,18 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Zufriedenstellend erlebte Zusammenarbeit kann späteres Commitment zum Team stärken, wenn die Erfahrung als bedürfniserfüllend bewertet und für die weitere Zusammenarbeit erwartet wird. Grundlage: Levine und Moreland (1994), S. 308. Die Übertragung des gruppenbezogenen Bewertungsmodells auf den bestehenden Commitmentfaktor bleibt eine Annahme; tatsächlicher Einsatz oder Verbleib folgt daraus nicht automatisch."
+        "description": "Wer die Zusammenarbeit als lohnend erlebt, bindet sich stärker an das Team. Quelle: Levine & Moreland (1994), S. 308. Annahme: Mehr Einsatz oder Verbleib im Team folgt daraus nicht automatisch."
+      }
+    },
+    {
+      "_id": "conn-teamzufriedenheit-006",
+      "from": "elem-1qjjXjCN",
+      "to": "elem-zufriedenheitZusammenarbeitTeam",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Vertrauen die Teammitglieder einander, erleben sie die Zusammenarbeit als angenehmer und sind zufriedener damit. Costa findet in einer Befragung von Arbeitsteams, dass Vertrauen im Team deutlich mit der Zufriedenheit der Mitglieder zusammenhängt. Quelle: Costa (2003), Work team trust and effectiveness, Personnel Review 32(5), 605–622, DOI: 10.1108/00483480310488360. Annahme: Querschnittsstudie, also ein Zusammenhang und kein Nachweis einer Ursache."
       }
     },
     {
