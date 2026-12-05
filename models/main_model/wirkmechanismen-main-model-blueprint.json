@@ -4881,7 +4881,7 @@
       "_id": "elem-qualitaetDisziplinaererEingangsdaten",
       "attributes": {
         "label": "Qualität disziplinärer Eingangsdaten",
-        "description": "Ausmaß, in dem die von den beteiligten Disziplinen eingebrachten Daten und empirischen Befunde nach den jeweils einschlägigen fachlichen Gütekriterien belastbar und für die gemeinsame Entwicklungsaufgabe geeignet sind. Bewertet werden insbesondere die Angemessenheit von Erhebung und Aufbereitung, aufgabenbezogene Vollständigkeit und Aktualität sowie die nachvollziehbare Dokumentation von Herkunft, Verarbeitung und Unsicherheiten. Quelle: Wang und Strong (1996), DOI: 10.1080/07421222.1996.11518099. Beurteilung anhand eines aufgabenbezogenen Qualitätsprofils; keine unbegründete Gesamtskala oder Gewichtung. Messbarkeit 0.5: dokumentierte Qualitätsprüfungen ermöglichen eine strukturierte, fachlich urteilsabhängige Bewertung. Beeinflussbarkeit 0.5: durch Auswahl, Korrektur und Aufbereitung mittelbar veränderbar, begrenzt durch verfügbare Daten und Erhebungsbedingungen.",
+        "description": "Wie zuverlässig und brauchbar die Daten und Befunde sind, die die beteiligten Disziplinen in eine gemeinsame Entwicklungsaufgabe einbringen. Gute Eingangsdaten sind fachgerecht erhoben und aufbereitet, für die Aufgabe ausreichend vollständig und aktuell. Außerdem ist dokumentiert, woher sie stammen, wie sie verarbeitet wurden und welche Unsicherheiten bestehen. Quelle: Wang & Strong (1996), Journal of Management Information Systems 12(4), 5–33, DOI: 10.1080/07421222.1996.11518099.",
         "element type": "Einflussfaktoren",
         "cluster": "Informationsinput (Erzeugung)",
         "tags": [
@@ -13593,7 +13593,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Fachkundige, datenbezogene Reviews können durch wirksame Korrektur erkannter Eingabefehler die Qualität eingebrachter Daten erhöhen, sofern andere erforderliche Qualitätsdimensionen nicht verschlechtert werden. Quelle: Barchard et al. (2020), Abstract, DOI: 10.3758/s13428-019-01207-3. Übertragung konkreter Prüfverfahren auf den allgemeinen Reviewfaktor und mehrdimensionale Datenqualität; bloße Fehlererkennung genügt nicht."
+        "description": "Prüfen fachkundige Personen die Daten gezielt, werden Eingabefehler gefunden und korrigiert. Dadurch steigt die Datenqualität. Quelle: Barchard et al. (2020), Abstract, DOI: 10.3758/s13428-019-01207-3. Annahme: Die Studie untersucht konkrete Prüfverfahren für Dateneingaben. Fehler zu finden reicht nicht, sie müssen auch behoben werden."
       }
     },
     {
@@ -13604,7 +13604,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Kontinuierliche Prozessverbesserung kann wiederkehrende Datenmängel vermindern, wenn Fehlerursachen analysiert und Erhebungs- oder Aufbereitungsschritte wirksam verändert werden, ohne andere erforderliche Qualitätsdimensionen zu verschlechtern. Quelle: Gass et al. (2017), „DQA protocol“ und „Discussion“, DOI: 10.1186/s13063-017-2159-1. Untersucht wurde ein Maßnahmenbündel; der eigenständige Effekt allgemeiner Prozessverbesserung bleibt eine Annahme."
+        "description": "Analysiert ein Team die Ursachen wiederkehrender Datenfehler und ändert daraufhin die Erhebung oder Aufbereitung, treten diese Fehler seltener auf. Quelle: Gass et al. (2017), Abschnitte „DQA protocol“ und „Discussion“, DOI: 10.1186/s13063-017-2159-1. Annahme: Die Studie untersucht ein Bündel von Maßnahmen. Der Anteil, der allein auf Prozessverbesserung zurückgeht, ist nicht belegt."
       }
     },
     {
@@ -13615,7 +13615,51 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Belastbare, aufgabengeeignete Eingangsdaten können die Qualität daraus abgeleiteter, getrennter Artefakte erhöhen, wenn sie korrekt verarbeitet werden und sachliche Richtigkeit zu deren Akzeptanzkriterien gehört. Quelle: Barchard und Pace (2011), empirische Ergebnisangaben im Abstract, DOI: 10.1016/j.chb.2011.04.004. Übertragung statistischer Ergebnisrichtigkeit auf Entwicklungsartefakte; keine automatische Ergebnisverbesserung."
+        "description": "Sind die Eingangsdaten korrekt und passend, werden auch die daraus erstellten Artefakte besser, z. B. Modelle, Berichte oder Software. Voraussetzung ist, dass die Daten richtig weiterverarbeitet werden. Quelle: Barchard & Pace (2011), Abstract, DOI: 10.1016/j.chb.2011.04.004. Annahme: Übertragung von statistischen Auswertungen auf Entwicklungsartefakte."
+      }
+    },
+    {
+      "_id": "conn-eingangsdaten-005",
+      "from": "elem-standardisierungsgradMetadatenTerminologie",
+      "to": "elem-qualitaetDisziplinaererEingangsdaten",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Werden Daten nach vereinbarten Metadatenschemata und mit einheitlichen Begriffen beschrieben, ist klar, was sie bedeuten, woher sie stammen und wie sie entstanden sind. Das macht sie für andere Disziplinen besser prüfbar und nutzbar. Quelle: Wilkinson et al. (2016), The FAIR Guiding Principles for scientific data management and stewardship, Scientific Data 3, 160018, DOI: 10.1038/sdata.2016.18. Annahme: Die FAIR-Prinzipien sind eine Empfehlung, keine empirische Wirkungsstudie. Standards verbessern die Dokumentation, nicht die Messung selbst."
+      }
+    },
+    {
+      "_id": "conn-eingangsdaten-006",
+      "from": "elem-nachvollziehbarkeitVersionierungGemeinsamerArtefakte",
+      "to": "elem-qualitaetDisziplinaererEingangsdaten",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Ist nachvollziehbar, welche Datenversion wann von wem wie verändert wurde, lassen sich Herkunft und Verarbeitung der Daten prüfen und Fehler zurückverfolgen. Diese „Provenienz“ gilt als Grundlage, um die Qualität wissenschaftlicher Daten zu beurteilen. Quelle: Simmhan, Plale & Gannon (2005), A survey of data provenance in e-science, ACM SIGMOD Record 34(3), 31–36, DOI: 10.1145/1084805.1084812. Annahme: Übersichtsarbeit; Versionierung macht Qualität prüfbar, verbessert sie aber nicht automatisch."
+      }
+    },
+    {
+      "_id": "conn-eingangsdaten-007",
+      "from": "elem-qualitaetDisziplinaererEingangsdaten",
+      "to": "elem-NmSn5Afu",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Entscheidungen können nur so gut sein wie die Informationen, auf denen sie beruhen. Raghunathan zeigt in Modell und Simulation, dass bessere Informationsqualität die Entscheidungsqualität erhöht, vor allem wenn die Entscheidenden die Daten richtig einordnen können. Quelle: Raghunathan (1999), Decision Support Systems 26(4), 275–286, DOI: 10.1016/S0167-9236(99)00060-3. Annahme: theoretisches Modell mit Simulation; Übertragung auf disziplinäre Eingangsdaten."
+      }
+    },
+    {
+      "_id": "conn-eingangsdaten-008",
+      "from": "elem-qualitaetDisziplinaererEingangsdaten",
+      "to": "elem-nachnutzbarkeitGemeinsamerForschungsergebnisse",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Ob andere Forschende Ergebnisse weiterverwenden, hängt stark davon ab, wie sie die zugrunde liegenden Daten bewerten: wie sie erhoben wurden, ob sie vollständig sind und ob sie gut dokumentiert sind. Faniel & Jacobsen zeigen das in Interviews mit Forschenden aus dem Erdbebeningenieurwesen. Quelle: Faniel & Jacobsen (2010), Computer Supported Cooperative Work 19(3–4), 355–375, DOI: 10.1007/s10606-010-9117-8. Annahme: qualitative Studie aus einem Fachgebiet; Übertragung auf andere Disziplinen."
       }
     },
     {
