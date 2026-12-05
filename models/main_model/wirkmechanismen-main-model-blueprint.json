@@ -5167,6 +5167,23 @@
         "measurability": 0.5,
         "influenceability": 0.5
       }
+    },
+    {
+      "_id": "elem-transparenzWissensstandOrganisation",
+      "attributes": {
+        "label": "Transparenz des aufgabenrelevanten Wissensstands der Organisation",
+        "element type": "Einflussfaktoren",
+        "cluster": "Informationsverteilung (Zugänglichkeit)",
+        "tags": [
+          "Mensch",
+          "Organisation",
+          "operativ",
+          "taktisch"
+        ],
+        "measurability": 0.5,
+        "influenceability": 0.5,
+        "description": "Wie gut man in einem Organisationsbereich nachvollziehen kann, welches aufgabenrelevante Wissen wo vorhanden ist, in Dokumenten oder bei bestimmten Personen, und wo Lücken bestehen. Dazu gehört, dass erkennbar ist, worauf die Angaben beruhen, wie aktuell sie sind und ob sie geprüft wurden. Eine offen ausgewiesene Lücke macht die Übersicht nicht weniger transparent. Ob das Wissen selbst gut ist und ob es genutzt wird, wird getrennt betrachtet. Grundlagen: Eppler (2001), DOI: 10.1109/HICSS.2001.926495; Perez-Soltero et al. (2009), DOI: 10.1002/kpm.329."
+      }
     }
   ],
   "connections": [
@@ -14056,6 +14073,61 @@
         "label": "[A]",
         "connection type": "+-",
         "description": "Bei tatsächlicher Nachnutzung kann höhere Nachnutzbarkeit spätere Rückfragen und Abstimmungen des nachnutzenden Teams verringern, wenn relevante Kontextinformationen selbstständig erschlossen werden können. Grundlage: Yoon (2017), Diskussion. Die Übertragung berichteter Datenreuse-Erfahrungen auf Koordinationsaufwand bleibt eine Annahme. Herstellungskosten und zusätzliche Abstimmungen neuer Anwendungen sind getrennt zu erfassen; eine Nettoersparnis wird nicht behauptet."
+      }
+    },
+    {
+      "_id": "conn-wissenstransparenz-001",
+      "from": "elem-reviewQualitaet",
+      "to": "elem-transparenzWissensstandOrganisation",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Prüfen Fachleute eine Wissensübersicht gezielt und werden falsche Zuordnungen oder veraltete Angaben korrigiert, wird sie verlässlicher und nachvollziehbarer. Quelle: Kim et al. (2003), S. 40–42, DOI: 10.1108/13673270310477270. Annahme: Fehler nur festzustellen reicht nicht."
+      }
+    },
+    {
+      "_id": "conn-wissenstransparenz-004",
+      "from": "elem-transparenzWissensstandOrganisation",
+      "to": "elem-gdWissAust01",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Weiß man, wo welches Wissen liegt, kann man gezielt nachfragen und teilen, sofern die Wissensträger erreichbar und bereit sind. Quelle: Eppler (2001), Abschn. 3.6–4.1, DOI: 10.1109/HICSS.2001.926495. Annahme: theoretische Übertragung."
+      }
+    },
+    {
+      "_id": "conn-wissenstransparenz-005",
+      "from": "elem-kollabArtefaktInfra",
+      "to": "elem-transparenzWissensstandOrganisation",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Gemeinsame digitale Werkzeuge, z. B. ein Wiki oder ein Intranet mit „Wissenslandkarten“, machen sichtbar, welches Wissen wo liegt. Eppler beschreibt solche Wissenslandkarten im Intranet und zeigt an Fallbeispielen, wie sie Wissen und Experten auffindbar machen. Quelle: Eppler (2001), Making knowledge visible through intranet knowledge maps, Proc. 34th HICSS, DOI: 10.1109/HICSS.2001.926495. Annahme: Das Werkzeug allein reicht nicht, die Inhalte müssen gepflegt werden."
+      }
+    },
+    {
+      "_id": "conn-wissenstransparenz-006",
+      "from": "elem-transparenzWissensstandOrganisation",
+      "to": "elem-transpFahig01",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Eine Übersicht über das Wissen der Organisation zeigt auch, welche Personen welches Fachwissen haben. Wissenslandkarten enthalten laut Eppler oft ausdrücklich Verzeichnisse von Expertinnen und Experten. Quelle: Eppler (2001), DOI: 10.1109/HICSS.2001.926495. Annahme: Das gilt nur, wenn die Übersicht personengebundenes Wissen enthält."
+      }
+    },
+    {
+      "_id": "conn-wissenstransparenz-007",
+      "from": "elem-transparenzWissensstandOrganisation",
+      "to": "elem-hHvH3JMB",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Vorhandenes Erfahrungswissen wird nur genutzt, wenn man es findet. Alavi & Leidner beschreiben das Auffinden von gespeichertem Wissen als Voraussetzung dafür, dass es in der Organisation angewendet wird. Quelle: Alavi & Leidner (2001), Knowledge Management and Knowledge Management Systems, MIS Quarterly 25(1), 107–136, DOI: 10.2307/3250961. Annahme: Übersichtsarbeit; das Finden garantiert noch keine Nutzung."
       }
     }
   ]
