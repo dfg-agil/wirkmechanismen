@@ -5073,7 +5073,7 @@
       "_id": "elem-formaleAnerkennungInterdisziplinaererBeitraege",
       "attributes": {
         "label": "Grad der formalen Anerkennung interdisziplinärer Beiträge in institutionellen Bewertungssystemen",
-        "description": "Umfang, in dem die geltenden institutionellen Kriterien für Leistungsbewertung, Karriereentscheidungen und Ressourcenvergabe fachübergreifende Forschungs- und Integrationsbeiträge ausdrücklich berücksichtigen. Beurteilt werden dokumentierte Regeln und deren vorgesehene Gewichtung. Tatsächliche Anwendung und subjektiv erlebte Anerkennung werden gesondert betrachtet.\n\nQuelle: National Academy of Sciences, National Academy of Engineering und Institute of Medicine (2005), Facilitating Interdisciplinary Research, Kap. 5, Abschnitt „The Academic Reward System“, DOI: 10.17226/11153. Beurteilung durch strukturierte Dokumentenanalyse geltender Regelversionen mit getrennter Erfassung von Beitragsarten, Nachweisen und Gewichtungen. Messbarkeit 0.5: Auslegung und institutionelle Vergleichbarkeit erfordern fachliche Beurteilung. Beeinflussbarkeit 0 ausschließlich im Szenario eines Projektteams ohne relevantes Änderungsmandat innerhalb der Projektlaufzeit; keine Aussage über die grundsätzliche Veränderbarkeit institutioneller Regeln.",
+        "description": "Wie ausdrücklich die Regeln einer Institution fachübergreifende Forschungs- und Integrationsbeiträge berücksichtigen, etwa bei Leistungsbewertung, Karriereentscheidungen und der Vergabe von Mitteln. Betrachtet werden die schriftlich festgelegten Regeln und ihre Gewichtung. Wie die Regeln tatsächlich angewendet werden und ob sich Beteiligte anerkannt fühlen, ist nicht Teil dieses Elements. Quelle: National Academies (2005), Facilitating Interdisciplinary Research, Kap. 5, Abschnitt „The Academic Reward System“, DOI: 10.17226/11153.",
         "element type": "Einflussfaktoren",
         "cluster": "Rahmenbedingungen (Kontext/Moderatoren)",
         "tags": [
@@ -13879,7 +13879,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Institutionelle Prozessverbesserung kann die formale Anerkennung interdisziplinärer Beiträge erhöhen, wenn Bewertungsregeln ausdrücklich überprüft, Anerkennungslücken als Änderungsziel behandelt und Revisionen zuständig beschlossen werden. Grundlage: Klein und Falk-Krzesinski (2017), Tabelle 1; Rosario-Moore et al. (2025), Policy Change Process und Abbildung 2. Die Übertragung auf einen allgemeinen Verbesserungsgrad bleibt eine bedingte Annahme."
+        "description": "Überprüft eine Institution ihre Bewertungsregeln regelmäßig und behandelt fehlende Anerkennung als Änderungsziel, werden interdisziplinäre Beiträge mit der Zeit eher berücksichtigt. Quellen: Klein & Falk-Krzesinski (2017), Tabelle 1; Rosario-Moore et al. (2025), Abschnitt „Policy Change Process“ und Abbildung 2. Annahme: Übertragung auf allgemeine Prozessverbesserung."
       }
     },
     {
@@ -13890,7 +13890,18 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Formale Anerkennung kann Wissensaustausch fördern, wenn geteilte fachübergreifende Beiträge ausdrücklich zählen, Kriterien bekannt sind und ihre faire Anwendung glaubwürdig erwartet wird. Grundlage: Meurer et al. (2023), Tabelle 1; Bartol und Srivastava (2002), theoretischer Abstract; Taylor (2006), experimenteller Abstract. Die Übertragung auf akademische Bewertungssysteme bleibt eine Annahme; bloße Regeltexte garantieren keinen Austausch."
+        "description": "Zählen geteilte fachübergreifende Beiträge offiziell, lohnt es sich eher, Wissen mit anderen Disziplinen zu teilen. Quellen: Meurer et al. (2023), Tabelle 1; Bartol & Srivastava (2002), Abstract; Taylor (2006), Abstract. Annahme: Regeln allein reichen nicht, sie müssen bekannt sein und fair angewendet werden."
+      }
+    },
+    {
+      "_id": "conn-formaleAnerkennung-005",
+      "from": "elem-formaleAnerkennungInterdisziplinaererBeitraege",
+      "to": "elem-stabilitaetProjektbezogenerRessourcenversorgung",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Berücksichtigen die Vergaberegeln interdisziplinäre Arbeit nicht ausdrücklich, haben solche Projekte schlechtere Chancen auf Förderung. Bromham et al. zeigen an rund 18.000 Förderanträgen, dass Anträge umso seltener bewilligt wurden, je interdisziplinärer sie waren. Quelle: Bromham, Dinnage & Hua (2016), Interdisciplinary research has consistently lower funding success, Nature 534, 684–687, DOI: 10.1038/nature18315. Annahme: Die Studie zeigt den Nachteil ohne ausdrückliche Anerkennung. Dass ausdrückliche Anerkennung ihn ausgleicht, ist eine Ableitung. Untersucht wurde die Erstbewilligung, nicht die laufende Stabilität."
       }
     },
     {
