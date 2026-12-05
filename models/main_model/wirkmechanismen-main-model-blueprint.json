@@ -5179,7 +5179,7 @@
           "taktisch",
           "operativ"
         ],
-        "description": "Ausmaß, in dem benannte Projektbeteiligte zum Beurteilungszeitpunkt zutreffend wissen, ob und unter welchen Bedingungen vorab bestimmte Ressourcen für ihre Aufgaben im festgelegten Zeitfenster nutzbar sind. Betrachtet werden Fachpersonen und Arbeitszeit, technische Arbeitsmittel und Räume einschließlich benötigter Kapazität, zeitlicher Einschränkungen und Zugangsbedingungen. Zutreffend bekannte Nichtverfügbarkeit zählt ebenfalls als Kenntnis. Informationszugang, Ressourcenmenge und tatsächliche Nutzung werden getrennt erfasst. Quellen: Cramton (2001), DOI: 10.1287/orsc.12.3.346.10098; Malone und Crowston (1994), DOI: 10.1145/174666.174668. Messvorschlag: aufgabenbezogene Statusfragen gegen unabhängig geprüfte Ressourcenstände, getrennt nach Rollen und Ressourcenarten; Prüfdeckung und ungeklärte Fälle ausweisen. Noch zu pilotieren. Messbarkeit 0.5: Vergleichsgrundlage und Testvergleichbarkeit sind zu prüfen. Beeinflussbarkeit 0.5: zuständige Projektleitung und Ressourcenverantwortliche können Aktualisierung und Vermittlung gestalten; tatsächlicher Wissenserwerb und externe Zustandsänderungen begrenzen die Steuerbarkeit.",
+        "description": "Wie zutreffend die Projektbeteiligten wissen, ob und unter welchen Bedingungen sie die Ressourcen für ihre Aufgaben nutzen können: Fachleute und deren Zeit, Werkzeuge und Räume, einschließlich Kapazität, zeitlicher Einschränkungen und Zugangsregeln. Auch das zutreffende Wissen, dass etwas nicht verfügbar ist, zählt als Kenntnis. Quellen: Cramton (2001), DOI: 10.1287/orsc.12.3.346.10098; Malone & Crowston (1994), DOI: 10.1145/174666.174668.",
         "measurability": 0.5,
         "influenceability": 0.5
       }
@@ -14082,7 +14082,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Klare, adressatengerechte Mitteilungen über Ressourcen und Einschränkungen können den zutreffenden Kenntnisstand der zuständigen Beteiligten verbessern, wenn die Angaben stimmen, rechtzeitig wahrgenommen und behalten werden. Quelle: Cramton (2001), S. 355–356, 368, DOI: 10.1287/orsc.12.3.346.10098. Übertragung von Kontextkenntnis verteilter Teams auf das definierte Ressourcenprofil; kein Nachweis eines allgemeinen Kommunikationsqualitätsgradienten."
+        "description": "Werden Verfügbarkeiten und Einschränkungen klar und rechtzeitig mitgeteilt, wissen die Beteiligten besser Bescheid. Quelle: Cramton (2001), S. 355–356 und 368, DOI: 10.1287/orsc.12.3.346.10098. Annahme: Die Studie untersucht verteilte Teams, die wichtige Kontextinformationen nicht teilten."
       }
     },
     {
@@ -14093,7 +14093,29 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Zutreffende Kenntnis nutzbarer Kapazitäten und Zugangsbedingungen kann kapazitätsgerechtes Nachziehen und die Reaktion auf blockierte Arbeit verbessern, wenn zuständige Beteiligte dieses Wissen tatsächlich berücksichtigen und Arbeit umsteuern können. Quelle: Malone und Crowston (1994), S. 98, DOI: 10.1145/174666.174668. Theoretische Übertragung von verfügbarkeitsbezogener Aufgabenzuordnung auf aktives Arbeitsmanagement; keine garantierte Durchlaufzeitverkürzung."
+        "description": "Wissen die Zuständigen, welche Kapazitäten frei sind, können sie Arbeit passend nachziehen und auf Blockaden reagieren. Quelle: Malone & Crowston (1994), S. 98, DOI: 10.1145/174666.174668. Annahme: theoretische Übertragung."
+      }
+    },
+    {
+      "_id": "conn-ressourcenkenntnis-005",
+      "from": "elem-mzeWXZfS",
+      "to": "elem-kenntnisRessourcenverfuegbarkeit",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Ist sichtbar, wer gerade woran arbeitet, kann man ableiten, wer und was noch verfügbar ist. Dabbish et al. zeigen auf GitHub, dass sichtbare Aktivitäten anderer genutzt werden, um deren Auslastung und Arbeitsstand einzuschätzen und die eigene Arbeit darauf abzustimmen. Quelle: Dabbish, Stuart, Tsay & Herbsleb (2012), Social coding in GitHub, Proc. CSCW 2012, 1277–1286, DOI: 10.1145/2145204.2145396. Annahme: qualitative Studie auf einer öffentlichen Plattform. Technische Ressourcen sind darin nicht erfasst."
+      }
+    },
+    {
+      "_id": "conn-ressourcenkenntnis-006",
+      "from": "elem-kenntnisRessourcenverfuegbarkeit",
+      "to": "elem-K1bUPwjJ",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Eine Planung ist nur realistisch, wenn bekannt ist, welche Personen und Mittel wann zur Verfügung stehen. Malone & Crowston beschreiben die Abstimmung über gemeinsam genutzte Ressourcen als eine Grundform der Koordination, die Wissen über deren Verfügbarkeit voraussetzt. Quelle: Malone & Crowston (1994), The interdisciplinary study of coordination, ACM Computing Surveys 26(1), 87–119, DOI: 10.1145/174666.174668. Annahme: theoretischer Rahmen."
       }
     }
   ]
