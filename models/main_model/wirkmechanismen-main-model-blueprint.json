@@ -5180,7 +5180,7 @@
           "Organisation",
           "operativ"
         ],
-        "description": "Anteil der zu Beginn eines festgelegten Beobachtungszeitraums dokumentierten Hindernisse mit damals bestehendem Aufgabenbedarf, deren konkrete Beeinträchtigung bis zum Stichtag nach vorab festgelegten Kriterien nachweislich beseitigt ist. Bezugsgröße bleibt die unveränderte ursprüngliche Kohorte. Später entfallender Aufgabenbedarf gilt als Gegenstandslosigkeit, nicht als Beseitigung; solche Fälle bleiben im Nenner. Ungeprüfte oder nicht eindeutig beurteilbare Fälle sind gesonderte Statusfälle, keine nachweislich ungelösten Hindernisse. Zähler, Nenner, Prüfdeckung, Gegenstandslosigkeit und ungeklärte Fälle sind gemeinsam auszuweisen. Bei unvollständiger Prüfdeckung bezeichnet der Quotient nur den Anteil bestätigter Beseitigungen, keine vollständig festgestellte tatsächliche Beseitigungsquote. Die zugrunde liegende Abhängigkeit darf fortbestehen. Eine dauerhafte geeignete Alternativlösung kann die Beeinträchtigung beseitigen; bloße vorübergehende Umgehungen, Teilverbesserungen und administrative Schließungen genügen nicht. Grundlagen: Tucker und Edmondson (2003), DOI: 10.2307/41166165; Wiesche (2021), DOI: 10.1177/8756972821991365. Eigener, zu pilotierender Kohorten-Messvorschlag mit getrennten Fallgruppen. Messbarkeit 0.5: Beseitigungsnachweise und Fallvergleichbarkeit noch zu operationalisieren. Beeinflussbarkeit 0.5: Team und zuständige Stellen können im vereinbarten Beobachtungszeitraum Maßnahmen umsetzen; externe Abhängigkeiten und begrenzte Befugnisse beschränken dies.",
+        "description": "Welcher Anteil der Hindernisse, die zu Beginn eines Zeitraums bekannt waren, bis zum Ende nachweislich beseitigt ist. Beseitigt heißt, dass die Arbeit dadurch nicht mehr behindert wird, z. B. durch eine dauerhafte Lösung oder eine geeignete Alternative. Vorübergehende Umgehungen, Teilverbesserungen oder das bloße Schließen eines Tickets zählen nicht. Grundlagen: Tucker & Edmondson (2003), DOI: 10.2307/41166165; Wiesche (2021), DOI: 10.1177/8756972821991365.",
         "measurability": 0.5,
         "influenceability": 0.5
       }
@@ -14083,7 +14083,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Aktives Arbeitsmanagement kann den Anteil bestätigter Hindernisbeseitigungen erhöhen, wenn Ursachen geklärt, zuständige Stellen einbezogen, wirksame Maßnahmen umgesetzt und ihre Ergebnisse geprüft werden. Grundlage: Wiesche (2021), Diskussion; Tucker und Edmondson (2003), S. 66–67. Die Übertragung auf den Kohortenanteil bleibt eine Annahme; Sichtbarmachung, Umgehung oder Ticketschließung allein genügen nicht."
+        "description": "Werden die Ursachen von Hindernissen geklärt, die richtigen Stellen eingebunden und Maßnahmen umgesetzt und geprüft, werden mehr Hindernisse beseitigt. Quellen: Wiesche (2021), Diskussion; Tucker & Edmondson (2003), S. 66–67. Annahme: Sichtbar machen oder Ticket schließen reicht nicht."
       }
     },
     {
@@ -14094,7 +14094,40 @@
       "attributes": {
         "label": "[A]",
         "connection type": "+-",
-        "description": "Ein höherer Anteil frühzeitig beseitigter, tatsächlich verzögernder Hindernisse kann die Durchlaufzeit betroffener Arbeiten verkürzen, wenn vergleichbare Fallgruppen und Arbeitsumfänge betrachtet werden und keine neuen Engpässe entstehen. Grundlage: Wiesche (2021), Ergebnisse und Diskussion. Die Übertragung qualitativer Verzögerungsbefunde auf den Kohortenanteil bleibt eine Annahme; eine allgemeine Zeitersparnis ist nicht belegt."
+        "description": "Werden Hindernisse früh beseitigt, die die Arbeit tatsächlich verzögern, sind Aufgaben schneller fertig. Quelle: Wiesche (2021), Ergebnisse und Diskussion. Annahme: qualitative Befunde. Neue Engpässe können den Effekt aufheben."
+      }
+    },
+    {
+      "_id": "conn-hindernisbeseitigung-005",
+      "from": "elem-p5ivPyza",
+      "to": "elem-anteilBeseitigterHindernisse",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Hindernisse zu beseitigen ist eine Kernaufgabe des Scrum Masters. Noll et al. zeigen in Fallstudien, dass Scrum Master in der Praxis vor allem damit beschäftigt sind, Hindernisse zu erkennen und aus dem Weg zu räumen. Quelle: Noll, Razzak, Bass & Beecham (2017), A Study of the Scrum Master's Role, PROFES 2017, LNCS 10611, 307–323, DOI: 10.1007/978-3-319-69926-4_22. Annahme: Kompetenz allein reicht nicht, es braucht auch Befugnisse und Zugang zu den zuständigen Stellen."
+      }
+    },
+    {
+      "_id": "conn-hindernisbeseitigung-006",
+      "from": "elem-psychSicherheit",
+      "to": "elem-anteilBeseitigterHindernisse",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Hindernisse werden nur beseitigt, wenn sie jemand meldet. Tucker & Edmondson zeigen im Krankenhaus, dass Mitarbeitende Probleme oft still umgehen, statt sie anzusprechen. Dadurch bleiben die Ursachen bestehen. Wo man Probleme ohne Angst ansprechen kann, werden sie eher dauerhaft gelöst. Quelle: Tucker & Edmondson (2003), California Management Review 45(2), 55–72, DOI: 10.2307/41166165. Annahme: Übertragung aus dem Krankenhaus auf Entwicklungsteams."
+      }
+    },
+    {
+      "_id": "conn-hindernisbeseitigung-007",
+      "from": "elem-anteilBeseitigterHindernisse",
+      "to": "elem-mvmya4O4",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Hindernisse unterbrechen den Arbeitsfluss und kosten Zeit. Werden sie beseitigt, schafft das Team eher, was es sich für den Sprint vorgenommen hat. Power & Conboy beschreiben solche „Impediments to Flow“ als zentrale Ursache für verzögerte Lieferung in der Softwareentwicklung. Quelle: Power & Conboy (2014), XP 2014, LNBIP 179, 203–217, DOI: 10.1007/978-3-319-06862-6_14. Annahme: konzeptioneller Beitrag mit Fallbeispielen."
       }
     }
   ]
