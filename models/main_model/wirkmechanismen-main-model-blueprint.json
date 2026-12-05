@@ -5182,7 +5182,7 @@
         ],
         "measurability": 0.5,
         "influenceability": 0.5,
-        "description": "Anteil der zu einem vorab festgelegten Stichtag ausdrücklich und durch das Team oder eine legitimierte Vertretung übernommenen Teamzusagen, die im benannten Bewertungszeitraum nach ihren ursprünglichen Fälligkeiten zu erfüllen waren und nachweislich sämtliche ursprünglich vereinbarten Erfüllungskriterien rechtzeitig erfüllt haben. Gegenstand, Umfang, Empfänger, Fälligkeit und Qualitätskriterien sind zu dokumentieren. Ziele, Prognosen, Schätzungen, bloße Pläne und ausschließlich individuelle Zusagen werden nicht automatisch als Teamzusagen gezählt.\n\nEigener Messvorschlag in Anlehnung an Percent Plan Complete: bestätigte vollständige und rechtzeitige Originalerfüllungen geteilt durch die ursprüngliche Zusagenkohorte, getrennt nach vorab abgegrenzten vergleichbaren Zusagearten. Teilweise oder verspätete Erfüllung zählt nicht als vollständige Originalerfüllung. Bestätigte Nichtrealisierung ursprünglicher Kriterien und ungeklärte Fälle werden unterschieden. Zähler, Nenner, Prüfdeckung, Änderungen und Ursachen sind gemeinsam auszuweisen; bei unvollständiger Prüfung ist der Quotient nur bestätigte Mindestabdeckung. Bei leerem Nenner ist die Quote nicht definiert. Nach dem Stichtag neu übernommene Zusagen werden separat erfasst.\n\nLegitim geänderte oder aufgehobene Zusagen bleiben im ursprünglichen Nenner; ihre Vereinbarungshistorie und der Erfüllungsstatus gültiger Folgevereinbarungen werden separat dokumentiert. Eine nicht realisierte Originalvereinbarung ist bei berechtigter Neuvereinbarung nicht automatisch ein Pflichtverstoß. Keine rückwirkende Verbesserung durch Fristverschiebung, Kriterienabsenkung, Aufteilung oder Entfernung schwieriger Fälle. Erfüllung, Angemessenheit der Zusagen, Motivation, Produktivität und Ergebnisqualität bleiben getrennt.\n\nGrundlage: Ballard und Tommelein (2021), 2020 Current Process Benchmark for the Last Planner System of Project Planning and Control, Lean Construction Journal, Abschn. 8.2.14. Die Übertragung auf ausdrücklich übernommene Teamzusagen einschließlich eigener Kohorten-, Änderungs- und Nachweisregeln ist zu pilotieren. Messbarkeit 0.5: Vergleichbarkeit der Zusageeinheiten, Legitimation und belastbare Erfüllungsnachweise sind noch zu operationalisieren. Beeinflussbarkeit 0.5: Team und mandatierte Projektleitung können Ausführung und zukünftige Zusagegestaltung innerhalb des betrachteten Projektabschnitts teilweise beeinflussen; externe Abhängigkeiten begrenzen den Einfluss. Feststehende vergangene Ergebnisse werden dadurch nicht nachträglich verändert."
+        "description": "Welcher Anteil der Zusagen, die ein Team ausdrücklich übernommen hat, im betrachteten Zeitraum vollständig und rechtzeitig erfüllt wurde, und zwar so, wie sie ursprünglich vereinbart waren. Ziele, Schätzungen, bloße Pläne und Zusagen einzelner Personen zählen nicht als Teamzusagen. Teilweise oder verspätete Erfüllung zählt nicht als erfüllt. Wird eine Zusage nachträglich geändert, zählt sie trotzdem mit ihrer ursprünglichen Vereinbarung. Ob die Zusagen sinnvoll waren und wie gut die Ergebnisse sind, wird getrennt betrachtet. Grundlage: Ballard & Tommelein (2021), Lean Construction Journal, Abschn. 8.2.14 (Kennzahl „Percent Plan Complete“)."
       }
     }
   ],
@@ -14083,7 +14083,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Wirksames Management laufender Arbeiten kann die Erfüllung bereits übernommener Teamzusagen unterstützen, wenn drohende Ausfälle früh erkannt und fachlich geeignete Gegenmaßnahmen rechtzeitig umgesetzt werden. Grundlage: Ballard und Tommelein (2021), Abschn. 8.2.12. Die Übertragung des LPS-Steuerungsmechanismus auf den Bestandsfaktor bleibt eine Annahme; Management und Zusageerfüllung sind unabhängig zu erfassen."
+        "description": "Werden drohende Verzögerungen früh erkannt und rechtzeitig Gegenmaßnahmen ergriffen, hält das Team seine Zusagen eher ein. Quelle: Ballard & Tommelein (2021), Abschn. 8.2.12. Annahme: Übertragung aus dem Bauwesen."
       }
     },
     {
@@ -14094,7 +14094,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Stabile Versorgung mit den für übernommene Zusagen benötigten, bedarfsgerecht geplanten Personal- und Infrastrukturressourcen kann Unterbrechungen der Ausführung vermeiden. Grundlage: Ballard und Howell (1998), Abschn. „Quality Requirements of Commitment Plans“. Die Übertragung ressourcenbezogener Ausführungshemmnisse auf Versorgungsstabilität und Zusageerfüllung bleibt eine Annahme; rechtzeitige Kompensation und andere Ausfallursachen können die Beziehung abschwächen."
+        "description": "Stehen die nötigen Personen und Arbeitsmittel verlässlich zur Verfügung, kommt es seltener zu Unterbrechungen, und Zusagen werden eher eingehalten. Quelle: Ballard & Howell (1998), Abschn. „Quality Requirements of Commitment Plans“, DOI: 10.1061/(ASCE)0733-9364(1998)124:1(11). Annahme: Andere Ausfallursachen können den Effekt schwächen."
       }
     },
     {
@@ -14105,7 +14105,29 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Nachweislich eingehaltene Teamzusagen können späteres Vertrauen zwischen beteiligten Mitgliedern stärken, wenn diese die Erfüllung beobachten und zurechenbare Beiträge anderer erkennen. Grundlagen: Palanski et al. (2011), Studie 1–2; Schweitzer et al. (2006), S. 6–11. Die Übertragung wahrgenommener Teamintegrität und dyadischer Vertrauensbefunde auf die objektive Quote und Binnenbeziehungen bleibt eine Annahme; leichte Zusagen oder Fremdleistungen genügen nicht."
+        "description": "Erleben Teammitglieder, dass Zusagen eingehalten werden und andere verlässlich beitragen, wächst das Vertrauen. Quellen: Palanski et al. (2011), Studie 1–2; Schweitzer et al. (2006), S. 6–11. Annahme: Das gilt nicht, wenn nur leichte Zusagen gemacht werden."
+      }
+    },
+    {
+      "_id": "conn-teamzusagenerfuellung-008",
+      "from": "elem-K1bUPwjJ",
+      "to": "elem-erfuellungsquoteTeamzusagen",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Werden nur Aufgaben zugesagt, die wirklich vorbereitet und machbar sind, werden mehr Zusagen eingehalten. Ballard & Howell zeigen in Bauprojekten, dass die Quote erfüllter Zusagen steigt, wenn Pläne vorher auf Machbarkeit geprüft werden („Shielding“). Quelle: Ballard & Howell (1998), Shielding Production: Essential Step in Production Control, Journal of Construction Engineering and Management 124(1), 11–17, DOI: 10.1061/(ASCE)0733-9364(1998)124:1(11). Annahme: Übertragung aus dem Bauwesen."
+      }
+    },
+    {
+      "_id": "conn-teamzusagenerfuellung-009",
+      "from": "elem-xGnKBSH9",
+      "to": "elem-erfuellungsquoteTeamzusagen",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Steht ein Team innerlich hinter seinen Zielen und Zusagen, setzt es sich stärker für deren Erfüllung ein. Eine Metaanalyse zeigt, dass höhere Zielbindung mit höherer Leistung einhergeht, vor allem bei schwierigen Zielen. Quelle: Klein, Wesson, Hollenbeck & Alge (1999), Goal commitment and the goal-setting process, Journal of Applied Psychology 84(6), 885–896, DOI: 10.1037/0021-9010.84.6.885. Annahme: Die Metaanalyse betrachtet überwiegend Einzelpersonen und nicht die Zusagenquote direkt."
       }
     }
   ]
