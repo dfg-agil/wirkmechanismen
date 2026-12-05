@@ -5015,7 +5015,7 @@
           "Organisation",
           "operativ"
         ],
-        "description": "Die Entwicklung gemeinsamer Dokumente, Modelle und Software ist über eindeutig bezeichnete Versionen rekonstruierbar. Frühere Stände, Änderungen, Zeitpunkte, Urheberschaft und dokumentierte Änderungsgründe lassen sich den jeweils betroffenen Artefakten zuordnen. Quelle: Wilson et al. (2014), Best Practices for Scientific Computing, DOI: 10.1371/journal.pbio.1001745. Beurteilung durch strukturierte Artefakt- und Änderungsstichproben; technische Rekonstruierbarkeit und Verständlichkeit der Änderungsgründe werden getrennt bewertet. Bewertungsanker sind zu pilotieren. Metrikgrundlage: measurability = 0.5 wegen fachlicher Beurteilung unterschiedlicher Artefakttypen; influenceability = 0.5 wegen gestaltbarer Regeln und Werkzeuge bei Grenzen durch bestehende Historienlücken, Berechtigungen und Beiträge Dritter.",
+        "description": "Ob sich die Entwicklung gemeinsamer Dokumente, Modelle und Software über eindeutig benannte Versionen nachvollziehen lässt. Man kann frühere Stände wiederherstellen und sieht, was wann von wem geändert wurde und warum. Quelle: Wilson et al. (2014), Best Practices for Scientific Computing, PLoS Biology 12(1), e1001745, DOI: 10.1371/journal.pbio.1001745.",
         "measurability": 0.5,
         "influenceability": 0.5
       }
@@ -13791,7 +13791,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Verfügbare kollaborative Infrastruktur kann nachvollziehbare Versionierung ermöglichen, wenn geeignete Historienfunktionen tatsächlich genutzt und Änderungsgründe gepflegt werden. Quelle: Blischak et al. (2016), „Introduction to Version Control“ und „Version Your Code“, DOI: 10.1371/journal.pcbi.1004668. Die technische Anleitung liefert keinen empirischen Qualitätsgradienten; die Übertragung auf unterschiedliche Artefakttypen bleibt eine Annahme. Toolzugang allein genügt nicht."
+        "description": "Stehen Werkzeuge mit Versionsverwaltung zur Verfügung (z. B. Git), können Änderungen nachvollziehbar festgehalten werden, sofern sie genutzt und Änderungsgründe eingetragen werden. Quelle: Blischak et al. (2016), Abschnitte „Introduction to Version Control“ und „Version Your Code“, DOI: 10.1371/journal.pcbi.1004668. Annahme: technische Anleitung, keine Wirkungsstudie. Zugang zum Werkzeug allein reicht nicht."
       }
     },
     {
@@ -13802,7 +13802,29 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Nachvollziehbare Versionshistorien können die Analyse und begründete Rückmeldungen im Review unterstützen, wenn Prüfende auf relevante Stände und Änderungsgründe zugreifen und sie nutzen. Quelle: Ebert et al. (2021), Abschn. 3.2.4–3.2.5, DOI: 10.1007/s10664-020-09909-5. Die Übertragung von Befunden zu fehlender Änderungsbegründung bei Quellcode auf allgemeine Artefakthistorien und Reviewqualität bleibt eine Annahme; Fehlererkennung ist nicht garantiert."
+        "description": "Sehen Prüfende, was sich geändert hat und warum, können sie gezielter prüfen und besser begründete Rückmeldungen geben. Quelle: Ebert et al. (2021), Abschn. 3.2.4–3.2.5, DOI: 10.1007/s10664-020-09909-5. Annahme: Die Studie untersucht Code-Reviews. Fehler werden dadurch nicht automatisch gefunden."
+      }
+    },
+    {
+      "_id": "conn-versionierungsnachvollziehbarkeit-003",
+      "from": "elem-NmRVFhyA",
+      "to": "elem-nachvollziehbarkeitVersionierungGemeinsamerArtefakte",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Viele Forschende und Entwickelnde nutzen Versionsverwaltung nicht, weil sie es nie gelernt haben. Wilson berichtet aus vielen Jahren „Software Carpentry“-Kursen, dass gezielte Schulungen zu Werkzeugen wie Git deren Nutzung im Arbeitsalltag fördern. Quelle: Wilson (2014), Software Carpentry: lessons learned, F1000Research 3, 62, DOI: 10.12688/f1000research.3-62.v2. Annahme: Erfahrungsbericht. Die Schulung muss Versionierung tatsächlich behandeln."
+      }
+    },
+    {
+      "_id": "conn-versionierungsnachvollziehbarkeit-004",
+      "from": "elem-nachvollziehbarkeitVersionierungGemeinsamerArtefakte",
+      "to": "elem-nachnutzbarkeitGemeinsamerForschungsergebnisse",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Andere können Ergebnisse nur nachnutzen, wenn klar ist, welche Version von Daten, Code und Dokumenten zu einem Ergebnis gehört. Sandve et al. nennen das Versionieren aller Bestandteile eine Grundregel für nachvollziehbare und wiederverwendbare Forschung. Quelle: Sandve, Nekrutenko, Taylor & Hovig (2013), Ten Simple Rules for Reproducible Computational Research, PLoS Computational Biology 9(10), e1003285, DOI: 10.1371/journal.pcbi.1003285. Annahme: Empfehlung aus der Praxis, keine Wirkungsstudie."
       }
     },
     {
