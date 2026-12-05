@@ -5172,7 +5172,7 @@
       "_id": "elem-moeglichkeitTeamReflexion",
       "attributes": {
         "label": "Möglichkeit der Team-Reflexion",
-        "description": "Ausmaß der praktisch nutzbaren zeitlich-organisatorischen Gelegenheit eines benannten Teams, in einem festgelegten Arbeitsabschnitt gemeinsam Ziele, Vorgehensweisen und Erfahrungen zu betrachten und zu hinterfragen. Für vorab bestimmte Reflexionsanlässe und erforderliche Beteiligte müssen zweckangemessene, gegen konkurrierende Pflichten geschützte Zeit sowie organisatorische Teilnahme- und Zugangsmöglichkeiten bestehen. Formale Erlaubnis oder ein reservierter Termin allein genügen nicht. Gemeinsame Reflexion kann in Retrospektiven, anderen Besprechungen oder geeigneten gemeinsamen Austauschformaten ermöglicht werden; individuelles Nachdenken allein genügt nicht. Psychologische Sicherheit, Reflexionsfähigkeit, Bereitschaft, tatsächliche Nutzung, Reflexionsqualität und spätere Änderungen werden getrennt beurteilt. Grundlagen: De Brún und McAuliffe (2020), DOI: 10.1186/s12913-020-05129-1; Rankl et al. (2021), DOI: 10.1177/1049732321998062. Eigener Messvorschlag: Anteil vorab festgelegter Bedarfsfenster mit mindestens einer nachgewiesen nutzbaren Gelegenheit; Mindestbedingungen und Statusfälle getrennt ausweisen. Die Kennzahl bezeichnet die Abdeckung vorab festgelegter Reflexionsbedarfe. Neu auftretende Bedarfe ergänzend dokumentieren, ohne die ursprüngliche Bezugsmenge nachträglich zu verändern. Bezugsmenge, Prüfdeckung und ungeklärte Fälle gemeinsam berichten; bei ungeklärten Fällen die Quote als bestätigte Mindestabdeckung ausweisen. Messbarkeit 0.5: Zweckangemessenheit und Vergleichbarkeit der Kriterien sind zu operationalisieren und zu pilotieren. Beeinflussbarkeit 0.5: Zuständige Team- beziehungsweise Projektleitung kann innerhalb ihres Mandats im betrachteten Arbeitsabschnitt Prioritäten und Freistellungen gestalten; externe Verpflichtungen begrenzen die Kontrolle.",
+        "description": "Wie viel Zeit und organisatorischen Raum ein Team tatsächlich hat, um gemeinsam über seine Ziele, sein Vorgehen und seine Erfahrungen nachzudenken. Die Zeit muss vor anderen Pflichten geschützt sein, und alle Nötigen müssen teilnehmen können. Eine formale Erlaubnis oder ein Termin im Kalender reicht nicht. Das kann in Retrospektiven, anderen Besprechungen oder anderen gemeinsamen Formaten geschehen. Wenn jemand allein nachdenkt, zählt das nicht. Ob das Team die Gelegenheit nutzt und wie gut es reflektiert, wird getrennt betrachtet. Grundlagen: De Brún & McAuliffe (2020), DOI: 10.1186/s12913-020-05129-1; Rankl et al. (2021), DOI: 10.1177/1049732321998062.",
         "element type": "Einflussfaktoren",
         "cluster": "Rahmenbedingungen (Kontext/Moderatoren)",
         "tags": [
@@ -14083,7 +14083,7 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Unterstützende Führung kann praktisch nutzbare Reflexionsgelegenheiten schaffen, wenn zuständige Führungskräfte konkurrierende Aufgaben umplanen, erforderliche Beteiligte freistellen und Zugänge ermöglichen. Quelle: De Brún und McAuliffe (2020), CMOC3 und CMOC5. Die Übertragung organisatorischer Unterstützung im Gesundheitswesen auf den Bestandsfaktor bleibt eine Annahme; bloße Zustimmung oder Terminsetzung genügt nicht."
+        "description": "Eine unterstützende Führung schafft Raum für Reflexion, z. B. indem sie andere Aufgaben verschiebt und die Beteiligten freistellt. Quelle: De Brún & McAuliffe (2020), CMOC3 und CMOC5. Annahme: Die Studie stammt aus dem Gesundheitswesen. Bloße Zustimmung reicht nicht."
       }
     },
     {
@@ -14094,7 +14094,29 @@
       "attributes": {
         "label": "[A]",
         "connection type": "++",
-        "description": "Praktisch nutzbare Gelegenheiten können im Retrospektivenkontext tatsächlich durchgeführte Teamreflexion fördern, wenn Beteiligte zur Reflexion bereit und befähigt sind. Quellen: Michie et al. (2011), COM-B; Rankl et al. (2021), Team-Based Reflexivity Model. Die Übertragung auf regelmäßige Retrospektiven bleibt bedingt; weder Nutzung noch Qualität oder Verbesserung folgen automatisch aus verfügbarer Zeit."
+        "description": "Hat ein Team tatsächlich Zeit und Raum, reflektiert es eher, sofern die Beteiligten dazu bereit und fähig sind. Quellen: Michie et al. (2011), COM-B; Rankl et al. (2021). Annahme: Zeit allein führt weder zu Reflexion noch zu Verbesserungen."
+      }
+    },
+    {
+      "_id": "conn-reflexionsmoeglichkeit-005",
+      "from": "elem-niveauZeitdruck",
+      "to": "elem-moeglichkeitTeamReflexion",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "+-",
+        "description": "Steht ein Team unter hohem Zeitdruck, bleibt die Zeit für gemeinsames Nachdenken als Erstes auf der Strecke. Ein Review zur Team-Reflexivität nennt Zeitdruck und hohe Arbeitslast als typische Hindernisse für Reflexion. Quelle: Konradt, Otte, Schippers & Steenfatt (2016), Reflexivity in Teams: A Review and New Perspectives, The Journal of Psychology 150(2), 153–174, DOI: 10.1080/00223980.2015.1050977. Annahme: Übersichtsarbeit. Gute Planung kann Reflexionszeit auch unter Druck schützen."
+      }
+    },
+    {
+      "_id": "conn-reflexionsmoeglichkeit-006",
+      "from": "elem-moeglichkeitTeamReflexion",
+      "to": "elem-retrospektive001",
+      "direction": "directed",
+      "attributes": {
+        "label": "[A]",
+        "connection type": "++",
+        "description": "Sind für Retrospektiven genug Zeit und alle Beteiligten verfügbar, können Probleme gründlicher besprochen und Maßnahmen abgeleitet werden. Eine Studie mit agilen Praktikern zeigt, dass Zeitmangel und gehetzte Retrospektiven die Reflexion oberflächlich machen. Quelle: Andriyani, Hoda & Amor (2017), Reflection in Agile Retrospectives, XP 2017, LNBIP 283, 3–19, DOI: 10.1007/978-3-319-57633-6_1. Annahme: qualitative Studie. Zeit allein garantiert keine gute Moderation."
       }
     }
   ]
